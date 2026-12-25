@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappningstabell cmmn - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Mappningstabell cmmn</h1>
+<h2>Element</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Case</td><td><a href="../../file/C-160/index.html">Handläggning <small>C-160</small></a></td></tr>
+<tr><td>Case Plan Model</td><td class="doubtful"><a href="../../file/C-160/index.html">Handläggning <small>C-160</small></a> (osäker)</td></tr>
+<tr><td>Stage</td><td class="doubtful"><a href="../../file/C-130/index.html">Verksamhetsprocess <small>C-130</small></a>, <a href="../../file/C-160/index.html">Handläggning <small>C-160</small></a> (osäker)</td></tr>
+<tr><td>Task</td><td><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a></td></tr>
+<tr><td>Human Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Process Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Case Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Decision Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Milestone</td><td class="doubtful"><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a> (osäker)</td></tr>
+<tr><td>Event Listener</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>Timer Event Listener</td><td class="doubtful"><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a> (osäker)</td></tr>
+<tr><td>User Event Listener</td><td class="doubtful"><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a> (osäker)</td></tr>
+<tr><td>Case File</td><td class="doubtful"><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a> (osäker)</td></tr>
+<tr><td>Case File Item</td><td class="doubtful"><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a> (osäker)</td></tr>
+<tr><td>Case Role</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>Sentry</td><td class="unmapped">Mappas inte: an entry criterion is the utlöser (C-098) relation into the step, with the condition in the relation&#x27;s description; an exit criterion is the verksamhetshändelse (C-135) the step utlöser when done</td></tr>
+<tr><td>Planning Table</td><td class="unmapped">Mappas inte: the set of steps the case worker may choose: in the store, every activity the handläggning aggregerar (C-100) that no utlöser relation points at is discretionary</td></tr>
+<tr><td>Discretionary Item</td><td class="unmapped">Mappas inte: as Planning Table</td></tr>
+<tr><td>Plan Fragment</td><td class="unmapped">Mappas inte: a reusable piece of plan; the store names the process or handläggning it would be and lets the handläggning rymma it</td></tr>
+</table>
+<h2>Relationer</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Entry Criterion (on-part)</td><td class="doubtful"><a href="../../file/C-098/index.html">utlöser <small>C-098</small></a> (osäker)</td></tr>
+<tr><td>Case File Item On-Part</td><td class="doubtful"><a href="../../file/C-098/index.html">utlöser <small>C-098</small></a> (osäker)</td></tr>
+<tr><td>Task input and output (CaseParameter with bindingRef)</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a></td></tr>
+<tr><td>Association</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+</table>
+<h2>Begrepp utan mappning</h2>
+<table>
+<tr><th>Begrepp</th><th>Skäl</th></tr>
+<tr><td><a href="../../file/C-231/index.html">gäller för <small>C-231</small></a></td><td>a CMMN™ rule is a condition inside the step it steers, not a regel (C-020) that stands on its own. A ManualActivationRule, a RequiredRule and a RepetitionRule are parts of the PlanItemControl of one plan item (5.4.11), and an ApplicabilityRule is part of a planning table (5.4.9.3). Each is a condition over the case file that steers one run of the case: text in the step, or in the utlöser (C-098) relation into it. CMMN has no element for a rule and so no relation from a rule to what it is to be applied to</td></tr>
+<tr><td><a href="../../file/C-232/index.html">ger form åt <small>C-232</small></a></td><td>CMMN has no relation from a document to the information it carries. A CaseFileItem names with definitionRef the CaseFileItemDefinition that gives its structure and says whether it is a document, a folder or an XML structure (5.3.2, 5.1.4). Between two case file items CMMN has containment, children and parent, and reference, targetRefs and sourceRef (5.3.2, table 5.17). Neither says that one item carries data out of the other</td></tr>
+<tr><td><a href="../../file/C-223/index.html">skapar <small>C-223</small></a></td><td>skapar says which behaviour creates the instances of an object. The CMMN create is an event on the case file item (5.4.6.2): an on-part runs from the item to the task its creation triggers, never from the task that created it. A task&#x27;s output parameter has no symbol and does not say whether the task creates the item or changes it (5.4.10)</td></tr>
+</table>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

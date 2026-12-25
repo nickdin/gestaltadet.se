@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappningstabell vdml - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Mappningstabell vdml</h1>
+<h2>Element</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Actor</td><td><a href="../../file/C-073/index.html">Aktör <small>C-073</small></a></td></tr>
+<tr><td>Person</td><td><a href="../../file/C-073/index.html">Aktör <small>C-073</small></a></td></tr>
+<tr><td>Collaboration</td><td><a href="../../file/C-141/index.html">Verksamhetssamverkan <small>C-141</small></a></td></tr>
+<tr><td>Participant</td><td class="unmapped">Mappas inte: abstract; actors, collaborations and roles are the participants</td></tr>
+<tr><td>Role</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>CalendarService</td><td class="unmapped">Mappas inte: simulation support, the program&#x27;s concern</td></tr>
+<tr><td>Activity</td><td><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a></td></tr>
+<tr><td>ResourceUse</td><td class="unmapped">Mappas inte: an activity using a resource is the använder (C-095) relation, see relationships</td></tr>
+<tr><td>Assignment</td><td class="unmapped">Mappas inte: how a role is filled is the tilldelas (C-096) relation, see relationships</td></tr>
+<tr><td>DeliverableFlow</td><td class="unmapped">Mappas inte: the transfer of a deliverable is the writing and the reading access to it (C-101), see relationships</td></tr>
+<tr><td>BusinessItem</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a>, <a href="../../file/C-122/index.html">Resurs <small>C-122</small></a></td></tr>
+<tr><td>Store</td><td class="unmapped">Mappas inte: a stock of resources between activities, there to compute holding time and matching; what it holds is a verksamhetsobjekt or resurs, which have their boxes, and the store does not model stocks</td></tr>
+<tr><td>Pool</td><td class="unmapped">Mappas inte: a store of reusable resources, people and machines, there to compute availability; the people are aktörer in an organisationsenhet, the machines utrustning, and the store does not model availability</td></tr>
+<tr><td>ValueProposition</td><td><a href="../../file/C-148/index.html">Värdeerbjudande <small>C-148</small></a></td></tr>
+<tr><td>ValuePropositionComponent</td><td><a href="../../file/C-195/index.html">Värde <small>C-195</small></a></td></tr>
+<tr><td>ValueAdd</td><td><a href="../../file/C-195/index.html">Värde <small>C-195</small></a></td></tr>
+<tr><td>ValueElement</td><td class="unmapped">Mappas inte: abstract; ValueAdd and ValuePropositionComponent are the values</td></tr>
+<tr><td>BusinessNetwork</td><td><a href="../../file/C-141/index.html">Verksamhetssamverkan <small>C-141</small></a></td></tr>
+<tr><td>Party</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>Community</td><td><a href="../../file/C-145/index.html">Målgrupp <small>C-145</small></a>, <a href="../../file/C-073/index.html">Aktör <small>C-073</small></a></td></tr>
+<tr><td>Member</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>OrgUnit</td><td><a href="../../file/C-121/index.html">Organisationsenhet <small>C-121</small></a></td></tr>
+<tr><td>Position</td><td><a href="../../file/C-222/index.html">Befattning <small>C-222</small></a>, <a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>CapabilityOffer</td><td><a href="../../file/C-055/index.html">Lösning <small>C-055</small></a></td></tr>
+<tr><td>ReleaseControl</td><td class="unmapped">Mappas inte: the priority rule for the next unit of work, simulation support</td></tr>
+<tr><td>CapabilityMethod</td><td><a href="../../file/C-157/index.html">Verksamhetsbeteende <small>C-157</small></a></td></tr>
+<tr><td>Performer</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>ValueDeliveryModel</td><td class="unmapped">Mappas inte: the unit of model exchange, the program&#x27;s concern</td></tr>
+<tr><td>AnalysisContext</td><td class="unmapped">Mappas inte: the measurements of one use of a collaboration, the program&#x27;s concern</td></tr>
+<tr><td>Scenario</td><td class="unmapped">Mappas inte: a set of measurements for one situation; a current and a future state are the tidsperspektiv (C-037) of an arkitekturbeskrivning, and the measurements are the follow-up&#x27;s information and no concepts</td></tr>
+<tr><td>DelegationContext</td><td class="unmapped">Mappas inte: the context of one delegation, the program&#x27;s concern</td></tr>
+<tr><td>VdmlElement</td><td class="unmapped">Mappas inte: metamodel scaffolding, the program&#x27;s concern</td></tr>
+<tr><td>Attribute</td><td class="unmapped">Mappas inte: metamodel scaffolding, the program&#x27;s concern</td></tr>
+<tr><td>Annotation</td><td class="unmapped">Mappas inte: metamodel scaffolding, the program&#x27;s concern</td></tr>
+<tr><td>MeasurableElement</td><td class="unmapped">Mappas inte: metamodel scaffolding, the program&#x27;s concern</td></tr>
+<tr><td>MeasuredCharacteristic</td><td><a href="../../file/C-234/index.html">Mätbar egenskap <small>C-234</small></a></td></tr>
+<tr><td>Expression</td><td class="unmapped">Mappas inte: computation over measurements, the program&#x27;s concern</td></tr>
+<tr><td>Operand</td><td class="unmapped">Mappas inte: computation over measurements, the program&#x27;s concern</td></tr>
+<tr><td>Port</td><td class="unmapped">Mappas inte: connection point for flows, the program&#x27;s concern</td></tr>
+<tr><td>OutputPort</td><td class="unmapped">Mappas inte: connection point for flows, the program&#x27;s concern</td></tr>
+<tr><td>InputPort</td><td class="unmapped">Mappas inte: connection point for flows, the program&#x27;s concern</td></tr>
+<tr><td>PortContainer</td><td class="unmapped">Mappas inte: abstract; activities, stores and collaborations carry ports</td></tr>
+<tr><td>PortDelegation</td><td class="unmapped">Mappas inte: port wiring of a delegation, the program&#x27;s concern</td></tr>
+<tr><td>InputDelegation</td><td class="unmapped">Mappas inte: port wiring of a delegation, the program&#x27;s concern</td></tr>
+<tr><td>OutputDelegation</td><td class="unmapped">Mappas inte: port wiring of a delegation, the program&#x27;s concern</td></tr>
+<tr><td>BusinessItemLibrary</td><td class="unmapped">Mappas inte: the collection of business item definitions; the store&#x27;s elements are the definitions</td></tr>
+<tr><td>BusinessItemDefinition</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a>, <a href="../../file/C-122/index.html">Resurs <small>C-122</small></a></td></tr>
+<tr><td>BusinessItemCategory</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>BusinessItemLibraryElement</td><td class="unmapped">Mappas inte: abstract; definition and category are the elements</td></tr>
+<tr><td>ValueLibrary</td><td class="unmapped">Mappas inte: the collection of value definitions; the store&#x27;s elements are the definitions</td></tr>
+<tr><td>ValueDefinition</td><td><a href="../../file/C-195/index.html">Värde <small>C-195</small></a></td></tr>
+<tr><td>ValueCategory</td><td><a href="../../file/C-195/index.html">Värde <small>C-195</small></a></td></tr>
+<tr><td>CapabilityLibrary</td><td class="unmapped">Mappas inte: the collection of capabilities is the capability map, a view</td></tr>
+<tr><td>CapabilityDefinition</td><td><a href="../../file/C-069/index.html">Verksamhetsförmåga <small>C-069</small></a></td></tr>
+<tr><td>CapabilityCategory</td><td><a href="../../file/C-069/index.html">Verksamhetsförmåga <small>C-069</small></a></td></tr>
+<tr><td>Capability</td><td class="unmapped">Mappas inte: abstract; definition and category are the capabilities</td></tr>
+<tr><td>CapabilityDependency</td><td class="unmapped">Mappas inte: one capability requires what another delivers, the använder (C-095) relation, see relationships</td></tr>
+<tr><td>PracticeLibrary</td><td class="unmapped">Mappas inte: the collection of practices; the store&#x27;s concepts are the definitions</td></tr>
+<tr><td>PracticeDefinition</td><td><a href="../../file/C-196/index.html">Arbetssätt <small>C-196</small></a></td></tr>
+<tr><td>PracticeCategory</td><td><a href="../../file/C-196/index.html">Arbetssätt <small>C-196</small></a></td></tr>
+<tr><td>RoleLibrary</td><td class="unmapped">Mappas inte: the collection of role definitions; the store&#x27;s elements are the definitions</td></tr>
+<tr><td>RoleDefinition</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a></td></tr>
+<tr><td>RoleCategory</td><td class="unmapped">Mappas inte: a grouping of role definitions; roles form no hierarchy in the store as capabilities and objects do</td></tr>
+<tr><td>Measure</td><td><a href="../../file/C-233/index.html">Mått <small>C-233</small></a></td></tr>
+<tr><td>Measurement</td><td class="unmapped">Mappas inte: the result of measuring is the follow-up&#x27;s information and no concept (smm.yaml)</td></tr>
+<tr><td>Characteristic</td><td><a href="../../file/C-234/index.html">Mätbar egenskap <small>C-234</small></a></td></tr>
+<tr><td>Observation</td><td class="unmapped">Mappas inte: the occasion of measuring is the follow-up&#x27;s information and no concept (smm.yaml)</td></tr>
+</table>
+<h2>Relationer</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Role performs Activity</td><td><a href="../../file/C-096/index.html">tilldelas <small>C-096</small></a></td></tr>
+<tr><td>Participant is assigned to Role (Assignment)</td><td><a href="../../file/C-096/index.html">tilldelas <small>C-096</small></a></td></tr>
+<tr><td>Role fills Role in another Collaboration</td><td><a href="../../file/C-096/index.html">tilldelas <small>C-096</small></a></td></tr>
+<tr><td>OrgUnit provides CapabilityOffer</td><td class="unmapped">Mappas inte: a lösning (C-055) is neither a behaviour nor a role, so tilldelas (C-096) cannot reach it; the lösning hör hemma i a verksamhetsdomän (C-008) and is owned through mandat (C-189)</td></tr>
+<tr><td>Collaboration owns Activities</td><td><a href="../../file/C-096/index.html">tilldelas <small>C-096</small></a></td></tr>
+<tr><td>OrgUnit owns CapabilityMethod</td><td class="unmapped">Mappas inte: design responsibility other than the line is text, as the BACM Responsible</td></tr>
+<tr><td>Activity requires Capability (capabilityRequirement)</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>CapabilityOffer offers Capability</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>CapabilityOffer applies CapabilityMethod</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>Activity carries ValueAdd</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>Activity uses resource (ResourceUse)</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>CapabilityOffer uses resources</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>CapabilityDependency between Capabilities</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>DeliverableFlow from Activity to Activity</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a>, <a href="../../file/C-223/index.html">skapar <small>C-223</small></a></td></tr>
+<tr><td>DeliverableFlow between Parties</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a></td></tr>
+<tr><td>DeliverableFlow carries BusinessItem</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a></td></tr>
+<tr><td>DeliverableFlow from or to Store</td><td class="unmapped">Mappas inte: the store is unmapped</td></tr>
+<tr><td>Collaboration owns Roles</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>OrgUnit within OrgUnit</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>ValueProposition has components</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>Activity delegates to Collaboration (DelegationContext)</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>CapabilityCategory contains CapabilityDefinition</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>BusinessItemCategory contains BusinessItemDefinition</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>RoleCategory contains RoleDefinition</td><td class="unmapped">Mappas inte: the category is unmapped</td></tr>
+<tr><td>ValueProposition recipient</td><td><a href="../../file/C-152/index.html">riktas till <small>C-152</small></a></td></tr>
+<tr><td>ValueProposition provider</td><td class="unmapped">Mappas inte: the offer is the business&#x27;s own; a partner&#x27;s offer to the business is an överenskommelse (C-084) with är leverantör till (C-155)</td></tr>
+<tr><td>ValuePropositionComponent aggregated from ValueAdds</td><td class="unmapped">Mappas inte: aggregation of measurements, the follow-up&#x27;s information</td></tr>
+<tr><td>Role roleDefinition</td><td class="unmapped">Mappas inte: the role is its definition in the store</td></tr>
+<tr><td>CapabilityOffer capability</td><td class="unmapped">Mappas inte: see CapabilityOffer offers Capability</td></tr>
+<tr><td>BusinessItem definition</td><td class="unmapped">Mappas inte: the object is its definition in the store</td></tr>
+<tr><td>ValueElement valueDefinition</td><td class="unmapped">Mappas inte: the värde is its definition in the store</td></tr>
+<tr><td>Activity or CapabilityMethod implements Practice</td><td class="unmapped">Mappas inte: which arbetssätt (C-196) a behaviour follows is text in the behaviour</td></tr>
+<tr><td>MeasurableElement measuredCharacteristic</td><td class="unmapped">Mappas inte: what a mätbar egenskap (C-234) belongs to is named in its text; no relation is drawn</td></tr>
+<tr><td>AnalysisContext contextCollaboration and contextObservation</td><td class="unmapped">Mappas inte: the program&#x27;s concern</td></tr>
+<tr><td>Participant participantCalendar</td><td class="unmapped">Mappas inte: simulation support</td></tr>
+<tr><td>Position actorPool and Pool position</td><td class="unmapped">Mappas inte: the pool is unmapped</td></tr>
+<tr><td>VdmlElement represents</td><td class="unmapped">Mappas inte: a reference to an element of another model, the program&#x27;s concern</td></tr>
+</table>
+<h2>Begrepp utan mappning</h2>
+<table>
+<tr><th>Begrepp</th><th>Skäl</th></tr>
+<tr><td><a href="../../file/C-014/index.html">Produkt <small>C-014</small></a></td><td>VDML™ has no product: what is delivered is a BusinessItem and the promise a ValueProposition</td></tr>
+<tr><td><a href="../../file/C-127/index.html">Verksamhetstjänst <small>C-127</small></a></td><td>VDML calls a CapabilityMethod a service in passing; the store&#x27;s verksamhetstjänst is the value a behaviour gives its surroundings, and the method is the behaviour (C-157)</td></tr>
+<tr><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td><td>VDML counts statistically over time and has no event</td></tr>
+<tr><td><a href="../../file/C-182/index.html">Tillstånd <small>C-182</small></a></td><td>VDML has no state; a changed business item stays the same item with value added</td></tr>
+<tr><td><a href="../../file/C-146/index.html">Behov <small>C-146</small></a></td><td>VDML has no need; the recipient is present only as satisfaction in the value proposition</td></tr>
+<tr><td><a href="../../file/C-147/index.html">Resa <small>C-147</small></a></td><td>VDML has no journey</td></tr>
+<tr><td><a href="../../file/C-194/index.html">Hjälp <small>C-194</small></a></td><td>VDML has no answer per need; the value proposition&#x27;s components are values, not needs met</td></tr>
+<tr><td><a href="../../file/C-192/index.html">Hinder <small>C-192</small></a></td><td>VDML has no obstacle; a negative ValueAdd is the nearest</td></tr>
+<tr><td><a href="../../file/C-193/index.html">Vinst <small>C-193</small></a></td><td>VDML has no gain apart from the value itself</td></tr>
+<tr><td><a href="../../file/C-190/index.html">Värdeström <small>C-190</small></a></td><td>no class of its own: the activity network with its ValueAdds is the value stream, and VDML uses the word informally for line operations</td></tr>
+<tr><td><a href="../../file/C-017/index.html">Mål <small>C-017</small></a></td><td>VDML has no goal; a future-state scenario&#x27;s values stand in for one, and goals belong to BMM™</td></tr>
+<tr><td><a href="../../file/C-015/index.html">Styrmedel <small>C-015</small></a></td><td>VDML has no styrmedel; they belong to BMM</td></tr>
+<tr><td><a href="../../file/C-231/index.html">gäller för <small>C-231</small></a></td><td>VDML has no rule: its own comparison with the REA model says that a policy has no element in VDML that matches it directly (B.3), and that policies are developed beside the VDML model (B.9.2). The nearest runs the other way: an Activity or a CapabilityMethod names the PracticeDefinition it implements (7.2.1.2.1, 7.2.2.4.1), a proven way of working and no rule, the row Activity or CapabilityMethod implements Practice</td></tr>
+<tr><td><a href="../../file/C-232/index.html">ger form åt <small>C-232</small></a></td><td>VDML does not separate the information from the item that conveys it: a BusinessItem is anything that conveys information, obligation or value from a provider to a recipient (7.2.1.2.5). Its association definition runs to a BusinessItemDefinition, a standard definition in a library (7.2.5.1.2), not to information the item carries</td></tr>
+<tr><td><a href="../../file/C-012/index.html">Initiativ <small>C-012</small></a></td><td>VDML cannot model the transition, by its own words; a future state is a scenario</td></tr>
+<tr><td><a href="../../file/C-084/index.html">Överenskommelse <small>C-084</small></a></td><td>the exchange between parties in a BusinessNetwork is implied, never an agreement</td></tr>
+<tr><td><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a></td><td>VDML does not separate the information from the item that conveys it</td></tr>
+<tr><td><a href="../../file/C-138/index.html">Verksamhetsgränssnitt <small>C-138</small></a></td><td>a VDML port is a connection point for flows, not where services are made available</td></tr>
+<tr><td><a href="../../file/C-158/index.html">Verksamhetsfunktion <small>C-158</small></a></td><td>work in VDML is an activity network directed toward completion; the ongoing grouping without start and end is not in it</td></tr>
+<tr><td><a href="../../file/C-178/index.html">Beslutslogik <small>C-178</small></a></td><td>VDML has no decision; alternative flows are statistical allocations in a ResourceUse</td></tr>
+</table>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

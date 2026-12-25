@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappningstabell bpmn - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Mappningstabell bpmn</h1>
+<h2>Element</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Process</td><td><a href="../../file/C-130/index.html">Verksamhetsprocess <small>C-130</small></a></td></tr>
+<tr><td>Task</td><td><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a></td></tr>
+<tr><td>User Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Manual Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Service Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Script Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Business Rule Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Send Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Receive Task</td><td class="doubtful"><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> (osäker)</td></tr>
+<tr><td>Sub-Process</td><td class="doubtful"><a href="../../file/C-130/index.html">Verksamhetsprocess <small>C-130</small></a> (osäker)</td></tr>
+<tr><td>Ad-Hoc Sub-Process</td><td class="doubtful"><a href="../../file/C-160/index.html">Handläggning <small>C-160</small></a> (osäker)</td></tr>
+<tr><td>Call Activity</td><td class="unmapped">Mappas inte: a reference to a reusable process or task; the store names the process itself and lets the calling activity utlöser (C-098) it</td></tr>
+<tr><td>Start Event</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>Intermediate Event</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>End Event</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>Exclusive Gateway</td><td class="unmapped">Mappas inte: a branching is an activity that använder (C-095) a beslutslogik (C-178) and utlöser (C-098) several steps, the condition in each relation&#x27;s description; no element of its own</td></tr>
+<tr><td>Inclusive Gateway</td><td class="unmapped">Mappas inte: as Exclusive Gateway</td></tr>
+<tr><td>Parallel Gateway</td><td class="unmapped">Mappas inte: several utlöser (C-098) relations from the same step; no element of its own</td></tr>
+<tr><td>Event-Based Gateway</td><td class="unmapped">Mappas inte: several verksamhetshändelser (C-135) each utlöser (C-098) its own step; no element of its own</td></tr>
+<tr><td>Pool</td><td class="doubtful"><a href="../../file/C-073/index.html">Aktör <small>C-073</small></a> (osäker)</td></tr>
+<tr><td>Lane</td><td class="doubtful"><a href="../../file/C-074/index.html">Roll <small>C-074</small></a> (osäker)</td></tr>
+<tr><td>Data Object</td><td class="doubtful"><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a> (osäker)</td></tr>
+<tr><td>Data Store</td><td class="doubtful"><a href="../../file/C-165/index.html">Lagringsyta <small>C-165</small></a> (osäker)</td></tr>
+<tr><td>Message</td><td class="doubtful"><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a> (osäker)</td></tr>
+</table>
+<h2>Relationer</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Sequence Flow</td><td><a href="../../file/C-098/index.html">utlöser <small>C-098</small></a></td></tr>
+<tr><td>Message Flow</td><td><a href="../../file/C-097/index.html">flödar till <small>C-097</small></a></td></tr>
+<tr><td>Data Association</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a>, <a href="../../file/C-223/index.html">skapar <small>C-223</small></a></td></tr>
+<tr><td>Association</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+</table>
+<h2>Begrepp utan mappning</h2>
+<table>
+<tr><th>Begrepp</th><th>Skäl</th></tr>
+<tr><td><a href="../../file/C-231/index.html">gäller för <small>C-231</small></a></td><td>BPMN™ has no element for a rule: models of business rules are outside its scope (7.2), and a Business Rule Task only sends data to a rules engine and takes the result back (10.3.3). With no rule in the model, nothing runs from a rule to the process or the task it is to be applied to</td></tr>
+<tr><td><a href="../../file/C-232/index.html">ger form åt <small>C-232</small></a></td><td>BPMN has no element for a representation (C-085) apart from the data it holds. A Data Object or a Data Store names with itemSubjectRef the ItemDefinition of the items it stores or conveys (10.4.1, table 10.51), and the ItemDefinition says whether the item is physical or information and which data structure it has (8.4.10). That types one element. It does not say that a document carries data out of an information object</td></tr>
+</table>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

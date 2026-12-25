@@ -1,0 +1,176 @@
+/* The top of an element's and a relation's page (#935): its description as one highlighted sentence, its type or its two ends under it. */
+.lead-sentence { padding: var(--space-small); border-left: 4px solid var(--color-rule-strong); background: var(--color-wash); font-size: 1.1em; }
+.lead-type { font-style: italic; }
+.relation-ends { list-style: none; padding-left: 0; }
+:root {
+  color-scheme: light dark;
+  /* The page's look, as custom properties (#915). A store's theme (`theme` in `settings.yaml`) is loaded after this file and
+     restyles the whole page by setting some of these on :root; the values here are what the page looks like without one. The
+     defaults are the browser's own colours, so the page follows its light and dark. */
+  --color-text: CanvasText;
+  --color-background: Canvas;
+  --color-link: LinkText;
+  --color-link-visited: VisitedText;
+  --color-link-active: ActiveText;
+  --color-focus: Highlight;
+  --color-alert: #c33;
+  --color-alert-text: #c33; /* the alert as text: 5.14:1 on white; the dark page lightens it (#1180) */
+  --color-rule: #8884;
+  --color-rule-light: #8883;
+  --color-rule-strong: #8886;
+  --color-wash: #8881;
+  --color-menu-text: var(--color-text); /* the header menu's entries: one colour, visited or not (#1223) */
+  --color-menu-hover: #8882; /* the field behind the entry the pointer is over, or that is pressed */
+  --color-menu-current: #8883; /* the field behind the entry of the page being shown */
+  --color-menu-mark: LinkText; /* the bar under the entry of the page being shown */
+  --space-menu-tap: 2.75rem; /* the least height of an entry, so a finger can tap it */
+  --font-body: system-ui, sans-serif;
+  --font-heading: inherit;
+  --font-code: monospace;
+  --font-size: 1rem;
+  --font-size-field: max(16px, 1rem); /* a text field's letters: iOS Safari zooms the page in on a field below 16px (#1334) */
+  --line-height: 1.55;
+  --space-page: 1rem;
+  --space-small: .6rem;
+  --max: 52rem;
+}
+body { font: var(--font-size)/var(--line-height) var(--font-body); margin: 0; color: var(--color-text); background: var(--color-background); }
+/* A heading breaks a word wider than the column, at a syllable with a hyphen where the browser hyphenates the page's language, inside the word where it does not, instead of running off a phone's edge (#1226). */
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); overflow-wrap: break-word; hyphens: auto; }
+a:link { color: var(--color-link); }
+a:visited { color: var(--color-link-visited); }
+a:active { color: var(--color-link-active); }
+header { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; align-items: baseline; padding: var(--space-small) var(--space-page); border-bottom: 1px solid var(--color-rule); }
+header .site { margin: 0; font-weight: 600; }
+header .site a { color: inherit; font-weight: inherit; }
+nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+/* The list of versions takes a row of its own under the header's other parts, so it stays on screen however narrow the window (#817). */
+nav.switcher { flex-basis: 100%; }
+.switcher-label { opacity: .75; }
+nav a[aria-current="page"] { font-weight: 600; text-decoration: none; }
+/* The header's menu (#1223): entries drawn as buttons of a row (a faint frame), not as links in running text. No visited colour and no underline at rest; hover, a press and the keyboard's focus each show; the page being shown has a field and a bar under it
+   as well as the weight `nav a[aria-current]` above gives it (the bar is an inset shadow, so the entry does not grow). The version list (`nav.switcher`) keeps its links as they were. A link in `main` keeps the page's link colours. */
+header nav:not(.switcher) { gap: .35rem; }
+header nav:not(.switcher) a { display: inline-flex; align-items: center; box-sizing: border-box; min-height: var(--space-menu-tap); padding: 0 .7rem; border: 1px solid var(--color-rule); border-radius: .4rem; color: var(--color-menu-text); text-decoration: none; }
+header nav:not(.switcher) a:hover, header nav:not(.switcher) a:active { background: var(--color-menu-hover); }
+header nav:not(.switcher) a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; }
+header nav:not(.switcher) a[aria-current="page"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); }
+/* The Documents menu (#1211), a `<details>` in the header's navigation that opens with no script: its summary is drawn as an entry above, and its links are entries above as well. On a phone the open list takes a row of its own and stacks its entries in one
+   column; from 40rem the list drops under the summary. A mouse opens it by hovering (`@media (hover: hover)` only, so a tap on a phone is never a hover). */
+header .menu summary { display: inline-flex; align-items: center; box-sizing: border-box; min-height: var(--space-menu-tap); padding: 0 .7rem; border: 1px solid var(--color-rule); border-radius: .4rem; color: var(--color-menu-text); cursor: pointer; list-style: none; }
+header .menu summary::-webkit-details-marker { display: none; }
+header .menu summary::after { content: "\25BE"; margin-left: .4rem; }
+header .menu summary:hover, header .menu[open] > summary { background: var(--color-menu-hover); }
+header .menu summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; }
+header .menu[open] { flex-basis: 100%; }
+header .menu ul { display: flex; flex-direction: column; gap: .35rem; margin: .35rem 0 0; padding: 0; list-style: none; }
+header .menu li a { display: flex; }
+@media (min-width: 40rem) {
+  header .menu { position: relative; flex-basis: auto; }
+  header .menu[open] { flex-basis: auto; }
+  header .menu ul { position: absolute; top: 100%; left: 0; z-index: 10; width: max-content; min-width: 100%; max-width: min(24rem, calc(100vw - 2 * var(--space-page))); margin: 0; padding: .35rem; border: 1px solid var(--color-rule-strong); background: var(--color-background); }
+}
+@media (hover: hover) {
+  header .menu:hover::details-content { content-visibility: visible; }
+}
+/* What the header says of a proposal (#877): one row under the list of versions, its sentence, its two report links and the way back side by side. */
+header .proposal-status { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .2rem 1.5rem; align-items: baseline; }
+header .proposal-status p, header .proposal-status form { margin: 0; }
+/* The Quit button (#881) is the header's last part, set at the far end of its row away from the links. */
+header .quit { margin: 0 0 0 auto; }
+/* The published search box (#928): in the header where the in-house box is; hidden until `search.js` shows it. The hits open under the box. */
+header .published-search { position: relative; }
+header .published-search[hidden] { display: none; }
+header .search-hits { position: absolute; left: 0; top: 100%; z-index: 10; width: max-content; min-width: 100%; max-width: min(24rem, calc(100vw - 2 * var(--space-page))); margin: 0; padding: 0; list-style: none; border: 1px solid var(--color-rule-strong); background: var(--color-background); max-height: 70vh; overflow-y: auto; }
+header .search-hits:empty { display: none; }
+header .search-hits li { padding: .25rem var(--space-small); }
+header .search-hits small { opacity: .75; }
+header .search-hits .hit-snippet { display: block; font-size: .85em; overflow-wrap: anywhere; }
+main { max-width: var(--max); margin: 0 auto; padding: var(--space-page); }
+/* The store's own foot line (#913): one paragraph under the page, set apart by a rule and a smaller type. */
+footer { max-width: var(--max); margin: 0 auto; padding: var(--space-small) var(--space-page) 1.5rem; border-top: 1px solid var(--color-rule); font-size: .85em; }
+footer p { margin: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .25rem .6rem; border-bottom: 1px solid var(--color-rule-light); }
+th { white-space: nowrap; font-weight: 600; }
+/* A matrix's column headers are written vertically (#962); each stands on the first row, so a short label sits against the table, not high above it (#997). */
+th.matrix-column { vertical-align: bottom; }
+/* A matrix's row labels and column headers are dragged into a new order (#959): the one being dragged is dimmed, the one it would stand before is outlined. */
+table.matrix th[draggable="true"] { cursor: grab; }
+table.matrix .dragged { opacity: .5; }
+table.matrix .drop-before { outline: 2px solid var(--color-focus); }
+td ul { margin: 0; padding-left: 1.1rem; }
+main select, main input, main textarea { max-width: 100%; box-sizing: border-box; }
+input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"], [type="hidden"], [type="file"], [type="image"], [type="range"], [type="color"]), select, textarea { font-size: var(--font-size-field); }
+/* A picture is scaled down to fit the window, width and height, keeping its proportions; never scaled up (#873). It may run wider than the text column. */
+main svg, main img { max-width: 100%; height: auto; }
+figure.picture { --fit: calc(100vw - 3rem); display: flex; justify-content: center; box-sizing: border-box; width: var(--fit); margin: 1rem 0 1rem calc(50% - 50vw + 1.5rem); }
+/* The catalogue's still picture sits among the graph's controls and keeps its place in the column. */
+.graph-host figure.picture { display: block; width: auto; margin: 1rem 0; }
+figure.picture > a.full-size { display: block; cursor: zoom-in; }  /* the link the page adds, not the SVG links around each box (#891) */
+figure.picture svg, figure.picture img { display: block; width: auto; height: auto; max-width: var(--fit); max-height: calc(100vh - 3rem); }
+main td, main th { overflow-wrap: anywhere; }
+/* A table written in a store's text (#1563) scrolls sideways in its own box on a narrow screen: its words stay whole, unlike in the other tables. */
+.text-table { overflow-x: auto; }
+.text-table td, .text-table th { overflow-wrap: normal; }
+/* A `pre` holds a form's answer or refusal (#1331): it keeps the text's own line breaks and wraps a long line, breaking an unbroken token such as a path. */
+pre { overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; padding: var(--space-small); background: var(--color-wash); font-family: var(--font-code); }
+/* Program text (a file's raw text, a code block in a description) keeps its lines and scrolls sideways. */
+pre.code { white-space: pre; overflow-wrap: normal; }
+code { background: var(--color-wash); padding: 0 .2rem; font-family: var(--font-code); }
+.broken-link { text-decoration: line-through; opacity: .7; }
+.unreadable { border-left: 4px solid var(--color-alert); padding-left: var(--space-small); }
+/* A list of tick boxes (#876): one label to a row, scrolling when the store has many files. */
+.tick-list { display: block; max-height: 12rem; overflow-y: auto; padding: .3rem .5rem; border: 1px solid var(--color-rule-strong); }
+.tick-list label { display: block; }
+main input.tick-filter { display: block; margin-bottom: .3rem; }
+/* The two rules above beat the browser's own [hidden] rule: without these, the filter line shows with scripts off and a filtered-out box stays on screen (#895). */
+.tick-list label[hidden], main input.tick-filter[hidden] { display: none; }
+/* A word that is a term of a concept (#921) is marked with a faint dotted underline in the text's own colour; it is not a link. The box beside it
+   (the concept's name, a link to its page, and its definition) is in the page's markup, hidden, and shown when the mark is pointed at or focused;
+   page.js also shows it on a tap. Without scripts the box still shows on pointing and focus. */
+.term-mark { position: relative; text-decoration: underline dotted; text-decoration-color: var(--color-rule-strong); text-underline-offset: .2em; cursor: help; }
+.term-box { display: none; position: absolute; left: 0; top: 100%; z-index: 10; width: max-content; max-width: min(24rem, 80vw); padding: var(--space-small); border: 1px solid var(--color-rule-strong); background: var(--color-background); color: var(--color-text); font-size: .9em; font-weight: normal; line-height: var(--line-height); text-decoration: none; text-align: left; cursor: auto; }
+.term-mark:hover > .term-box, .term-mark:focus-within > .term-box, .term-mark.open > .term-box { display: block; }
+.term-box a { font-weight: 600; }
+.term-box .term-definition { display: block; }
+/* A scrolling box cuts off whatever hangs outside it, so the box of a term marked in a text's table (#1563) is shown at the foot of the window instead. */
+.text-table .term-box { position: fixed; top: auto; bottom: var(--space-small); left: var(--space-small); right: var(--space-small); width: auto; max-width: 24rem; max-height: 50vh; overflow-y: auto; margin: 0 auto; white-space: normal; }
+/* The top of a concept's page (#927): the definition as one highlighted sentence, the kind in words under it, and the small words beside a term or a relation. */
+.definition { padding: var(--space-small); border-left: 4px solid var(--color-rule-strong); background: var(--color-wash); font-size: 1.1em; }
+.concept-kind { font-style: italic; }
+.term-status, .relation-label { font-size: .9em; font-style: italic; }
+/* Reports, the review and compare as page markup (#944): one column that wraps at any width, a long name or path breaking rather than scrolling sideways. */
+.report { overflow-wrap: anywhere; }
+.report dt { margin-top: var(--space-small); font-weight: bold; }
+.report dd { margin-left: var(--space-small); }
+.report ul { padding-left: 1.2em; }
+.report code.path { overflow-wrap: anywhere; }
+/* 7.47:1 on #121212, the dark page's canvas in Chromium (#1180) */
+@media (prefers-color-scheme: dark) {
+:root {
+  --color-alert-text: #ff7b7b;
+}
+}
+p.refusal { overflow-wrap: anywhere; padding: var(--space-small); background: var(--color-wash); }
+/* A refusal beside the field it concerns (#948), in that field's words. */
+.field-refusal { color: var(--color-alert-text); }
+/* The refusal above the sign-in and first-visit forms (#1813): the only `p.refusal` that carries `role="alert"`, marked as `.unreadable` is. */
+p.refusal[role="alert"] { border-left: 4px solid var(--color-alert); color: var(--color-alert-text); font-weight: bold; }
+.authorship { font-size: 0.85em; margin: 0.2em 0 0.6em; }
+/* The authorship line (#1470): one line for the page's marked texts, in the secondary text colour, after the last of them. */
+.authorship-line { margin-top: var(--space-small); color: color-mix(in srgb, var(--color-text) 75%, var(--color-background)); }
+.authorship-line a { color: inherit; }
+/* The authorship mark of a text whose state differs: a few muted words at the right edge of its heading's row (a definition's, of its first line). */
+.authorship-mark { float: right; margin: 0 0 0 var(--space-small); font-size: 0.75em; font-weight: normal; color: color-mix(in srgb, var(--color-text) 75%, var(--color-background)); }
+.authorship-mark a { color: inherit; }
+.authorship-states { list-style: none; padding-left: 0; }
+.authorship-states .authorship-mark { float: none; margin: 0; }
+/* The authorship label of a marked text (#1210): one neutral look for all four states. Each carries `authorship-<state>`, so a store's theme can colour a state; this sheet colours none. */
+/* The verdict table of a description's form stacks on a phone (#951): each principle, its verdict and its reason one under the other, at the page's width. */
+@media (max-width: 40rem) {
+  table.verdicts, table.verdicts tbody, table.verdicts tr, table.verdicts td { display: block; width: 100%; box-sizing: border-box; }
+  table.verdicts tr:first-child { display: none; }
+  table.verdicts tr { margin-bottom: var(--space-small); padding-bottom: var(--space-small); border-bottom: 1px solid var(--color-rule); }
+  table.verdicts input[type="text"], table.verdicts select { width: 100%; }
+}

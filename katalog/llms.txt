@@ -1,0 +1,22 @@
+# GestaltaDet
+
+## Hela katalogen
+
+- [Katalogen som text](https://gestaltadet.se/katalog/llms-short.txt): Varje begrepp med definition och relationer.
+- [Katalogen som text, med anmärkningar](https://gestaltadet.se/katalog/llms-full.txt): Detsamma, med anmärkningarna och mappningstabellerna.
+- [SKOS](https://gestaltadet.se/katalog/export/skos/catalogue.rdf): Begreppen som en RDF-fil, för verktyg som läser SKOS.
+
+## Sidor
+
+- [Start](https://gestaltadet.se/katalog/): Börja läsa här.
+- [Katalog](https://gestaltadet.se/katalog/catalogue/): Begreppen och hur de hänger ihop.
+- [Diagram](https://gestaltadet.se/katalog/drawings/): Förrådets diagram.
+
+## Dokument
+
+- [Lagar katalogen bygger på](https://gestaltadet.se/katalog/document/docs/lagar.md/): Ett dokument i förrådet.
+- [Informationskartläggning](https://gestaltadet.se/katalog/document/docs/informationskartlaggning.md/): Ett dokument i förrådet.
+- [Formbibliotek: rita med katalogens typer](https://gestaltadet.se/katalog/document/docs/formbibliotek.md/): Ett dokument i förrådet.
+- [Notationen: så ritas katalogens ritningar](https://gestaltadet.se/katalog/document/docs/notationen.md/): Ett dokument i förrådet.
+- [Så märks texterna](https://gestaltadet.se/katalog/document/docs/sa-marks-texterna.md/): Ett dokument i förrådet.
+- [Verksamhetsförmågan och dess grannar](https://gestaltadet.se/katalog/document/docs/verksamhetsformagan-och-dess-grannar.md/): Ett dokument i förrådet.

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 821 370" width="821" height="370" font-family="sans-serif">
+  <title>Värdemängd C-197</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="821" height="370" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-197">
+      <rect x="320" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="400" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Värdemängd</text>
+    </g>
+    <g class="box" data-store-id="C-161">
+      <rect x="661" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="741" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Uppgift</text>
+    </g>
+    <g class="box" data-store-id="C-182">
+      <rect x="661" y="188" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="741" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Tillstånd</text>
+    </g>
+    <g class="box" data-store-id="C-203">
+      <rect x="40" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Referensdata</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-197" data-to="C-161">
+      <polyline points="480,84 661,84" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="539" y="75" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="570.5" y="84" font-size="12" text-anchor="middle" dominant-baseline="central">gäller en</text>
+    </g>
+    <g class="arrow" data-from="C-197" data-to="C-182">
+      <polyline points="480,104 504,104 504,242 661,242" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="516" y="233" width="133" height="18" fill="#ffffff" />
+      <text class="label" x="582.5" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">är statusuppgiftens</text>
+    </g>
+    <g class="arrow" data-from="C-203" data-to="C-197">
+      <polyline points="200,94 320,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="214.5" y="85" width="91" height="18" fill="#ffffff" />
+      <text class="label" x="260" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">ger värdena i</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="326" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="333" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="348" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="355" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

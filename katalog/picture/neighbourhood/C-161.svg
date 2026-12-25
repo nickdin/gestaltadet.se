@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 835 518" width="835" height="518" font-family="sans-serif">
+  <title>Uppgift C-161</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="835" height="518" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-161">
+      <rect x="341" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="421" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Uppgift</text>
+    </g>
+    <g class="box" data-store-id="C-060">
+      <rect x="621" y="40" width="214" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="728" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Informationsobjekt</text>
+    </g>
+    <g class="box" data-store-id="C-162">
+      <rect x="40" y="40" width="181" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="130.5" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Sammanställning</text>
+    </g>
+    <g class="box" data-store-id="C-168">
+      <rect x="40" y="188" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Behandling</text>
+    </g>
+    <g class="box" data-store-id="C-197">
+      <rect x="40" y="336" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="390" font-size="14" text-anchor="middle" dominant-baseline="central">Värdemängd</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-161" data-to="C-060">
+      <polyline points="501,94 621,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="519" y="85" width="84" height="18" fill="#ffffff" />
+      <text class="label" x="561" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">är en del av</text>
+    </g>
+    <g class="arrow" data-from="C-162" data-to="C-161">
+      <polyline points="221,74 341,74" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="235.5" y="65" width="91" height="18" fill="#ffffff" />
+      <text class="label" x="281" y="74" font-size="12" text-anchor="middle" dominant-baseline="central">sätter samman</text>
+    </g>
+    <g class="arrow" data-from="C-168" data-to="C-161">
+      <polyline points="200,242 297,242 297,94 341,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="217" y="233" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="248.5" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">behandlar</text>
+    </g>
+    <g class="arrow" data-from="C-197" data-to="C-161">
+      <polyline points="200,390 317,390 317,114 341,114" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="227" y="381" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="258.5" y="390" font-size="12" text-anchor="middle" dominant-baseline="central">gäller en</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="474" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="481" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="496" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="503" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

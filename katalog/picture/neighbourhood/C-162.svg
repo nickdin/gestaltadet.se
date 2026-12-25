@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 819 370" width="819" height="370" font-family="sans-serif">
+  <title>Sammanställning C-162</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="819" height="370" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-162">
+      <rect x="329" y="40" width="181" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="419.5" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Sammanställning</text>
+    </g>
+    <g class="box" data-store-id="C-085">
+      <rect x="649" y="40" width="170" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="734" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Representation</text>
+    </g>
+    <g class="box" data-store-id="C-161">
+      <rect x="649" y="188" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="729" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Uppgift</text>
+    </g>
+    <g class="box" data-store-id="C-168">
+      <rect x="40" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Behandling</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-162" data-to="C-085">
+      <polyline points="510,84 649,84" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="541" y="75" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="579.5" y="84" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-162" data-to="C-161">
+      <polyline points="510,104 534,104 534,242 649,242" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="546" y="233" width="91" height="18" fill="#ffffff" />
+      <text class="label" x="591.5" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">sätter samman</text>
+    </g>
+    <g class="arrow" data-from="C-168" data-to="C-162">
+      <polyline points="200,94 329,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="212" y="85" width="105" height="18" fill="#ffffff" />
+      <text class="label" x="264.5" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">ger upphov till</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="326" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="333" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="348" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="355" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

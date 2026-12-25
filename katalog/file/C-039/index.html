@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metamodell C-039 - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Metamodell <small>C-039</small></h1>
+<p class="definition">modell som definierar vilka typer av <span class="term-mark" tabindex="0">arkitekturelement<span class="term-box" role="tooltip"><a href="../C-034/index.html">Arkitekturelement</a> <span class="term-definition">beståndsdel av en arkitektur, av en typ som en metamodell definierar</span></span></span> och relationer en <span class="term-mark" tabindex="0">arkitekturbeskrivning<span class="term-box" role="tooltip"><a href="../C-035/index.html">Arkitekturbeskrivning</a> <span class="term-definition">beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer</span></span></span> får använda</p>
+<h2>Relaterat</h2>
+<ul>
+<li><a href="../C-034/index.html">Arkitekturelement <small>C-034</small></a> <span class="relation-label">(definierar typerna av)</span></li>
+</ul>
+<h2>Relaterat, angivet av det andra begreppet</h2>
+<ul>
+<li><a href="../C-035/index.html">Arkitekturbeskrivning <small>C-035</small></a> <span class="relation-label">(följer)</span></li>
+<li><a href="../C-212/index.html">Notation <small>C-212</small></a> <span class="relation-label">(står för typerna i)</span></li>
+</ul>
+<h2>Exempel</h2>
+<p>katalogen själv, metamodellen i ArchiMate®, i BPMN™ och hos DIGG.</p>
+<h2>Anmärkning</h2>
+<p>Katalogen är GestaltaDets metamodell: dess elementtyper, dess relationstyper och vad varje perspektiv täcker. Modelleringsspråket ArchiMate® har en annan metamodell.</p>
+<p>Lagret rymmer bara beskrivningar som följer katalogens metamodell. En beskrivning som följer en annan metamodell översätts genom en mappningstabell innan den tas in. Exempel: bostadsbolagets konsult ritar felanmälan i modelleringsspråket ArchiMate. Ritningen är en <span class="term-mark" tabindex="0">arkitekturbeskrivning<span class="term-box" role="tooltip"><a href="../C-035/index.html">Arkitekturbeskrivning</a> <span class="term-definition">beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer</span></span></span> som följer det språkets metamodell. När bolaget tar in den i sin <span class="term-mark" tabindex="0">målarkitektur<span class="term-box" role="tooltip"><a href="../C-054/index.html">Målarkitektur</a> <span class="term-definition">arkitekturbeskrivning som avser tidsperspektivet målläge och uttrycker den avsedda arkitekturen hos ett arkitekturobjekt</span></span></span> översätts varje typ i ritningen till en typ i katalogen.</p>
+<p>En mappningstabell översätter mellan två metamodeller, typ för typ. Den säger ingenting om symboler.</p>
+<p>Metamodellen avgör vad en organisation kan säga om sig själv. Ett bostadsbolag som väljer en metamodell utan <span class="term-mark" tabindex="0">beslutslogik<span class="term-box" role="tooltip"><a href="../C-178/index.html">Beslutslogik</a> <span class="term-definition">återanvändbar regel för hur ett utfall bestäms ur indata</span></span></span> (<a href="../C-178/index.html">Beslutslogik <small>C-178</small></a>) kan inte beskriva hur hyran bestäms som en <span class="term-mark" tabindex="0">regel<span class="term-box" role="tooltip"><a href="../C-020/index.html">Regel</a> <span class="term-definition">styrmedel som binärt anger vad som ska gälla eller inte gälla</span></span></span> bolaget återanvänder.</p>
+<p><span class="term-mark" tabindex="0">Notationen<span class="term-box" role="tooltip"><a href="../C-212/index.html">Notation</a> <span class="term-definition">uppsättning symboler, med regler för hur de används, som arkitekturelement och relationer ritas med i ett diagram</span></span></span> (<a href="../C-212/index.html">Notation <small>C-212</small></a>) är ingen del av metamodellen. ISO 42010:s model kind rymmer både metamodellen och <span class="term-mark" tabindex="0">notationen<span class="term-box" role="tooltip"><a href="../C-212/index.html">Notation</a> <span class="term-definition">uppsättning symboler, med regler för hur de används, som arkitekturelement och relationer ritas med i ett diagram</span></span></span>, och katalogen håller isär dem.</p>
+<p>ArchiMate är ett registrerat varumärke som tillhör The Open Group.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Alla avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+<h2>Visas i diagrammen</h2>
+<ul>
+<li><a href="../../drawings/index.html#layout-Arkitektur-Arkitektur-beskrivningens-form">Arkitektur beskrivningens form</a></li>
+<li><a href="../../drawings/index.html#layout-Principer-Begreppsmodell-arkitekturprinciper">Begreppsmodell arkitekturprinciper</a></li>
+</ul>
+<h2>Närhet</h2>
+<figure class="picture">
+<a class="full-size" href="../../picture/neighbourhood/C-039.svg" target="_blank" rel="noopener" title="Öppna bilden i full storlek" aria-label="Öppna bilden i full storlek"><svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 941 370" width="941" height="370" font-family="sans-serif">
+  <title>Metamodell C-039</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="941" height="370" fill="#ffffff" />
+  <g class="boxes">
+    <a href="index.html">
+      <g class="box" data-store-id="C-039">
+        <rect x="407" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+        <text x="487" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Metamodell</text>
+      </g>
+    </a>
+    <a href="../C-034/index.html">
+      <g class="box" data-store-id="C-034">
+        <rect x="738" y="40" width="203" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="839.5" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Arkitekturelement</text>
+      </g>
+    </a>
+    <a href="../C-035/index.html">
+      <g class="box" data-store-id="C-035">
+        <rect x="40" y="40" width="247" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="163.5" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Arkitekturbeskrivning</text>
+      </g>
+    </a>
+    <a href="../C-212/index.html">
+      <g class="box" data-store-id="C-212">
+        <rect x="40" y="188" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="120" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Notation</text>
+      </g>
+    </a>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-039" data-to="C-034">
+      <polyline points="567,94 738,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="579" y="85" width="147" height="18" fill="#ffffff" />
+      <text class="label" x="652.5" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">definierar typerna av</text>
+    </g>
+    <g class="arrow" data-from="C-035" data-to="C-039">
+      <polyline points="287,84 407,84" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="326" y="75" width="42" height="18" fill="#ffffff" />
+      <text class="label" x="347" y="84" font-size="12" text-anchor="middle" dominant-baseline="central">följer</text>
+    </g>
+    <g class="arrow" data-from="C-212" data-to="C-039">
+      <polyline points="200,242 383,242 383,104 407,104" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="228.5" y="233" width="126" height="18" fill="#ffffff" />
+      <text class="label" x="291.5" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">står för typerna i</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="326" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="333" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="348" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="355" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg></a>
+</figure>
+<p><a href="../../catalogue/centre=C-039/index.html">Öppna i katalogen</a></p>
+<div class="graph-host" data-graph="{&quot;centre&quot;:&quot;C-039&quot;,&quot;step&quot;:1,&quot;source&quot;:&quot;../../catalogue/graph/centre=C-039&quot;,&quot;nodes&quot;:[{&quot;id&quot;:&quot;C-034&quot;,&quot;lines&quot;:[&quot;Arkitekturelement&quot;],&quot;x&quot;:7084,&quot;y&quot;:630,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;../C-034/index.html&quot;,&quot;relations&quot;:3},{&quot;id&quot;:&quot;C-035&quot;,&quot;lines&quot;:[&quot;Arkitekturbeskrivning&quot;],&quot;x&quot;:3673,&quot;y&quot;:630,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;../C-035/index.html&quot;,&quot;relations&quot;:11},{&quot;id&quot;:&quot;C-039&quot;,&quot;lines&quot;:[&quot;Metamodell&quot;],&quot;x&quot;:5352,&quot;y&quot;:1606,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;index.html&quot;,&quot;relations&quot;:3},{&quot;id&quot;:&quot;C-212&quot;,&quot;lines&quot;:[&quot;Notation&quot;],&quot;x&quot;:1908,&quot;y&quot;:4290,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;../C-212/index.html&quot;,&quot;relations&quot;:2}],&quot;lines&quot;:[{&quot;from&quot;:&quot;C-035&quot;,&quot;to&quot;:&quot;C-039&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: följer&quot;},{&quot;from&quot;:&quot;C-039&quot;,&quot;to&quot;:&quot;C-034&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: definierar typerna av&quot;},{&quot;from&quot;:&quot;C-212&quot;,&quot;to&quot;:&quot;C-039&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: står för typerna i&quot;}],&quot;key&quot;:{&quot;colours&quot;:[{&quot;text&quot;:&quot;Strategiperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#dae8fc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Verksamhetsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#d5e8d4&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Informationsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#fff2cc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Applikationsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#f8cecc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Teknikperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#e1d5e7&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Upplevelseperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#ffe6cc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Förändringsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#d0e7e8&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Begreppsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#f5f5dc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;typ som inget perspektiv täcker, markerad ”typ”&quot;,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;begrepp&quot;,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false}],&quot;kinds&quot;:[&quot;generic&quot;,&quot;partitive&quot;,&quot;associative&quot;]}}" data-words="{&quot;step1&quot;:&quot;1 steg&quot;,&quot;step2&quot;:&quot;2 steg&quot;,&quot;step3&quot;:&quot;3 steg&quot;,&quot;stepAll&quot;:&quot;Alla&quot;,&quot;stepsLabel&quot;:&quot;Steg ut från mitten&quot;,&quot;graphLabel&quot;:&quot;Katalogens graf&quot;,&quot;legend&quot;:&quot;Teckenförklaring&quot;,&quot;fit&quot;:&quot;Passa in&quot;,&quot;touchHint&quot;:&quot;Nyp med två fingrar för att zooma; dra i bakgrunden med ett finger för att flytta bilden.&quot;,&quot;notShown&quot;:&quot;Grafen kunde inte visas {steps} ut: {problem}.&quot;,&quot;largerMoreRelations&quot;:&quot;En större cirkel har fler relationer&quot;,&quot;kind_generic&quot;:&quot;generisk&quot;,&quot;kind_partitive&quot;:&quot;partitiv&quot;,&quot;kind_hierarchical&quot;:&quot;hierarkisk&quot;,&quot;kind_associative&quot;:&quot;associativ&quot;}">
+<link rel="stylesheet" href="../../static/graph.css">
+<link rel="stylesheet" href="../../static/theme.css">
+<p class="graph-hint" hidden>Håll in Ctrl (⌘ på en Mac) och vrid hjulet för att zooma; dra i bakgrunden för att flytta bilden.</p>
+<script src="../../static/graph.js" defer></script>
+</div>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-039</td></tr>
+<tr><th>term</th><td>Metamodell</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>Metamodell</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>source</th><td>catalogue</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>modell som definierar vilka typer av arkitekturelement och relationer en arkitekturbeskrivning får använda</td></tr>
+<tr><th>associative</th><td><ul>
+<li><table>
+<tr><th>concept</th><td><a href="../C-034/index.html">Arkitekturelement <small>C-034</small></a></td></tr>
+<tr><th>label</th><td>definierar typerna av</td></tr>
+</table></li>
+</ul></td></tr>
+</table>
+</details>
+<p class="last-changed">Senast ändrad 2026-12-10</p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

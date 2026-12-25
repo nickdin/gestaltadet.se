@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 570 518" width="570" height="518" font-family="sans-serif">
+  <title>Process C-070</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="570" height="518" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-070">
+      <rect x="410" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="490" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Process</text>
+    </g>
+    <g class="box" data-store-id="C-130">
+      <rect x="40" y="40" width="214" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="147" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Verksamhetsprocess</text>
+    </g>
+    <g class="box" data-store-id="C-131">
+      <rect x="40" y="188" width="225" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="152.5" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Applikationsprocess</text>
+    </g>
+    <g class="box" data-store-id="C-132">
+      <rect x="40" y="336" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="390" font-size="14" text-anchor="middle" dominant-baseline="central">Teknikprocess</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-130" data-to="C-070">
+      <polyline points="254,74 410,74" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="293.5" y="65" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="332" y="74" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-131" data-to="C-070">
+      <polyline points="265,242 366,242 366,94 410,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="277" y="233" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="315.5" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-132" data-to="C-070">
+      <polyline points="200,390 386,390 386,114 410,114" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="254.5" y="381" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="293" y="390" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="474" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="481" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="496" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="503" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

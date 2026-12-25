@@ -1,0 +1,88 @@
+/* GestaltaDets grafiska profil för sajten: färgerna, typen och måtten som gör
+   katalogen till GestaltaDets. Vad valen betyder står i grafisk-profil.md bredvid;
+   den här filen är källan till värdena. Den finns i två lika kopior, en i
+   katalog/docs/ och en i hemsida/docs/. En ändring görs i båda, annars ser
+   katalogen och hemsidan olika ut.
+
+   Hur filen når sidorna står i grafisk-profil.md, under "Hur profilen når
+   sidorna". Allt som inte står här är interlinguas: tabeller, listor,
+   formulär, bildvisning. */
+
+:root {
+  --gd-bakgrund: #FCFCFC;       /* nästan vitt papper, aldrig rent vitt */
+  --gd-text: #111111;           /* nästan svart, aldrig rent svart */
+  --gd-text-sekundar: #555555;  /* sekundär text, förklaringar */
+  --gd-linje: #D9D9D9;          /* tunna gränser och tabellinjer */
+  --gd-yta: #F5F5F3;            /* kodrutor och andra ytor, papperet ett steg mörkare */
+  --gd-accent: #C8401E;         /* sajtens enda färg: id:n, sidan läsaren är på, länken under pekaren */
+  --gd-antikva: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;  /* den antikva läsarens enhet redan har */
+  --gd-grotesk: system-ui, sans-serif;                                             /* enhetens eget typsnitt utan klackar */
+  /* Ikonen i sidhuvudet: samma teckning som docs/ikon.svg, inskriven här eftersom en stilmall inte kan
+     bära egna filer (interlingua #1771). Ändras teckningen ändras den på båda ställena. */
+  --gd-ikon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M50 14 L14 14 L14 50 L50 50 L50 32 L32 32' fill='none' stroke='%23C8401E' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='14' r='6.5' fill='%23111111'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='%23111111'/%3E%3Ccircle cx='14' cy='50' r='6.5' fill='%23111111'/%3E%3Ccircle cx='50' cy='50' r='6.5' fill='%23111111'/%3E%3Ccircle cx='50' cy='32' r='6.5' fill='%23111111'/%3E%3Ccircle cx='32' cy='32' r='6.5' fill='%23111111'/%3E%3C/svg%3E");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --gd-bakgrund: #151515;     /* nästan svart, papperets motsvarighet */
+    --gd-text: #ECEAE6;         /* benvit */
+    --gd-text-sekundar: #A8A8A8;
+    --gd-linje: #333333;
+    --gd-yta: #1E1E1E;
+    --gd-accent: #F0764F;       /* accenten ljusare, läsbar som text på det mörka */
+    --gd-ikon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M50 14 L14 14 L14 50 L50 50 L50 32 L32 32' fill='none' stroke='%23F0764F' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='14' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='14' cy='50' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='50' cy='50' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='50' cy='32' r='6.5' fill='%23ECEAE6'/%3E%3Ccircle cx='32' cy='32' r='6.5' fill='%23ECEAE6'/%3E%3C/svg%3E");
+  }
+}
+
+/* Profilens värden i interlinguas egna variabler. page.css och graph.css
+   använder dem i alla sina regler, så sidan byter utseende utan att reglerna
+   skrivs om här. Variablerna som inte står här behåller interlinguas värden. */
+:root {
+  --color-text: var(--gd-text);
+  --color-background: var(--gd-bakgrund);
+  --color-link: var(--gd-text);
+  --color-link-visited: var(--gd-text);
+  --color-link-active: var(--gd-accent);
+  --color-rule: var(--gd-linje);
+  --color-rule-light: var(--gd-linje);
+  --color-wash: var(--gd-yta);
+  --color-menu-mark: var(--gd-accent);  /* strecket under den sida läsaren är på */
+  --font-body: var(--gd-antikva);
+  --font-size: 1.1875rem;   /* 19 px: antikvan behöver en punkt mer än grotesken */
+  --line-height: 1.58;
+}
+
+/* Regler för det interlinguas variabler inte når: rubrikerna, sidhuvudet,
+   ordmärket, id:na, länken under pekaren, versionsväljarens etikett och
+   kryssrutelistans ram. */
+
+h1, h2, h3, h4 {
+  color: var(--gd-text);
+  font-weight: 500;       /* normal vikt där antikvan saknar en mellanvikt; storleken bär rubriken */
+  text-transform: none;   /* aldrig enbart versaler */
+}
+
+/* Sidhuvudet är gränssnitt och står i grotesk; ordmärket är namnet och står i
+   antikva som rubrikerna. Ikonen står till vänster om ordmärket. */
+header { font-family: var(--gd-grotesk); font-size: 1rem; }
+header .site, header .site a { font-family: var(--gd-antikva); font-size: 1.5rem; font-weight: 500; color: var(--gd-text); text-decoration: none; }
+header .site a::before { content: ""; display: inline-block; width: 1.4em; height: 1.4em; margin-right: .4em; vertical-align: -.36em; background: var(--gd-ikon) center / contain no-repeat; }
+.switcher-label { color: var(--gd-text-sekundar); opacity: 1; }
+
+/* Ett begrepps id står i grotesk. Bredvid namnet i en länk bär det accenten;
+   i sidans rubrik är det litet och grått, så att namnet är rubriken. Länkarna
+   är svarta och understrukna; accenten visar bara den länk pekaren är över. */
+main a small, main h1 small { font-family: var(--gd-grotesk); }
+main a small { color: var(--gd-accent); }
+main h1 small { color: var(--gd-text-sekundar); font-size: 1rem; vertical-align: middle; }
+main a:hover { color: var(--gd-accent); }
+
+/* Kryssrutelistan ritar sin ram med interlinguas starka linjefärg, som också
+   ramar in definitionen. Profilen ger bara listan den tunna linjen. */
+.tick-list { border-color: var(--gd-linje); }
+
+/* Raden och märket för en text som är skriven av AI och inte granskad har en
+   egen dämpad färg: den grå färgen för förklaringar, ingen varningsfärg. Raden
+   och märkena för de tre andra lägena står i sidans textfärg, blandad med lite
+   av bakgrundens färg. */
+.authorship-ai-unreviewed a { color: var(--gd-text-sekundar); }

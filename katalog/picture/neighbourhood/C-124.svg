@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 545 666" width="545" height="666" font-family="sans-serif">
+  <title>Disciplin C-124</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="545" height="666" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-124">
+      <rect x="385" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="465" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Disciplin</text>
+    </g>
+    <g class="box" data-store-id="C-116">
+      <rect x="40" y="40" width="225" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="152.5" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Arkitekturdisciplin</text>
+    </g>
+    <g class="box" data-store-id="C-150">
+      <rect x="40" y="188" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Tjänstedesign</text>
+    </g>
+    <g class="box" data-store-id="C-125">
+      <rect x="40" y="336" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="390" font-size="14" text-anchor="middle" dominant-baseline="central">Kompetens</text>
+    </g>
+    <g class="box" data-store-id="C-196">
+      <rect x="40" y="484" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="538" font-size="14" text-anchor="middle" dominant-baseline="central">Arbetssätt</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-116" data-to="C-124">
+      <polyline points="265,64 385,64" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="286.5" y="55" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="325" y="64" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-150" data-to="C-124">
+      <polyline points="200,242 321,242 321,84 385,84" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="222" y="233" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="260.5" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-125" data-to="C-124">
+      <polyline points="200,390 341,390 341,104 385,104" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="239" y="381" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="270.5" y="390" font-size="12" text-anchor="middle" dominant-baseline="central">hämtas ur</text>
+    </g>
+    <g class="arrow" data-from="C-196" data-to="C-124">
+      <polyline points="200,538 361,538 361,124 385,124" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="252.5" y="529" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="280.5" y="538" font-size="12" text-anchor="middle" dominant-baseline="central">hör till</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="622" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="629" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="644" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="651" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

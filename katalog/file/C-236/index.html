@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konceptuell abstraktionsgrad C-236 - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Konceptuell abstraktionsgrad <small>C-236</small></h1>
+<span class="authorship authorship-mark authorship-ai-approved"><a href="../../authorship/index.html">AI · godkänd 2026-12-10</a></span>
+<p class="definition"><span class="term-mark" tabindex="0">abstraktionsgrad<span class="term-box" role="tooltip"><a href="../C-038/index.html">Abstraktionsgrad</a> <span class="term-definition">egenskap hos en arkitekturbeskrivning eller ett arkitekturelement som anger om den är konceptuell, logisk eller fysisk</span></span></span> där en <span class="term-mark" tabindex="0">arkitekturbeskrivning<span class="term-box" role="tooltip"><a href="../C-035/index.html">Arkitekturbeskrivning</a> <span class="term-definition">beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer</span></span></span> eller ett <span class="term-mark" tabindex="0">arkitekturelement<span class="term-box" role="tooltip"><a href="../C-034/index.html">Arkitekturelement</a> <span class="term-definition">beståndsdel av en arkitektur, av en typ som en metamodell definierar</span></span></span> säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det</p>
+<h2>Är en sorts</h2>
+<ul>
+<li><a href="../C-038/index.html">Abstraktionsgrad <small>C-038</small></a></li>
+</ul>
+<h2>Anmärkning</h2>
+<p>Ett av de tre <span class="term-mark" tabindex="0">värdena<span class="term-box" role="tooltip"><a href="../C-195/index.html">Värde</a> <span class="term-definition">nytta som det en produkt levererar ger sin mottagare och som går att mäta</span></span></span> hos <span class="term-mark" tabindex="0">abstraktionsgraden<span class="term-box" role="tooltip"><a href="../C-038/index.html">Abstraktionsgrad</a> <span class="term-definition">egenskap hos en arkitekturbeskrivning eller ett arkitekturelement som anger om den är konceptuell, logisk eller fysisk</span></span></span> (<a href="../C-038/index.html">Abstraktionsgrad <small>C-038</small></a>), det som lämnar mest öppet.</p>
+<p>Ett konceptuellt element vet ännu inte vilken sort det blir. Stöd för felanmälan hos bostadsbolaget kan <span class="term-mark" tabindex="0">realiseras av<span class="term-box" role="tooltip"><a href="../C-094/index.html">realiseras av</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement förverkligas av ett annat, mer konkret arkitekturelement</span></span></span> ett system eller av en blankett. Först på <span class="term-mark" tabindex="0">logisk abstraktionsgrad<span class="term-box" role="tooltip"><a href="../C-237/index.html">Logisk abstraktionsgrad</a> <span class="term-definition">abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det</span></span></span> (<a href="../C-237/index.html">Logisk abstraktionsgrad <small>C-237</small></a>) är det valt.</p>
+<p>Konceptuell betyder inte grov. Ett <span class="term-mark" tabindex="0">diagram<span class="term-box" role="tooltip"><a href="../C-106/index.html">Diagram</a> <span class="term-definition">bild, ritad i ett verktyg, som visar delar av en eller flera arkitekturvyer i en arkitekturbeskrivning</span></span></span> över alla <span class="term-mark" tabindex="0">uppgifter<span class="term-box" role="tooltip"><a href="../C-161/index.html">Uppgift</a> <span class="term-definition">information om en enskild egenskap hos en företeelse, den minsta enhet ett informationsobjekt består av</span></span></span> i <span class="term-mark" tabindex="0">informationsobjektet<span class="term-box" role="tooltip"><a href="../C-060/index.html">Informationsobjekt</a> <span class="term-definition">avgränsad mängd information som verksamheten hanterar som en enhet</span></span></span> Ansökan är konceptuellt så länge det bara säger vad Ansökan är.</p>
+<p>Ett samband mellan två element finns redan här. Att Analysenheten tar fram statistik ur Ansökan är konceptuellt, för det säger vad som görs och inget om hur.</p>
+<h2>Exempel</h2>
+<p>förmågan Analys hos Myndigheten för föreningsstöd; förvaring av jourlistan; stöd för felanmälan; <span class="term-mark" tabindex="0">informationsobjektet<span class="term-box" role="tooltip"><a href="../C-060/index.html">Informationsobjekt</a> <span class="term-definition">avgränsad mängd information som verksamheten hanterar som en enhet</span></span></span> Felanmälan.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Övriga avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+<h2>Närhet</h2>
+<figure class="picture">
+<a class="full-size" href="../../picture/neighbourhood/C-236.svg" target="_blank" rel="noopener" title="Öppna bilden i full storlek" aria-label="Öppna bilden i full storlek"><svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 676 222" width="676" height="222" font-family="sans-serif">
+  <title>Konceptuell abstraktionsgrad C-236</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="676" height="222" fill="#ffffff" />
+  <g class="boxes">
+    <a href="index.html">
+      <g class="box" data-store-id="C-236">
+        <rect x="40" y="40" width="324" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+        <text x="202" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Konceptuell abstraktionsgrad</text>
+      </g>
+    </a>
+    <a href="../C-038/index.html">
+      <g class="box" data-store-id="C-038">
+        <rect x="484" y="40" width="192" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="580" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Abstraktionsgrad</text>
+      </g>
+    </a>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-236" data-to="C-038">
+      <polyline points="364,94 484,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="385.5" y="85" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="424" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="178" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="185" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="200" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="207" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg></a>
+</figure>
+<p><a href="../../catalogue/centre=C-236/index.html">Öppna i katalogen</a></p>
+<div class="graph-host" data-graph="{&quot;centre&quot;:&quot;C-236&quot;,&quot;step&quot;:1,&quot;source&quot;:&quot;../../catalogue/graph/centre=C-236&quot;,&quot;nodes&quot;:[{&quot;id&quot;:&quot;C-038&quot;,&quot;lines&quot;:[&quot;Abstraktionsgrad&quot;],&quot;x&quot;:5368,&quot;y&quot;:1362,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;../C-038/index.html&quot;,&quot;relations&quot;:4},{&quot;id&quot;:&quot;C-236&quot;,&quot;lines&quot;:[&quot;Konceptuell abstraktionsgrad&quot;],&quot;x&quot;:202,&quot;y&quot;:23322,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;index.html&quot;,&quot;relations&quot;:1}],&quot;lines&quot;:[{&quot;from&quot;:&quot;C-236&quot;,&quot;to&quot;:&quot;C-038&quot;,&quot;kind&quot;:&quot;generic&quot;,&quot;label&quot;:&quot;generisk&quot;}],&quot;key&quot;:{&quot;colours&quot;:[{&quot;text&quot;:&quot;Strategiperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#dae8fc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Verksamhetsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#d5e8d4&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Informationsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#fff2cc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Applikationsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#f8cecc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Teknikperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#e1d5e7&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Upplevelseperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#ffe6cc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Förändringsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#d0e7e8&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Begreppsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#f5f5dc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;typ som inget perspektiv täcker, markerad ”typ”&quot;,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;begrepp&quot;,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false}],&quot;kinds&quot;:[&quot;generic&quot;,&quot;partitive&quot;,&quot;associative&quot;]}}" data-words="{&quot;step1&quot;:&quot;1 steg&quot;,&quot;step2&quot;:&quot;2 steg&quot;,&quot;step3&quot;:&quot;3 steg&quot;,&quot;stepAll&quot;:&quot;Alla&quot;,&quot;stepsLabel&quot;:&quot;Steg ut från mitten&quot;,&quot;graphLabel&quot;:&quot;Katalogens graf&quot;,&quot;legend&quot;:&quot;Teckenförklaring&quot;,&quot;fit&quot;:&quot;Passa in&quot;,&quot;touchHint&quot;:&quot;Nyp med två fingrar för att zooma; dra i bakgrunden med ett finger för att flytta bilden.&quot;,&quot;notShown&quot;:&quot;Grafen kunde inte visas {steps} ut: {problem}.&quot;,&quot;largerMoreRelations&quot;:&quot;En större cirkel har fler relationer&quot;,&quot;kind_generic&quot;:&quot;generisk&quot;,&quot;kind_partitive&quot;:&quot;partitiv&quot;,&quot;kind_hierarchical&quot;:&quot;hierarkisk&quot;,&quot;kind_associative&quot;:&quot;associativ&quot;}">
+<link rel="stylesheet" href="../../static/graph.css">
+<link rel="stylesheet" href="../../static/theme.css">
+<p class="graph-hint" hidden>Håll in Ctrl (⌘ på en Mac) och vrid hjulet för att zooma; dra i bakgrunden för att flytta bilden.</p>
+<script src="../../static/graph.js" defer></script>
+</div>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-236</td></tr>
+<tr><th>term</th><td>Konceptuell abstraktionsgrad</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>Konceptuell abstraktionsgrad</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>source</th><td>concept change</td></tr>
+<tr><th>status</th><td>preferred</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det</td></tr>
+<tr><th>generic</th><td><a href="../C-038/index.html">Abstraktionsgrad <small>C-038</small></a></td></tr>
+<tr><th>authorship</th><td><table>
+<tr><th>definition</th><td><table>
+<tr><th>state</th><td>ai-approved</td></tr>
+<tr><th>approved</th><td>2026-12-10</td></tr>
+<tr><th>wording</th><td>2f5ccdd31a1ef1d278362b478d0ed06be314e4d0db60d309c8a196f44ab21bb2</td></tr>
+</table></td></tr>
+</table></td></tr>
+</table>
+</details>
+<p class="last-changed">Senast ändrad 2026-12-10</p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

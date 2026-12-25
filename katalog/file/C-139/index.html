@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applikationsgränssnitt C-139 - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Applikationsgränssnitt <small>C-139</small></h1>
+<p class="definition"><span class="term-mark" tabindex="0">gränssnitt<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span> där en <span class="term-mark" tabindex="0">applikation<span class="term-box" role="tooltip"><a href="../C-071/index.html">Applikation</a> <span class="term-definition">avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt</span></span></span> gör sina <span class="term-mark" tabindex="0">tjänster<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> tillgängliga</p>
+<p class="concept-kind">En elementtyp</p>
+<h2>Är en sorts</h2>
+<ul>
+<li><a href="../C-076/index.html">Gränssnitt <small>C-076</small></a></li>
+</ul>
+<h2>Relaterat, angivet av det andra begreppet</h2>
+<ul>
+<li><a href="../C-071/index.html">Applikation <small>C-071</small></a> <span class="relation-label">(består av)</span></li>
+<li><a href="../C-071/index.html">Applikation <small>C-071</small></a> <span class="relation-label">(använder)</span></li>
+<li><a href="../C-128/index.html">Applikationstjänst <small>C-128</small></a> <span class="relation-label">(nås genom)</span></li>
+<li><a href="../C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a> <span class="relation-label">(använder)</span></li>
+<li><a href="../C-157/index.html">Verksamhetsbeteende <small>C-157</small></a> <span class="relation-label">(använder)</span></li>
+<li><a href="../C-138/index.html">Verksamhetsgränssnitt <small>C-138</small></a> <span class="relation-label">(realiseras av)</span></li>
+</ul>
+<h2>Anmärkning</h2>
+<p>En <span class="term-mark" tabindex="0">applikation<span class="term-box" role="tooltip"><a href="../C-071/index.html">Applikation</a> <span class="term-definition">avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt</span></span></span> (<a href="../C-071/index.html">Applikation <small>C-071</small></a>) <span class="term-mark" tabindex="0">består av<span class="term-box" role="tooltip"><a href="../C-062/index.html">består av</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement har ett annat arkitekturelement som del</span></span></span> (<a href="../C-062/index.html">består av <small>C-062</small></a>) sina <span class="term-mark" tabindex="0">gränssnitt<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span>, och varje <span class="term-mark" tabindex="0">gränssnitt<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span> hör till exakt en <span class="term-mark" tabindex="0">applikation<span class="term-box" role="tooltip"><a href="../C-071/index.html">Applikation</a> <span class="term-definition">avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt</span></span></span>. Anta att Föreningsregistret hos Myndigheten för föreningsstöd har ett API för andra system och en sökbild för handläggare. Avvecklar myndigheten Föreningsregistret försvinner båda.</p>
+<p>En <span class="term-mark" tabindex="0">applikationstjänst<span class="term-box" role="tooltip"><a href="../C-128/index.html">Applikationstjänst</a> <span class="term-definition">tjänst som en applikation ger sin omgivning</span></span></span> (<a href="../C-128/index.html">Applikationstjänst <small>C-128</small></a>) <span class="term-mark" tabindex="0">nås genom<span class="term-box" role="tooltip"><a href="../C-230/index.html">nås genom</a> <span class="term-definition">relationstyp som anger vilket gränssnitt en tjänst görs tillgänglig i</span></span></span> (<a href="../C-230/index.html">nås genom <small>C-230</small></a>) de <span class="term-mark" tabindex="0">gränssnitt<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span> där den finns. Slå upp förening <span class="term-mark" tabindex="0">nås genom<span class="term-box" role="tooltip"><a href="../C-230/index.html">nås genom</a> <span class="term-definition">relationstyp som anger vilket gränssnitt en tjänst görs tillgänglig i</span></span></span> både API:et och sökbilden.</p>
+<p>Den som <span class="term-mark" tabindex="0">använder<span class="term-box" role="tooltip"><a href="../C-095/index.html">använder</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement nyttjar den funktionalitet ett annat arkitekturelement tillhandahåller</span></span></span> (<a href="../C-095/index.html">använder <small>C-095</small></a>) <span class="term-mark" tabindex="0">tjänsten<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> får också använda ett av <span class="term-mark" tabindex="0">gränssnitten<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span>, men bara när <span class="term-mark" tabindex="0">tjänsten<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> har flera. Ärendesystemet <span class="term-mark" tabindex="0">använder<span class="term-box" role="tooltip"><a href="../C-095/index.html">använder</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement nyttjar den funktionalitet ett annat arkitekturelement tillhandahåller</span></span></span> Slå upp förening och API:et. <span class="term-mark" tabindex="0">Handläggningen<span class="term-box" role="tooltip"><a href="../C-160/index.html">Handläggning</a> <span class="term-definition">verksamhetsbeteende kring ett enskilt ärende, med start och slut, vars steg väljs efter hand</span></span></span> Pröva en ansökan <span class="term-mark" tabindex="0">använder<span class="term-box" role="tooltip"><a href="../C-095/index.html">använder</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement nyttjar den funktionalitet ett annat arkitekturelement tillhandahåller</span></span></span> Slå upp förening och sökbilden. Vill myndigheten stänga API:et visar lagret att Ärendesystemet drabbas. Har <span class="term-mark" tabindex="0">tjänsten<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> ett enda <span class="term-mark" tabindex="0">gränssnitt<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span> följer vägen av <span class="term-mark" tabindex="0">tjänsten<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> och ritas inte.</p>
+<p>Är ingen <span class="term-mark" tabindex="0">applikationstjänst<span class="term-box" role="tooltip"><a href="../C-128/index.html">Applikationstjänst</a> <span class="term-definition">tjänst som en applikation ger sin omgivning</span></span></span> namngiven ritas användningen mot <span class="term-mark" tabindex="0">applikationen<span class="term-box" role="tooltip"><a href="../C-071/index.html">Applikation</a> <span class="term-definition">avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt</span></span></span>, aldrig mot <span class="term-mark" tabindex="0">gränssnittet<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span>. Fastighetssystemet hos Brinkstadsbostäder <span class="term-mark" tabindex="0">använder<span class="term-box" role="tooltip"><a href="../C-095/index.html">använder</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement nyttjar den funktionalitet ett annat arkitekturelement tillhandahåller</span></span></span> Ekonomisystemet, inte Ekonomisystemets API.</p>
+<p><span class="term-mark" tabindex="0">Gränssnittet<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span> är frivilligt att rita. Den som inte behöver det ritar bara <span class="term-mark" tabindex="0">applikationen<span class="term-box" role="tooltip"><a href="../C-071/index.html">Applikation</a> <span class="term-definition">avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt</span></span></span> och <span class="term-mark" tabindex="0">tjänsten<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span>.</p>
+<h2>Motsvarigheter</h2>
+<p>Motsvarar Interface och Port i Unified Modeling Language (UML®) när en komponent ger dem: <span class="term-mark" tabindex="0">kontraktet<span class="term-box" role="tooltip"><a href="../C-084/index.html">Överenskommelse</a> <span class="term-definition">formellt eller informellt samförstånd mellan parter om vad som tillhandahålls och på vilka villkor</span></span></span> som ritas som klubban, och punkten det sitter på; operationerna är de <span class="term-mark" tabindex="0">tjänster<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> <span class="term-mark" tabindex="0">gränssnittet<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span> gör tillgängliga. En <span class="term-mark" tabindex="0">tjänst<span class="term-box" role="tooltip"><a href="../C-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span> som är ett eget element <span class="term-mark" tabindex="0">nås genom<span class="term-box" role="tooltip"><a href="../C-230/index.html">nås genom</a> <span class="term-definition">relationstyp som anger vilket gränssnitt en tjänst görs tillgänglig i</span></span></span> (<a href="../C-230/index.html">nås genom <small>C-230</small></a>) <span class="term-mark" tabindex="0">gränssnittet<span class="term-box" role="tooltip"><a href="../C-076/index.html">Gränssnitt</a> <span class="term-definition">punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning</span></span></span>, och de övriga är text.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Alla avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+<h2>Närhet</h2>
+<figure class="picture">
+<a class="full-size" href="../../picture/neighbourhood/C-139.svg" target="_blank" rel="noopener" title="Öppna bilden i full storlek" aria-label="Öppna bilden i full storlek"><svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 1004 814" width="1004" height="814" font-family="sans-serif">
+  <title>Applikationsgränssnitt C-139</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="1004" height="814" fill="#ffffff" />
+  <g class="boxes">
+    <a href="index.html">
+      <g class="box" data-store-id="C-139">
+        <rect x="466" y="40" width="258" height="132" fill="#ffffff" stroke="#333333" stroke-width="3" />
+        <text x="595" y="106" font-size="14" text-anchor="middle" dominant-baseline="central">Applikationsgränssnitt</text>
+      </g>
+    </a>
+    <a href="../C-076/index.html">
+      <g class="box" data-store-id="C-076">
+        <rect x="844" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="924" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Gränssnitt</text>
+      </g>
+    </a>
+    <a href="../C-071/index.html">
+      <g class="box" data-store-id="C-071">
+        <rect x="40" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="120" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Applikation</text>
+      </g>
+    </a>
+    <a href="../C-128/index.html">
+      <g class="box" data-store-id="C-128">
+        <rect x="40" y="188" width="214" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="147" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Applikationstjänst</text>
+      </g>
+    </a>
+    <a href="../C-138/index.html">
+      <g class="box" data-store-id="C-138">
+        <rect x="40" y="336" width="247" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="163.5" y="390" font-size="14" text-anchor="middle" dominant-baseline="central">Verksamhetsgränssnitt</text>
+      </g>
+    </a>
+    <a href="../C-157/index.html">
+      <g class="box" data-store-id="C-157">
+        <rect x="40" y="484" width="225" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="152.5" y="538" font-size="14" text-anchor="middle" dominant-baseline="central">Verksamhetsbeteende</text>
+      </g>
+    </a>
+    <a href="../C-175/index.html">
+      <g class="box" data-store-id="C-175">
+        <rect x="40" y="632" width="236" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+        <text x="158" y="686" font-size="14" text-anchor="middle" dominant-baseline="central">Verksamhetsaktivitet</text>
+      </g>
+    </a>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-139" data-to="C-076">
+      <polyline points="724,106 844,106" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="745.5" y="97" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="784" y="106" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-071" data-to="C-139">
+      <polyline points="200,84 342,84 342,56 466,56" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="239.5" y="75" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="271" y="84" font-size="12" text-anchor="middle" dominant-baseline="central">består av</text>
+    </g>
+    <g class="arrow" data-from="C-071" data-to="C-139">
+      <polyline points="200,104 362,104 362,76 466,76" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="253" y="95" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="281" y="104" font-size="12" text-anchor="middle" dominant-baseline="central">använder</text>
+    </g>
+    <g class="arrow" data-from="C-128" data-to="C-139">
+      <polyline points="254,242 382,242 382,96 466,96" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="286.5" y="233" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="318" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">nås genom</text>
+    </g>
+    <g class="arrow" data-from="C-138" data-to="C-139">
+      <polyline points="287,390 402,390 402,116 466,116" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="299" y="381" width="91" height="18" fill="#ffffff" />
+      <text class="label" x="344.5" y="390" font-size="12" text-anchor="middle" dominant-baseline="central">realiseras av</text>
+    </g>
+    <g class="arrow" data-from="C-157" data-to="C-139">
+      <polyline points="265,538 422,538 422,136 466,136" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="315.5" y="529" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="343.5" y="538" font-size="12" text-anchor="middle" dominant-baseline="central">använder</text>
+    </g>
+    <g class="arrow" data-from="C-175" data-to="C-139">
+      <polyline points="276,686 442,686 442,156 466,156" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="331" y="677" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="359" y="686" font-size="12" text-anchor="middle" dominant-baseline="central">använder</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="770" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="777" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="792" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="799" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg></a>
+</figure>
+<p><a href="../../catalogue/centre=C-139/index.html">Öppna i katalogen</a></p>
+<div class="graph-host" data-graph="{&quot;centre&quot;:&quot;C-139&quot;,&quot;step&quot;:1,&quot;source&quot;:&quot;../../catalogue/graph/centre=C-139&quot;,&quot;nodes&quot;:[{&quot;id&quot;:&quot;C-071&quot;,&quot;lines&quot;:[&quot;Applikation&quot;,&quot;typ&quot;],&quot;x&quot;:12163,&quot;y&quot;:630,&quot;fill&quot;:&quot;#f8cecc&quot;,&quot;type&quot;:true,&quot;perspective&quot;:&quot;C-110&quot;,&quot;href&quot;:&quot;../C-071/index.html&quot;,&quot;relations&quot;:15},{&quot;id&quot;:&quot;C-076&quot;,&quot;lines&quot;:[&quot;Gränssnitt&quot;],&quot;x&quot;:18897,&quot;y&quot;:142,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;../C-076/index.html&quot;,&quot;relations&quot;:3},{&quot;id&quot;:&quot;C-128&quot;,&quot;lines&quot;:[&quot;Applikationstjänst&quot;,&quot;typ&quot;],&quot;x&quot;:13868,&quot;y&quot;:630,&quot;fill&quot;:&quot;#f8cecc&quot;,&quot;type&quot;:true,&quot;perspective&quot;:&quot;C-110&quot;,&quot;href&quot;:&quot;../C-128/index.html&quot;,&quot;relations&quot;:7},{&quot;id&quot;:&quot;C-138&quot;,&quot;lines&quot;:[&quot;Verksamhetsgränssnitt&quot;,&quot;typ&quot;],&quot;x&quot;:10495,&quot;y&quot;:630,&quot;fill&quot;:&quot;#d5e8d4&quot;,&quot;type&quot;:true,&quot;perspective&quot;:&quot;C-109&quot;,&quot;href&quot;:&quot;../C-138/index.html&quot;,&quot;relations&quot;:6},{&quot;id&quot;:&quot;C-139&quot;,&quot;lines&quot;:[&quot;Applikationsgränssnitt&quot;,&quot;typ&quot;],&quot;x&quot;:15568,&quot;y&quot;:1118,&quot;fill&quot;:&quot;#f8cecc&quot;,&quot;type&quot;:true,&quot;perspective&quot;:&quot;C-110&quot;,&quot;href&quot;:&quot;index.html&quot;,&quot;relations&quot;:7},{&quot;id&quot;:&quot;C-157&quot;,&quot;lines&quot;:[&quot;Verksamhetsbeteende&quot;],&quot;x&quot;:8795,&quot;y&quot;:1362,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false,&quot;perspective&quot;:null,&quot;href&quot;:&quot;../C-157/index.html&quot;,&quot;relations&quot;:12},{&quot;id&quot;:&quot;C-175&quot;,&quot;lines&quot;:[&quot;Verksamhetsaktivitet&quot;,&quot;typ&quot;],&quot;x&quot;:158,&quot;y&quot;:9658,&quot;fill&quot;:&quot;#d5e8d4&quot;,&quot;type&quot;:true,&quot;perspective&quot;:&quot;C-109&quot;,&quot;href&quot;:&quot;../C-175/index.html&quot;,&quot;relations&quot;:5}],&quot;lines&quot;:[{&quot;from&quot;:&quot;C-071&quot;,&quot;to&quot;:&quot;C-128&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-071&quot;,&quot;to&quot;:&quot;C-071&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-071&quot;,&quot;to&quot;:&quot;C-139&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: består av&quot;},{&quot;from&quot;:&quot;C-071&quot;,&quot;to&quot;:&quot;C-139&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-128&quot;,&quot;to&quot;:&quot;C-071&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: realiseras av&quot;},{&quot;from&quot;:&quot;C-128&quot;,&quot;to&quot;:&quot;C-139&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: nås genom&quot;},{&quot;from&quot;:&quot;C-138&quot;,&quot;to&quot;:&quot;C-076&quot;,&quot;kind&quot;:&quot;generic&quot;,&quot;label&quot;:&quot;generisk&quot;},{&quot;from&quot;:&quot;C-138&quot;,&quot;to&quot;:&quot;C-139&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: realiseras av&quot;},{&quot;from&quot;:&quot;C-138&quot;,&quot;to&quot;:&quot;C-071&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: realiseras av&quot;},{&quot;from&quot;:&quot;C-139&quot;,&quot;to&quot;:&quot;C-076&quot;,&quot;kind&quot;:&quot;generic&quot;,&quot;label&quot;:&quot;generisk&quot;},{&quot;from&quot;:&quot;C-157&quot;,&quot;to&quot;:&quot;C-128&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-157&quot;,&quot;to&quot;:&quot;C-071&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-157&quot;,&quot;to&quot;:&quot;C-139&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-175&quot;,&quot;to&quot;:&quot;C-157&quot;,&quot;kind&quot;:&quot;partitive&quot;,&quot;label&quot;:&quot;partitiv&quot;},{&quot;from&quot;:&quot;C-175&quot;,&quot;to&quot;:&quot;C-128&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-175&quot;,&quot;to&quot;:&quot;C-071&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;},{&quot;from&quot;:&quot;C-175&quot;,&quot;to&quot;:&quot;C-139&quot;,&quot;kind&quot;:&quot;associative&quot;,&quot;label&quot;:&quot;associativ: använder&quot;}],&quot;key&quot;:{&quot;colours&quot;:[{&quot;text&quot;:&quot;Strategiperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#dae8fc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Verksamhetsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#d5e8d4&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Informationsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#fff2cc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Applikationsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#f8cecc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Teknikperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#e1d5e7&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Upplevelseperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#ffe6cc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Förändringsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#d0e7e8&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;Begreppsperspektiv: dess typer, markerade ”typ”&quot;,&quot;fill&quot;:&quot;#f5f5dc&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;typ som inget perspektiv täcker, markerad ”typ”&quot;,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:true},{&quot;text&quot;:&quot;begrepp&quot;,&quot;fill&quot;:&quot;#d9d9d9&quot;,&quot;type&quot;:false}],&quot;kinds&quot;:[&quot;generic&quot;,&quot;partitive&quot;,&quot;associative&quot;]}}" data-words="{&quot;step1&quot;:&quot;1 steg&quot;,&quot;step2&quot;:&quot;2 steg&quot;,&quot;step3&quot;:&quot;3 steg&quot;,&quot;stepAll&quot;:&quot;Alla&quot;,&quot;stepsLabel&quot;:&quot;Steg ut från mitten&quot;,&quot;graphLabel&quot;:&quot;Katalogens graf&quot;,&quot;legend&quot;:&quot;Teckenförklaring&quot;,&quot;fit&quot;:&quot;Passa in&quot;,&quot;touchHint&quot;:&quot;Nyp med två fingrar för att zooma; dra i bakgrunden med ett finger för att flytta bilden.&quot;,&quot;notShown&quot;:&quot;Grafen kunde inte visas {steps} ut: {problem}.&quot;,&quot;largerMoreRelations&quot;:&quot;En större cirkel har fler relationer&quot;,&quot;kind_generic&quot;:&quot;generisk&quot;,&quot;kind_partitive&quot;:&quot;partitiv&quot;,&quot;kind_hierarchical&quot;:&quot;hierarkisk&quot;,&quot;kind_associative&quot;:&quot;associativ&quot;}">
+<link rel="stylesheet" href="../../static/graph.css">
+<link rel="stylesheet" href="../../static/theme.css">
+<p class="graph-hint" hidden>Håll in Ctrl (⌘ på en Mac) och vrid hjulet för att zooma; dra i bakgrunden för att flytta bilden.</p>
+<script src="../../static/graph.js" defer></script>
+</div>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-139</td></tr>
+<tr><th>term</th><td>Applikationsgränssnitt</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>Applikationsgränssnitt</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>source</th><td>catalogue</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>gränssnitt där en applikation gör sina tjänster tillgängliga</td></tr>
+<tr><th>kind</th><td>element-type</td></tr>
+<tr><th>generic</th><td><a href="../C-076/index.html">Gränssnitt <small>C-076</small></a></td></tr>
+</table>
+</details>
+<p class="last-changed">Senast ändrad 2026-12-10</p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

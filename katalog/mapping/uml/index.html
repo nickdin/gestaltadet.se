@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappningstabell uml - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Mappningstabell uml</h1>
+<h2>Element</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Comment</td><td class="unmapped">Mappas inte: text in the element&#x27;s description</td></tr>
+<tr><td>Constraint</td><td><a href="../../file/C-020/index.html">Regel <small>C-020</small></a></td></tr>
+<tr><td>InstanceSpecification</td><td class="unmapped">Mappas inte: the store describes the type, never the instance: Person is an informationsobjekt, a named person is none of its elements</td></tr>
+<tr><td>Slot</td><td class="unmapped">Mappas inte: as InstanceSpecification</td></tr>
+<tr><td>TemplateSignature</td><td class="unmapped">Mappas inte: templates are the inside</td></tr>
+<tr><td>TemplateBinding</td><td class="unmapped">Mappas inte: as TemplateSignature</td></tr>
+<tr><td>TemplateParameter</td><td class="unmapped">Mappas inte: as TemplateSignature</td></tr>
+<tr><td>ValueSpecification</td><td class="unmapped">Mappas inte: a value or expression, text where it is needed; the program&#x27;s concern otherwise</td></tr>
+<tr><td>OpaqueExpression</td><td class="unmapped">Mappas inte: as ValueSpecification</td></tr>
+<tr><td>LiteralSpecification</td><td class="unmapped">Mappas inte: as ValueSpecification</td></tr>
+<tr><td>Property</td><td><a href="../../file/C-161/index.html">Uppgift <small>C-161</small></a></td></tr>
+<tr><td>Operation</td><td class="unmapped">Mappas inte: what a class does is the application&#x27;s inside; what the application offers its surroundings is an applikationstjänst (C-128) at its gränssnitt</td></tr>
+<tr><td>Parameter</td><td class="unmapped">Mappas inte: as Operation</td></tr>
+<tr><td>GeneralizationSet</td><td class="unmapped">Mappas inte: a partition of specialisations, text in the general element; each specialisation is specialiserar (C-063)</td></tr>
+<tr><td>DataType</td><td class="unmapped">Mappas inte: the format of an uppgift (C-161), text in the uppgift, as the SDMN UMLClass</td></tr>
+<tr><td>PrimitiveType</td><td class="unmapped">Mappas inte: as DataType</td></tr>
+<tr><td>Enumeration</td><td><a href="../../file/C-197/index.html">Värdemängd <small>C-197</small></a></td></tr>
+<tr><td>EnumerationLiteral</td><td><a href="../../file/C-182/index.html">Tillstånd <small>C-182</small></a></td></tr>
+<tr><td>Interface</td><td><a href="../../file/C-139/index.html">Applikationsgränssnitt <small>C-139</small></a>, <a href="../../file/C-140/index.html">Teknikgränssnitt <small>C-140</small></a></td></tr>
+<tr><td>Signal</td><td class="unmapped">Mappas inte: the carrier of an asynchronous message; the event it raises is the SignalEvent row, and the message content a verksamhetsobjekt (C-159)</td></tr>
+<tr><td>Reception</td><td class="unmapped">Mappas inte: the application&#x27;s inside, as Operation</td></tr>
+<tr><td>Class</td><td><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a></td></tr>
+<tr><td>AssociationClass</td><td><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a></td></tr>
+<tr><td>Collaboration</td><td><a href="../../file/C-141/index.html">Verksamhetssamverkan <small>C-141</small></a>, <a href="../../file/C-142/index.html">Applikationssamverkan <small>C-142</small></a>, <a href="../../file/C-143/index.html">Tekniksamverkan <small>C-143</small></a></td></tr>
+<tr><td>CollaborationUse</td><td class="unmapped">Mappas inte: an application of a collaboration to a classifier; the samverkan is the element</td></tr>
+<tr><td>Component</td><td><a href="../../file/C-071/index.html">Applikation <small>C-071</small></a></td></tr>
+<tr><td>Port</td><td><a href="../../file/C-139/index.html">Applikationsgränssnitt <small>C-139</small></a>, <a href="../../file/C-140/index.html">Teknikgränssnitt <small>C-140</small></a></td></tr>
+<tr><td>ConnectorEnd</td><td class="unmapped">Mappas inte: the end of a Connector, see relationships</td></tr>
+<tr><td>Package</td><td class="unmapped">Mappas inte: a grouping of model elements; the store groups by view and perspective</td></tr>
+<tr><td>Model</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>PackageImport</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>ElementImport</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>PackageMerge</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>Profile</td><td class="unmapped">Mappas inte: profiles extend UML® itself and are the inside</td></tr>
+<tr><td>Stereotype</td><td class="unmapped">Mappas inte: as Profile; the standard profile&#x27;s stereotypes that meet the store have rows below</td></tr>
+<tr><td>Extension</td><td class="unmapped">Mappas inte: as Profile</td></tr>
+<tr><td>ProfileApplication</td><td class="unmapped">Mappas inte: as Profile</td></tr>
+<tr><td>OpaqueBehavior</td><td class="unmapped">Mappas inte: a behaviour given as text in a language; the inside</td></tr>
+<tr><td>FunctionBehavior</td><td class="unmapped">Mappas inte: as OpaqueBehavior</td></tr>
+<tr><td>SignalEvent</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>TimeEvent</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>ChangeEvent</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>CallEvent</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>AnyReceiveEvent</td><td><a href="../../file/C-135/index.html">Verksamhetshändelse <small>C-135</small></a></td></tr>
+<tr><td>Trigger</td><td class="unmapped">Mappas inte: names the event on a transition; the event has its row and the transition is utlöser (C-098), see relationships</td></tr>
+<tr><td>StateMachine</td><td class="unmapped">Mappas inte: the state machine of a verksamhetsobjekt is the store&#x27;s tillståndsvy, a view and no element; the class it belongs to is the verksamhetsobjekt, see relationships</td></tr>
+<tr><td>ProtocolStateMachine</td><td class="unmapped">Mappas inte: the allowed order of calls on a component, the application&#x27;s inside</td></tr>
+<tr><td>Region</td><td class="unmapped">Mappas inte: notation; the states in a region are the tillstånd</td></tr>
+<tr><td>State</td><td><a href="../../file/C-182/index.html">Tillstånd <small>C-182</small></a></td></tr>
+<tr><td>FinalState</td><td class="unmapped">Mappas inte: notation: the last läge, avslutat, is a tillstånd (C-182) of its own, and the final marker after it is none</td></tr>
+<tr><td>Pseudostate</td><td class="unmapped">Mappas inte: initial, choice, junction, fork, join, history and entry and exit points are notation: the first tillstånd is a tillstånd, a choice is several utlöser (C-098) relations with the condition in each relation&#x27;s description, as the BPMN™ gateways</td></tr>
+<tr><td>ConnectionPointReference</td><td class="unmapped">Mappas inte: as Pseudostate</td></tr>
+<tr><td>ProtocolTransition</td><td class="unmapped">Mappas inte: as ProtocolStateMachine</td></tr>
+<tr><td>Activity</td><td><a href="../../file/C-130/index.html">Verksamhetsprocess <small>C-130</small></a>, <a href="../../file/C-131/index.html">Applikationsprocess <small>C-131</small></a>, <a href="../../file/C-132/index.html">Teknikprocess <small>C-132</small></a></td></tr>
+<tr><td>ObjectNode</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>Pin</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>InputPin</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>OutputPin</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>ActivityParameterNode</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>CentralBufferNode</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>DataStoreNode</td><td><a href="../../file/C-165/index.html">Lagringsyta <small>C-165</small></a></td></tr>
+<tr><td>ActivityPartition</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a>, <a href="../../file/C-073/index.html">Aktör <small>C-073</small></a>, <a href="../../file/C-071/index.html">Applikation <small>C-071</small></a>, <a href="../../file/C-079/index.html">Nod <small>C-079</small></a></td></tr>
+<tr><td>InitialNode</td><td class="unmapped">Mappas inte: notation: the first step is the first aktivitet; what starts the behaviour is a verksamhetshändelse (C-135) that utlöser (C-098) it, as the BPMN Start Event</td></tr>
+<tr><td>ActivityFinalNode</td><td class="unmapped">Mappas inte: notation, as InitialNode; what ends the behaviour is a verksamhetshändelse (C-135)</td></tr>
+<tr><td>FlowFinalNode</td><td class="unmapped">Mappas inte: as ActivityFinalNode</td></tr>
+<tr><td>DecisionNode</td><td class="unmapped">Mappas inte: a branching is an activity that använder (C-095) a beslutslogik (C-178) and utlöser (C-098) several steps, the condition in each relation&#x27;s description; no element of its own, as the BPMN Exclusive Gateway</td></tr>
+<tr><td>MergeNode</td><td class="unmapped">Mappas inte: as DecisionNode</td></tr>
+<tr><td>ForkNode</td><td class="unmapped">Mappas inte: several utlöser (C-098) relations from the same step; no element of its own, as the BPMN Parallel Gateway</td></tr>
+<tr><td>JoinNode</td><td class="unmapped">Mappas inte: as ForkNode</td></tr>
+<tr><td>StructuredActivityNode</td><td class="unmapped">Mappas inte: a grouping of actions, notation; a group that is a behaviour in its own right is drawn as a process the outer behaviour aggregerar (C-100), as bpmn.yaml&#x27;s Sub-Process and vdml.yaml&#x27;s delegation</td></tr>
+<tr><td>ConditionalNode</td><td class="unmapped">Mappas inte: as StructuredActivityNode</td></tr>
+<tr><td>LoopNode</td><td class="unmapped">Mappas inte: as StructuredActivityNode</td></tr>
+<tr><td>SequenceNode</td><td class="unmapped">Mappas inte: as StructuredActivityNode</td></tr>
+<tr><td>ExpansionRegion</td><td class="unmapped">Mappas inte: as StructuredActivityNode</td></tr>
+<tr><td>InterruptibleActivityRegion</td><td class="unmapped">Mappas inte: the steps a verksamhetshändelse (C-135) may interrupt; the händelse utlöser (C-098) the step that follows, the region is notation</td></tr>
+<tr><td>ExceptionHandler</td><td class="unmapped">Mappas inte: as InterruptibleActivityRegion</td></tr>
+<tr><td>Action</td><td><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a>, <a href="../../file/C-176/index.html">Applikationsaktivitet <small>C-176</small></a>, <a href="../../file/C-177/index.html">Teknikaktivitet <small>C-177</small></a></td></tr>
+<tr><td>OpaqueAction</td><td><a href="../../file/C-175/index.html">Verksamhetsaktivitet <small>C-175</small></a>, <a href="../../file/C-176/index.html">Applikationsaktivitet <small>C-176</small></a>, <a href="../../file/C-177/index.html">Teknikaktivitet <small>C-177</small></a></td></tr>
+<tr><td>CallBehaviorAction</td><td class="unmapped">Mappas inte: a reference to a reusable behaviour; the store names the behaviour itself, which the outer behaviour aggregerar (C-100), see relationships, as bpmn.yaml&#x27;s Call Activity</td></tr>
+<tr><td>CallOperationAction</td><td class="unmapped">Mappas inte: a call of an operation, the application&#x27;s inside</td></tr>
+<tr><td>AcceptEventAction</td><td class="unmapped">Mappas inte: waiting for an event: the event is a verksamhetshändelse (C-135) that utlöser (C-098) the next step, as the BPMN Intermediate Event</td></tr>
+<tr><td>SendSignalAction</td><td class="unmapped">Mappas inte: raising an event: the signal sent is a verksamhetshändelse (C-135) the receiving behaviour&#x27;s step is utlöst by, as the BPMN throwing event</td></tr>
+<tr><td>StructuralFeatureAction</td><td class="unmapped">Mappas inte: reading or writing an object&#x27;s attribute: the step har åtkomst till (C-101) the verksamhetsobjekt, see relationships; what it does to it is text in the aktivitet</td></tr>
+<tr><td>LinkAction</td><td class="unmapped">Mappas inte: as StructuralFeatureAction</td></tr>
+<tr><td>CreateObjectAction</td><td class="unmapped">Mappas inte: as StructuralFeatureAction</td></tr>
+<tr><td>DestroyObjectAction</td><td class="unmapped">Mappas inte: as StructuralFeatureAction</td></tr>
+<tr><td>VariableAction</td><td class="unmapped">Mappas inte: the inside; a variable is no object the business handles</td></tr>
+<tr><td>ValueSpecificationAction</td><td class="unmapped">Mappas inte: as VariableAction</td></tr>
+<tr><td>ReduceAction</td><td class="unmapped">Mappas inte: as VariableAction</td></tr>
+<tr><td>RaiseExceptionAction</td><td class="unmapped">Mappas inte: as VariableAction</td></tr>
+<tr><td>Interaction</td><td class="unmapped">Mappas inte: the sequence of messages between parts is the inside</td></tr>
+<tr><td>Lifeline</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>Message</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>ExecutionSpecification</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>OccurrenceSpecification</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>CombinedFragment</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>InteractionOperand</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>InteractionUse</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>Gate</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>StateInvariant</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>GeneralOrdering</td><td class="unmapped">Mappas inte: as Interaction</td></tr>
+<tr><td>UseCase</td><td><a href="../../file/C-127/index.html">Verksamhetstjänst <small>C-127</small></a>, <a href="../../file/C-128/index.html">Applikationstjänst <small>C-128</small></a></td></tr>
+<tr><td>Actor</td><td><a href="../../file/C-074/index.html">Roll <small>C-074</small></a>, <a href="../../file/C-071/index.html">Applikation <small>C-071</small></a></td></tr>
+<tr><td>ExtensionPoint</td><td class="unmapped">Mappas inte: where an extending use case hooks in, text in the use case</td></tr>
+<tr><td>Node</td><td><a href="../../file/C-079/index.html">Nod <small>C-079</small></a>, <a href="../../file/C-072/index.html">Plattform <small>C-072</small></a></td></tr>
+<tr><td>Device</td><td><a href="../../file/C-080/index.html">Enhet <small>C-080</small></a></td></tr>
+<tr><td>ExecutionEnvironment</td><td><a href="../../file/C-087/index.html">Systemprogramvara <small>C-087</small></a></td></tr>
+<tr><td>Artifact</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>DeploymentSpecification</td><td class="unmapped">Mappas inte: deployment parameters, text in the artefakt or the nod</td></tr>
+<tr><td>InformationItem</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>Integer</td><td class="unmapped">Mappas inte: as DataType</td></tr>
+<tr><td>Boolean</td><td class="unmapped">Mappas inte: as DataType</td></tr>
+<tr><td>String</td><td class="unmapped">Mappas inte: as DataType</td></tr>
+<tr><td>UnlimitedNatural</td><td class="unmapped">Mappas inte: as DataType</td></tr>
+<tr><td>Real</td><td class="unmapped">Mappas inte: as DataType</td></tr>
+<tr><td>Component «subsystem»</td><td><a href="../../file/C-071/index.html">Applikation <small>C-071</small></a></td></tr>
+<tr><td>Component «entity»</td><td class="unmapped">Mappas inte: a persistent information component inside an application, the inside; the business concept it holds is an informationsobjekt (C-060)</td></tr>
+<tr><td>Component «process»</td><td class="unmapped">Mappas inte: a transaction-based component inside an application, the inside</td></tr>
+<tr><td>Component «service»</td><td class="unmapped">Mappas inte: a stateless component inside an application, the inside; what the application offers is an applikationstjänst (C-128)</td></tr>
+<tr><td>Component «implement»</td><td class="unmapped">Mappas inte: as Component «process»</td></tr>
+<tr><td>Component «buildComponent»</td><td class="unmapped">Mappas inte: the build, the program&#x27;s concern</td></tr>
+<tr><td>Artifact «file»</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>Artifact «executable»</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>Artifact «library»</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>Artifact «document»</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>Artifact «script»</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>Artifact «source»</td><td><a href="../../file/C-081/index.html">Artefakt <small>C-081</small></a></td></tr>
+<tr><td>Class «type»</td><td class="unmapped">Mappas inte: how a class is used in the code, the inside</td></tr>
+<tr><td>Class «utility»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Class «implementationClass»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Class «focus»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Class «auxiliary»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Class «metaclass»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Classifier «specification»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Classifier «realization»</td><td class="unmapped">Mappas inte: as Class «type»</td></tr>
+<tr><td>Package «framework»</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>Package «modelLibrary»</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>Model «metamodel»</td><td class="unmapped">Mappas inte: as Package</td></tr>
+<tr><td>Model «systemModel»</td><td class="unmapped">Mappas inte: as Package</td></tr>
+</table>
+<h2>Relationer</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Constraint constrainedElement</td><td><a href="../../file/C-231/index.html">gäller för <small>C-231</small></a></td></tr>
+<tr><td>Generalization</td><td><a href="../../file/C-063/index.html">specialiserar <small>C-063</small></a></td></tr>
+<tr><td>Realization</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>ComponentRealization</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>InterfaceRealization</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>Component or Node owns Port</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>Substitution</td><td class="unmapped">Mappas inte: one classifier may stand in for another at runtime; the store&#x27;s ersätter (C-104) is a change in the architecture, not a runtime contract</td></tr>
+<tr><td>Dependency</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+<tr><td>Usage</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>Usage «call»</td><td class="unmapped">Mappas inte: one operation calls another, the inside</td></tr>
+<tr><td>Usage «create» from an Activity to a Class</td><td><a href="../../file/C-223/index.html">skapar <small>C-223</small></a></td></tr>
+<tr><td>Usage «create» between other classifiers</td><td class="unmapped">Mappas inte: as Usage «call»</td></tr>
+<tr><td>Usage «instantiate»</td><td class="unmapped">Mappas inte: as Usage «call»</td></tr>
+<tr><td>Usage «send»</td><td class="unmapped">Mappas inte: as Usage «call»</td></tr>
+<tr><td>Usage «responsibility»</td><td class="unmapped">Mappas inte: a contract between classes, the inside</td></tr>
+<tr><td>Abstraction</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+<tr><td>Abstraction «refine»</td><td><a href="../../file/C-103/index.html">förfinar <small>C-103</small></a></td></tr>
+<tr><td>Abstraction «derive»</td><td><a href="../../file/C-064/index.html">härleds ur <small>C-064</small></a></td></tr>
+<tr><td>Abstraction «trace»</td><td class="unmapped">Mappas inte: a trace between elements of two models is a korrespondens (C-053), a concept and no relation type</td></tr>
+<tr><td>Association</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+<tr><td>Association with a composite end (Composition)</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>Association with a shared end (Aggregation)</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>Property typed by a Class</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+<tr><td>Property typed by a DataType or Enumeration</td><td class="unmapped">Mappas inte: an uppgift (C-161) with that format or värdemängd (C-197), no relation</td></tr>
+<tr><td>Connector</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>Connector of kind delegation</td><td class="unmapped">Mappas inte: the wiring of a port to the inside</td></tr>
+<tr><td>Transition</td><td><a href="../../file/C-098/index.html">utlöser <small>C-098</small></a></td></tr>
+<tr><td>Transition trigger</td><td><a href="../../file/C-098/index.html">utlöser <small>C-098</small></a></td></tr>
+<tr><td>Composite State contains substates</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>StateMachine context (the Class whose states are drawn)</td><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>State entry, exit and doActivity</td><td class="unmapped">Mappas inte: what runs in a state is the behaviour that drives the object, drawn as a process</td></tr>
+<tr><td>ControlFlow</td><td><a href="../../file/C-098/index.html">utlöser <small>C-098</small></a></td></tr>
+<tr><td>ObjectFlow</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a></td></tr>
+<tr><td>ActivityPartition contains ActivityNode</td><td><a href="../../file/C-096/index.html">tilldelas <small>C-096</small></a></td></tr>
+<tr><td>CallBehaviorAction behavior</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>Action reads or writes an object (StructuralFeatureAction, LinkAction)</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a></td></tr>
+<tr><td>Actor associated with UseCase</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>Include</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>Extend</td><td class="unmapped">Mappas inte: a variant of the flow at an extension point, text in the behaviour that realises the use case</td></tr>
+<tr><td>UseCase subject</td><td class="unmapped">Mappas inte: the subject is the arkitekturobjekt the description is of, a lösning (C-055) or an applikation (C-071) named by the view, not a relation</td></tr>
+<tr><td>Deployment</td><td><a href="../../file/C-096/index.html">tilldelas <small>C-096</small></a></td></tr>
+<tr><td>Manifestation</td><td><a href="../../file/C-094/index.html">realiseras av <small>C-094</small></a></td></tr>
+<tr><td>CommunicationPath</td><td><a href="../../file/C-089/index.html">Sökväg <small>C-089</small></a></td></tr>
+<tr><td>InformationFlow</td><td><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a></td></tr>
+<tr><td>InformationFlow realization</td><td class="unmapped">Mappas inte: the connector or relation that carries the flow; the flow is derived from the two access relations</td></tr>
+</table>
+<h2>Begrepp utan mappning</h2>
+<table>
+<tr><th>Begrepp</th><th>Skäl</th></tr>
+<tr><td><a href="../../file/C-011/index.html">Portfölj <small>C-011</small></a></td><td>UML has no portfolio</td></tr>
+<tr><td><a href="../../file/C-012/index.html">Initiativ <small>C-012</small></a></td><td>UML has no initiative; the transition is a model version</td></tr>
+<tr><td><a href="../../file/C-014/index.html">Produkt <small>C-014</small></a></td><td>UML has no product; what a system offers is a use case</td></tr>
+<tr><td><a href="../../file/C-069/index.html">Verksamhetsförmåga <small>C-069</small></a></td><td>UML has no capability; SysML and BACM have, and UML is outside there</td></tr>
+<tr><td><a href="../../file/C-084/index.html">Överenskommelse <small>C-084</small></a></td><td>UML has no agreement; a contract between classes is the inside</td></tr>
+<tr><td><a href="../../file/C-145/index.html">Målgrupp <small>C-145</small></a></td><td>the UML Actor is a role, not the people who share a need</td></tr>
+<tr><td><a href="../../file/C-146/index.html">Behov <small>C-146</small></a></td><td>UML has no need; the use case is the system&#x27;s answer, never the question</td></tr>
+<tr><td><a href="../../file/C-147/index.html">Resa <small>C-147</small></a></td><td>UML has no journey</td></tr>
+<tr><td><a href="../../file/C-148/index.html">Värdeerbjudande <small>C-148</small></a></td><td>UML has no value proposition; the value a use case gives is in its definition, not an element</td></tr>
+<tr><td><a href="../../file/C-190/index.html">Värdeström <small>C-190</small></a></td><td>UML has no value stream; an activity is a process, not the stages of value</td></tr>
+<tr><td><a href="../../file/C-195/index.html">Värde <small>C-195</small></a></td><td>UML has no value</td></tr>
+<tr><td><a href="../../file/C-016/index.html">Bärare <small>C-016</small></a></td><td>UML has no styrmedel; they belong to BMM™, and a Comment is text</td></tr>
+<tr><td><a href="../../file/C-017/index.html">Mål <small>C-017</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-018/index.html">Princip <small>C-018</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-019/index.html">Styrbeslut <small>C-019</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-021/index.html">Krav <small>C-021</small></a></td><td>UML has no requirement; SysML&#x27;s is outside</td></tr>
+<tr><td><a href="../../file/C-022/index.html">Ändamål <small>C-022</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-040/index.html">Arkitekturprincip <small>C-040</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-184/index.html">Påverkan <small>C-184</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-185/index.html">Bedömning <small>C-185</small></a></td><td>as C-016</td></tr>
+<tr><td><a href="../../file/C-156/index.html">Forum <small>C-156</small></a></td><td>UML has no forum; a Collaboration is roles for a task, not a recurring meeting</td></tr>
+<tr><td><a href="../../file/C-158/index.html">Verksamhetsfunktion <small>C-158</small></a></td><td>the UML Activity runs from start to end; the ongoing grouping without them is in no UML element</td></tr>
+<tr><td><a href="../../file/C-160/index.html">Handläggning <small>C-160</small></a></td><td>the UML Activity is a process with a fixed flow; the case whose steps are chosen as it goes belongs to CMMN™</td></tr>
+<tr><td><a href="../../file/C-167/index.html">Informationsägare <small>C-167</small></a></td><td>UML has no owner of information; Actor is a role toward the system</td></tr>
+<tr><td><a href="../../file/C-206/index.html">Processägare <small>C-206</small></a></td><td>UML has no owner of a behaviour; Actor is a role toward the system</td></tr>
+<tr><td><a href="../../file/C-178/index.html">Beslutslogik <small>C-178</small></a></td><td>a DecisionNode is a branch in one flow, not reusable decision logic; that belongs to DMN™</td></tr>
+<tr><td><a href="../../file/C-138/index.html">Verksamhetsgränssnitt <small>C-138</small></a></td><td>the UML Interface is software&#x27;s; where an aktör makes verksamhetstjänster available is in no UML element</td></tr>
+<tr><td><a href="../../file/C-085/index.html">Representation <small>C-085</small></a></td><td>the UML Artifact is the file on the technology side; the form an informationsobjekt takes for a reader is in no UML element</td></tr>
+<tr><td><a href="../../file/C-133/index.html">Applikationsfunktion <small>C-133</small></a></td><td>as C-158, for an application</td></tr>
+<tr><td><a href="../../file/C-134/index.html">Teknikfunktion <small>C-134</small></a></td><td>as C-158, for a technical resource</td></tr>
+<tr><td><a href="../../file/C-129/index.html">Tekniktjänst <small>C-129</small></a></td><td>the UML use case subject is a system, so the service of a technical resource has no row; its gränssnitt is Interface on a Node</td></tr>
+<tr><td><a href="../../file/C-136/index.html">Applikationshändelse <small>C-136</small></a></td><td>an event in a component&#x27;s protocol state machine is the inside; only a verksamhetsobjekt&#x27;s state machine is drawn in the store</td></tr>
+<tr><td><a href="../../file/C-137/index.html">Teknikhändelse <small>C-137</small></a></td><td>as C-136</td></tr>
+<tr><td><a href="../../file/C-088/index.html">Kommunikationsnätverk <small>C-088</small></a></td><td>the UML CommunicationPath is the link between nodes, the sökväg; the network itself is in no UML element</td></tr>
+<tr><td><a href="../../file/C-090/index.html">Utrustning <small>C-090</small></a></td><td>the UML Device is a node that runs software; equipment that runs none is in no UML element</td></tr>
+<tr><td><a href="../../file/C-091/index.html">Anläggning <small>C-091</small></a></td><td>UML has no facility</td></tr>
+<tr><td><a href="../../file/C-092/index.html">Distributionsnätverk <small>C-092</small></a></td><td>UML has no distribution network</td></tr>
+<tr><td><a href="../../file/C-093/index.html">Material <small>C-093</small></a></td><td>UML has no material</td></tr>
+<tr><td><a href="../../file/C-065/index.html">beskriver <small>C-065</small></a></td><td>a Comment annotates one element; the store&#x27;s beskriver relates two</td></tr>
+<tr><td><a href="../../file/C-102/index.html">påverkar <small>C-102</small></a></td><td>UML has no influence; it belongs to BMM</td></tr>
+<tr><td><a href="../../file/C-104/index.html">ersätter <small>C-104</small></a></td><td>the UML Substitution is a runtime contract, not one element taking another&#x27;s place in the architecture</td></tr>
+<tr><td><a href="../../file/C-151/index.html">har behov <small>C-151</small></a></td><td>UML has no need</td></tr>
+<tr><td><a href="../../file/C-152/index.html">riktas till <small>C-152</small></a></td><td>UML has no value proposition</td></tr>
+<tr><td><a href="../../file/C-153/index.html">möter <small>C-153</small></a></td><td>UML has no value proposition</td></tr>
+<tr><td><a href="../../file/C-154/index.html">levereras till <small>C-154</small></a></td><td>UML has no product</td></tr>
+<tr><td><a href="../../file/C-155/index.html">är leverantör till <small>C-155</small></a></td><td>UML has no supplier</td></tr>
+<tr><td><a href="../../file/C-183/index.html">fastställs av <small>C-183</small></a></td><td>UML has no styrmedel</td></tr>
+<tr><td><a href="../../file/C-208/index.html">ansvarar för <small>C-208</small></a></td><td>UML has no ownership relationship; ansvarar för is the store&#x27;s own</td></tr>
+<tr><td><a href="../../file/C-230/index.html">nås genom <small>C-230</small></a></td><td>UML holds no relationship from a service to its interface: the services are the Interface&#x27;s operations, and the component that provides the interface består av (C-062) it</td></tr>
+<tr><td><a href="../../file/C-232/index.html">ger form åt <small>C-232</small></a></td><td>UML has no element for a representation (C-085), so the relation has nowhere to start. The nearest is Manifestation, which runs from an Artifact to the model element the artifact renders physically (19.3.3, 19.5.9). It says that the file embodies the element itself, as code embodies a class, not that the file carries data out of the instances, and it has the row realiseras av (C-094). The association end represented of an InformationItem names the classifiers that give the information its structure (20.2.2.4), and this table reads the InformationItem as a verksamhetsobjekt (C-159)</td></tr>
+<tr><td><a href="../../file/C-239/index.html">Begrepp <small>C-239</small></a></td><td>UML has no element for a unit of knowledge that a definition delimits. A Classifier classifies instances by their Features (9.2.1), and a Class specifies the Features of its objects (11.4.1); this table reads the Class as the informationsobjekt (C-060), which a begrepp is not. Firmatecknare is a begrepp, but there is no informationsobjekt (C-060) for it, and therefore no class. Every Element may own Comments, and they add no semantics (7.2.3.2), so a definition written as a Comment makes no element of the begrepp. The standard stereotype «Entity» stands for a business concept, but it applies to a Component (22.3). The row Component «entity» in this table is unmapped: that component is the inside of an application, and the business concept it holds is an informationsobjekt (C-060)</td></tr>
+<tr><td><a href="../../file/C-198/index.html">Informationsområde <small>C-198</small></a></td><td>an informationsområde is a grouping of informationsobjekt with no instances of its own; the type has not yet been read against the source, so it stays unmapped until it has (gestaltadet-katalog #290)</td></tr>
+</table>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

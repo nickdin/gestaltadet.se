@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 634 666" width="634" height="666" font-family="sans-serif">
+  <title>Informationstillgång C-166</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="634" height="666" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-166">
+      <rect x="40" y="40" width="236" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="158" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Informationstillgång</text>
+    </g>
+    <g class="box" data-store-id="C-122">
+      <rect x="420" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="500" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Resurs</text>
+    </g>
+    <g class="box" data-store-id="C-060">
+      <rect x="420" y="188" width="214" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="527" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Informationsobjekt</text>
+    </g>
+    <g class="box" data-store-id="C-071">
+      <rect x="420" y="336" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="500" y="390" font-size="14" text-anchor="middle" dominant-baseline="central">Applikation</text>
+    </g>
+    <g class="box" data-store-id="C-165">
+      <rect x="420" y="484" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="500" y="538" font-size="14" text-anchor="middle" dominant-baseline="central">Lagringsyta</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-166" data-to="C-122">
+      <polyline points="276,64 420,64" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="309.5" y="55" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="348" y="64" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-166" data-to="C-060">
+      <polyline points="276,84 340,84 340,242 420,242" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="352" y="233" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="380" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">omfattar</text>
+    </g>
+    <g class="arrow" data-from="C-166" data-to="C-071">
+      <polyline points="276,104 320,104 320,390 420,390" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="342" y="381" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="370" y="390" font-size="12" text-anchor="middle" dominant-baseline="central">omfattar</text>
+    </g>
+    <g class="arrow" data-from="C-166" data-to="C-165">
+      <polyline points="276,124 300,124 300,538 420,538" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="332" y="529" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="360" y="538" font-size="12" text-anchor="middle" dominant-baseline="central">omfattar</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="622" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="629" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="644" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="651" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

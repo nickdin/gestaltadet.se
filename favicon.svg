@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+<title id="t">GestaltaDets flikikon: en platta med bokstaven G</title>
+<style>
+.platta { fill: #111111; } .g { stroke: #FCFCFC; } .balk { fill: #FCFCFC; }
+@media (prefers-color-scheme: dark) { .platta { fill: #ECEAE6; } .g { stroke: #151515; } .balk { fill: #151515; } }
+</style>
+<rect class="platta" x="4" y="4" width="56" height="56" rx="12"/>
+<path class="g" d="M41.9 22.1 A14 14 0 1 0 46 32" fill="none" stroke-width="7"/>
+<rect class="balk" x="32" y="28.5" width="17.5" height="7"/>
+</svg>

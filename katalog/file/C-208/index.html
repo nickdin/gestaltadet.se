@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ansvarar för C-208 - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>ansvarar för <small>C-208</small></h1>
+<p class="definition">relationstyp som anger att en <span class="term-mark" tabindex="0">roll<span class="term-box" role="tooltip"><a href="../C-074/index.html">Roll</a> <span class="term-definition">det en aktör agerar som inom organisationen, med det ansvar som hör till</span></span></span> äger ett annat <span class="term-mark" tabindex="0">arkitekturelement<span class="term-box" role="tooltip"><a href="../C-034/index.html">Arkitekturelement</a> <span class="term-definition">beståndsdel av en arkitektur, av en typ som en metamodell definierar</span></span></span> och svarar för det</p>
+<p class="concept-kind">En relationstyp</p>
+<h2>Anmärkning</h2>
+<p>Relationen går från <span class="term-mark" tabindex="0">rollen<span class="term-box" role="tooltip"><a href="../C-074/index.html">Roll</a> <span class="term-definition">det en aktör agerar som inom organisationen, med det ansvar som hör till</span></span></span> till det den äger: <span class="term-mark" tabindex="0">informationsägaren<span class="term-box" role="tooltip"><a href="../C-167/index.html">Informationsägare</a> <span class="term-definition">roll som ansvarar för ett informationsobjekt och beslutar hur det klassas och får behandlas</span></span></span> (<a href="../C-167/index.html">Informationsägare <small>C-167</small></a>) till <span class="term-mark" tabindex="0">informationsobjektet<span class="term-box" role="tooltip"><a href="../C-060/index.html">Informationsobjekt</a> <span class="term-definition">avgränsad mängd information som verksamheten hanterar som en enhet</span></span></span> (<a href="../C-060/index.html">Informationsobjekt <small>C-060</small></a>) och <span class="term-mark" tabindex="0">informationsområdet<span class="term-box" role="tooltip"><a href="../C-198/index.html">Informationsområde</a> <span class="term-definition">gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga</span></span></span> (<a href="../C-198/index.html">Informationsområde <small>C-198</small></a>), <span class="term-mark" tabindex="0">processägaren<span class="term-box" role="tooltip"><a href="../C-206/index.html">Processägare</a> <span class="term-definition">roll som ansvarar för ett verksamhetsbeteende: hur det är ordnat och att det följer de regler och beslut som gäller för det</span></span></span> (<a href="../C-206/index.html">Processägare <small>C-206</small></a>) till <span class="term-mark" tabindex="0">verksamhetsbeteendet<span class="term-box" role="tooltip"><a href="../C-157/index.html">Verksamhetsbeteende</a> <span class="term-definition">det aktörer i verksamheten gör, ordnat som process, handläggning eller funktion</span></span></span> (<a href="../C-157/index.html">Verksamhetsbeteende <small>C-157</small></a>). Den svarar på frågan vem som äger, och skiljer ägandet från utförandet: <span class="term-mark" tabindex="0">tilldelas<span class="term-box" role="tooltip"><a href="../C-096/index.html">tilldelas</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende eller att en aktör fyller en roll</span></span></span> (<a href="../C-096/index.html">tilldelas <small>C-096</small></a>) säger vem som utför. Två saker behöver det svaret: härledningen nedåt, där ett <span class="term-mark" tabindex="0">informationsobjekt<span class="term-box" role="tooltip"><a href="../C-060/index.html">Informationsobjekt</a> <span class="term-definition">avgränsad mängd information som verksamheten hanterar som en enhet</span></span></span> utan egen ägare får ägaren till sitt <span class="term-mark" tabindex="0">informationsområde<span class="term-box" role="tooltip"><a href="../C-198/index.html">Informationsområde</a> <span class="term-definition">gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga</span></span></span>, och förteckningarna med ägare per <span class="term-mark" tabindex="0">behandling<span class="term-box" role="tooltip"><a href="../C-168/index.html">Behandling</a> <span class="term-definition">åtgärd som utförs på uppgifter, som att samla in, sammanställa, ändra, lämna ut eller radera dem, för ett bestämt behandlingsändamål</span></span></span>.</p>
+<p>Relationen säger vem som äger och svarar, inte vem ägaren svarar inför. <span class="term-mark" tabindex="0">Processägaren<span class="term-box" role="tooltip"><a href="../C-206/index.html">Processägare</a> <span class="term-definition">roll som ansvarar för ett verksamhetsbeteende: hur det är ordnat och att det följer de regler och beslut som gäller för det</span></span></span> svarar inför ägaren till <span class="term-mark" tabindex="0">lösningen<span class="term-box" role="tooltip"><a href="../C-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span> (<a href="../C-055/index.html">Lösning <small>C-055</small></a>) där beteendet ligger, och <span class="term-mark" tabindex="0">informationsägaren<span class="term-box" role="tooltip"><a href="../C-167/index.html">Informationsägare</a> <span class="term-definition">roll som ansvarar för ett informationsobjekt och beslutar hur det klassas och får behandlas</span></span></span> inför ägaren till <span class="term-mark" tabindex="0">lösningen<span class="term-box" role="tooltip"><a href="../C-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span> där objektet skapas. Den <span class="term-mark" tabindex="0">lösningen<span class="term-box" role="tooltip"><a href="../C-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span> läses i lagret genom beteendet som <span class="term-mark" tabindex="0">skapar<span class="term-box" role="tooltip"><a href="../C-223/index.html">skapar</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement skapar förekomsterna av ett annat arkitekturelement</span></span></span> (<a href="../C-223/index.html">skapar <small>C-223</small></a>) objektet.</p>
+<p>Relationen är bara för ägarrollerna. Ett <span class="term-mark" tabindex="0">styrmedel<span class="term-box" role="tooltip"><a href="../C-015/index.html">Styrmedel</a> <span class="term-definition">innehåll som en överordnad styrning producerar för att påverka ett styrobjekt i en avsedd riktning</span></span></span> eller en <span class="term-mark" tabindex="0">bärare<span class="term-box" role="tooltip"><a href="../C-016/index.html">Bärare</a> <span class="term-definition">dokument eller artefakt som ett eller flera styrmedel, ändamål eller bedömningar står i</span></span></span> ägs av den som fastställt det (<a href="../C-183/index.html">fastställs av <small>C-183</small></a>), och ett <span class="term-mark" tabindex="0">styrobjekt<span class="term-box" role="tooltip"><a href="../C-003/index.html">Styrobjekt</a> <span class="term-definition">företeelse som en styrning avser</span></span></span> av den som har <span class="term-mark" tabindex="0">mandatet<span class="term-box" role="tooltip"><a href="../C-189/index.html">Mandat</a> <span class="term-definition">befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen</span></span></span> (<a href="../C-189/index.html">Mandat <small>C-189</small></a>) över det.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Alla avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-208</td></tr>
+<tr><th>term</th><td>ansvarar för</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>ansvarar för</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>status</th><td>preferred</td></tr>
+<tr><th>source</th><td>concept new</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>relationstyp som anger att en roll äger ett annat arkitekturelement och svarar för det</td></tr>
+<tr><th>kind</th><td>relation-type</td></tr>
+<tr><th>key</th><td>responsible_for</td></tr>
+</table>
+</details>
+<p class="last-changed">Senast ändrad 2026-12-10</p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

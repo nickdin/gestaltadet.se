@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gestaltadet.se/sitemap.xml
+Sitemap: https://gestaltadet.se/katalog/sitemap.xml

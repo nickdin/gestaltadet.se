@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 -39 934 429" width="934" height="429" font-family="sans-serif">
+  <title>Målarkitektur C-054</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="-39" width="934" height="429" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-054">
+      <rect x="407" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="487" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Målarkitektur</text>
+    </g>
+    <g class="box" data-store-id="C-035">
+      <rect x="687" y="40" width="247" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="810.5" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Arkitekturbeskrivning</text>
+    </g>
+    <g class="box" data-store-id="C-031">
+      <rect x="40" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="120" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Arkitektur</text>
+    </g>
+    <g class="box" data-store-id="C-056">
+      <rect x="40" y="188" width="247" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="163.5" y="242" font-size="14" text-anchor="middle" dominant-baseline="central">Transitionsarkitektur</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-054" data-to="C-035">
+      <polyline points="567,94 687,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="588.5" y="85" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="627" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+    <g class="arrow" data-from="C-054" data-to="C-054">
+      <polyline points="433,40 433,10 541,10 541,40" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="459" y="1" width="56" height="18" fill="#ffffff" />
+      <text class="label" x="487" y="10" font-size="12" text-anchor="middle" dominant-baseline="central">förfinar</text>
+    </g>
+    <g class="arrow" data-from="C-054" data-to="C-054">
+      <polyline points="413,40 413,-10 561,-10 561,40" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="452" y="-19" width="70" height="18" fill="#ffffff" />
+      <text class="label" x="487" y="-10" font-size="12" text-anchor="middle" dominant-baseline="central">prövas mot</text>
+    </g>
+    <g class="arrow" data-from="C-031" data-to="C-054">
+      <polyline points="200,84 407,84" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="244" y="75" width="119" height="18" fill="#ffffff" />
+      <text class="label" x="303.5" y="84" font-size="12" text-anchor="middle" dominant-baseline="central">realiseras enligt</text>
+    </g>
+    <g class="arrow" data-from="C-056" data-to="C-054">
+      <polyline points="287,242 383,242 383,104 407,104" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="303.5" y="233" width="63" height="18" fill="#ffffff" />
+      <text class="label" x="335" y="242" font-size="12" text-anchor="middle" dominant-baseline="central">leder mot</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="326" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="333" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="348" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="355" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

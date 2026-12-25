@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tilldelas C-096 - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>tilldelas <small>C-096</small></h1>
+<p class="definition">relationstyp som anger att ett <span class="term-mark" tabindex="0">arkitekturelement<span class="term-box" role="tooltip"><a href="../C-034/index.html">Arkitekturelement</a> <span class="term-definition">beståndsdel av en arkitektur, av en typ som en metamodell definierar</span></span></span> utför ett annat <span class="term-mark" tabindex="0">arkitekturelements<span class="term-box" role="tooltip"><a href="../C-034/index.html">Arkitekturelement</a> <span class="term-definition">beståndsdel av en arkitektur, av en typ som en metamodell definierar</span></span></span> beteende eller att en <span class="term-mark" tabindex="0">aktör<span class="term-box" role="tooltip"><a href="../C-073/index.html">Aktör</a> <span class="term-definition">person, team eller organisation som kan agera inom eller mot verksamheten</span></span></span> fyller en <span class="term-mark" tabindex="0">roll<span class="term-box" role="tooltip"><a href="../C-074/index.html">Roll</a> <span class="term-definition">det en aktör agerar som inom organisationen, med det ansvar som hör till</span></span></span></p>
+<p class="concept-kind">En relationstyp</p>
+<h2>Anmärkning</h2>
+<p>Relationen går från det utförande elementet till beteendet. Den går också från en <span class="term-mark" tabindex="0">aktör<span class="term-box" role="tooltip"><a href="../C-073/index.html">Aktör</a> <span class="term-definition">person, team eller organisation som kan agera inom eller mot verksamheten</span></span></span> (<a href="../C-073/index.html">Aktör <small>C-073</small></a>) till den <span class="term-mark" tabindex="0">roll<span class="term-box" role="tooltip"><a href="../C-074/index.html">Roll</a> <span class="term-definition">det en aktör agerar som inom organisationen, med det ansvar som hör till</span></span></span> (<a href="../C-074/index.html">Roll <small>C-074</small></a>) som <span class="term-mark" tabindex="0">aktören<span class="term-box" role="tooltip"><a href="../C-073/index.html">Aktör</a> <span class="term-definition">person, team eller organisation som kan agera inom eller mot verksamheten</span></span></span> fyller: <span class="term-mark" tabindex="0">befattningen<span class="term-box" role="tooltip"><a href="../C-222/index.html">Befattning</a> <span class="term-definition">det en person är anställd som i en organisation</span></span></span> (<a href="../C-222/index.html">Befattning <small>C-222</small></a>) enhetschef tilldelas <span class="term-mark" tabindex="0">rollen<span class="term-box" role="tooltip"><a href="../C-074/index.html">Roll</a> <span class="term-definition">det en aktör agerar som inom organisationen, med det ansvar som hör till</span></span></span> <span class="term-mark" tabindex="0">processägare<span class="term-box" role="tooltip"><a href="../C-206/index.html">Processägare</a> <span class="term-definition">roll som ansvarar för ett verksamhetsbeteende: hur det är ordnat och att det följer de regler och beslut som gäller för det</span></span></span>. Den säger vem som utför, inte vem som äger: ägandet är <span class="term-mark" tabindex="0">ansvarar för<span class="term-box" role="tooltip"><a href="../C-208/index.html">ansvarar för</a> <span class="term-definition">relationstyp som anger att en roll äger ett annat arkitekturelement och svarar för det</span></span></span> (<a href="../C-208/index.html">ansvarar för <small>C-208</small></a>).</p>
+<h2>Motsvarigheter</h2>
+<p>Motsvarar Deployment i Unified Modeling Language (UML®), <span class="term-mark" tabindex="0">artefakten<span class="term-box" role="tooltip"><a href="../C-081/index.html">Artefakt</a> <span class="term-definition">fysisk databärare som verksamheten eller tekniken använder</span></span></span> driftsatt på <span class="term-mark" tabindex="0">noden<span class="term-box" role="tooltip"><a href="../C-079/index.html">Nod</a> <span class="term-definition">teknisk resurs som kör eller är värd för mjukvara och annan teknik</span></span></span>, och simbanan (ActivityPartition) som utför stegen i den.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Alla avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-096</td></tr>
+<tr><th>term</th><td>tilldelas</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>tilldelas</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>source</th><td>catalogue</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende eller att en aktör fyller en roll</td></tr>
+<tr><th>kind</th><td>relation-type</td></tr>
+<tr><th>key</th><td>assigned_to</td></tr>
+</table>
+</details>
+<p class="last-changed">Senast ändrad 2026-12-10</p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

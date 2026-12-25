@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappningstabell dmn - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Mappningstabell dmn</h1>
+<h2>Element</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Decision</td><td><a href="../../file/C-178/index.html">Beslutslogik <small>C-178</small></a></td></tr>
+<tr><td>Business Knowledge Model</td><td class="doubtful"><a href="../../file/C-178/index.html">Beslutslogik <small>C-178</small></a> (osäker)</td></tr>
+<tr><td>Decision Service</td><td class="doubtful"><a href="../../file/C-128/index.html">Applikationstjänst <small>C-128</small></a> (osäker)</td></tr>
+<tr><td>Input Data</td><td><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a></td></tr>
+<tr><td>Knowledge Source</td><td class="doubtful"><a href="../../file/C-020/index.html">Regel <small>C-020</small></a>, <a href="../../file/C-029/index.html">Extern påverkan <small>C-029</small></a> (osäker)</td></tr>
+<tr><td>Decision Table</td><td class="unmapped">Mappas inte: the inside of a beslutslogik (C-178), drawn in DMN™; the store names the logic, not its table</td></tr>
+<tr><td>Boxed Expression</td><td class="unmapped">Mappas inte: as Decision Table</td></tr>
+<tr><td>Item Definition</td><td class="doubtful"><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a> (osäker)</td></tr>
+<tr><td>Group</td><td class="unmapped">Mappas inte: a diagram grouping, not an element</td></tr>
+<tr><td>Text Annotation</td><td class="unmapped">Mappas inte: a diagram note, not an element</td></tr>
+</table>
+<h2>Relationer</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>Information Requirement</td><td class="doubtful"><a href="../../file/C-101/index.html">har åtkomst till <small>C-101</small></a> (osäker)</td></tr>
+<tr><td>Knowledge Requirement</td><td><a href="../../file/C-095/index.html">använder <small>C-095</small></a></td></tr>
+<tr><td>Authority Requirement</td><td><a href="../../file/C-064/index.html">härleds ur <small>C-064</small></a></td></tr>
+<tr><td>Association</td><td><a href="../../file/C-099/index.html">associeras med <small>C-099</small></a></td></tr>
+</table>
+<h2>Begrepp utan mappning</h2>
+<table>
+<tr><th>Begrepp</th><th>Skäl</th></tr>
+<tr><td><a href="../../file/C-231/index.html">gäller för <small>C-231</small></a></td><td>the requirement DMN draws from a Knowledge Source, the regel (C-020) or the extern påverkan (C-029), is the Authority Requirement (6.2.2.3, 6.3.15). It ends on a Decision, a Business Knowledge Model or another Knowledge Source and says that the logic depends on the authority: the row härleds ur (C-064). A regel gets no gäller för to what it reaches through a beslutslogik (C-178). The processes and tasks that use a decision are listed on the Decision, not on the Knowledge Source (6.3.7), and nothing runs from a Knowledge Source to a process or to data</td></tr>
+<tr><td><a href="../../file/C-232/index.html">ger form åt <small>C-232</small></a></td><td>DMN has no element for a representation (C-085). Input Data is the information a decision needs, and its typeRef names the type of that data, an ItemDefinition (6.3.11, 7.3.3). A document appears only as a Knowledge Source, the authority behind the logic (5.2.1), and no requirement runs from a document to the data it carries</td></tr>
+<tr><td><a href="../../file/C-223/index.html">skapar <small>C-223</small></a></td><td>skapar says that a behaviour creates the instances of an object. A DMN decision is free of side effects (5.2.2): it works out a value and writes nothing, and no requirement runs from a decision to data</td></tr>
+</table>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mappningstabell sdmn - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Mappningstabell sdmn</h1>
+<h2>Element</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>SharedDataModel</td><td class="unmapped">Mappas inte: the store itself, its informationsobjekt with their relations</td></tr>
+<tr><td>DataItem</td><td><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a></td></tr>
+<tr><td>ItemDefinition</td><td class="doubtful"><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a> (osäker)</td></tr>
+<tr><td>ItemComponent</td><td class="unmapped">Mappas inte: a field of the structure is an uppgift (C-161), a concept and no element; a row in the informationsobjekt&#x27;s list, pointing at its concept</td></tr>
+<tr><td>conceptReference</td><td class="unmapped">Mappas inte: the link from an element to the catalogue concept it is named after (interlingua</td></tr>
+<tr><td>ItemKind Information</td><td><a href="../../file/C-060/index.html">Informationsobjekt <small>C-060</small></a></td></tr>
+<tr><td>ItemKind Document</td><td><a href="../../file/C-085/index.html">Representation <small>C-085</small></a></td></tr>
+<tr><td>ItemKind Folder</td><td><a href="../../file/C-165/index.html">Lagringsyta <small>C-165</small></a></td></tr>
+<tr><td>ItemKind Physical</td><td><a href="../../file/C-085/index.html">Representation <small>C-085</small></a>, <a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td></tr>
+<tr><td>ItemKind Conceptual</td><td class="unmapped">Mappas inte: a concept in the catalogue that no element is named after; what users have in mind when they work or decide (SDMN 1.0, table 7) is the catalogue&#x27;s business</td></tr>
+<tr><td>ItemKind Relationship</td><td class="unmapped">Mappas inte: a CMIS relationship between documents; the relation between two representations (C-085), no element</td></tr>
+<tr><td>ItemKind UMLClass</td><td class="unmapped">Mappas inte: the format of a structure, text in the informationsobjekt&#x27;s description if needed at all</td></tr>
+<tr><td>ItemKind WSDLMessage</td><td class="unmapped">Mappas inte: as UMLClass</td></tr>
+<tr><td>ItemKind XSDComplexType</td><td class="unmapped">Mappas inte: as UMLClass</td></tr>
+<tr><td>ItemKind XSDElement</td><td class="unmapped">Mappas inte: as UMLClass</td></tr>
+<tr><td>ItemKind XSDSimpleType</td><td class="unmapped">Mappas inte: as UMLClass</td></tr>
+<tr><td>ItemKind Unknown</td><td class="unmapped">Mappas inte: no kind said; nothing to map</td></tr>
+<tr><td>ItemKind Unspecified</td><td class="unmapped">Mappas inte: as Unknown</td></tr>
+<tr><td>isCollection</td><td><a href="../../file/C-085/index.html">Representation <small>C-085</small></a></td></tr>
+<tr><td>multiplicityKind</td><td class="unmapped">Mappas inte: multiplicity stands on the relation between informationsobjekt, per end (interlingua</td></tr>
+<tr><td>preAssignment</td><td class="unmapped">Mappas inte: values of an instance, the systems&#x27; data, never in the store</td></tr>
+<tr><td>Assignment</td><td class="unmapped">Mappas inte: as preAssignment</td></tr>
+<tr><td>Text Annotation</td><td class="unmapped">Mappas inte: an element&#x27;s or a relation&#x27;s description</td></tr>
+<tr><td>Group</td><td class="unmapped">Mappas inte: a view&#x27;s arrangement, nothing of its own</td></tr>
+</table>
+<h2>Relationer</h2>
+<table>
+<tr><th>Typ</th><th>Begrepp</th></tr>
+<tr><td>CompositionConnector</td><td><a href="../../file/C-062/index.html">består av <small>C-062</small></a></td></tr>
+<tr><td>ReferenceConnector</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>ContainmentConnector</td><td><a href="../../file/C-100/index.html">aggregerar <small>C-100</small></a></td></tr>
+<tr><td>DataAssociation</td><td class="unmapped">Mappas inte: copying data from one informationsobjekt to another, with a transformation, is a behaviour that har åtkomst till (C-101) both; no relation between the two objects</td></tr>
+</table>
+<h2>Begrepp utan mappning</h2>
+<table>
+<tr><th>Begrepp</th><th>Skäl</th></tr>
+<tr><td><a href="../../file/C-159/index.html">Verksamhetsobjekt <small>C-159</small></a></td><td>the behaviour side of what SDMN sees as one DataItem: what a process or a handläggning hands on, drawn in BPMN™ and CMMN™; its information side is the informationsobjekt the DataItem row maps</td></tr>
+<tr><td><a href="../../file/C-182/index.html">Tillstånd <small>C-182</small></a></td><td>SDMN has no state; the BPMN dataState and the CMMN Case File Item lifecycle stay on the behaviour side, which is why the tillstånd is the verksamhetsobjekt&#x27;s</td></tr>
+<tr><td><a href="../../file/C-161/index.html">Uppgift <small>C-161</small></a></td><td>an uppgift is a concept and no element; it is reached through the ItemComponent row</td></tr>
+<tr><td><a href="../../file/C-231/index.html">gäller för <small>C-231</small></a></td><td>SDMN has no rule and no outside influence. Its model elements are DataItems, ItemDefinitions, the connectors between them and model artifacts (10.1 to 10.4), and none of them stands for something the data is to follow</td></tr>
+<tr><td><a href="../../file/C-232/index.html">ger form åt <small>C-232</small></a></td><td>SDMN tells a document from the information with an attribute, not a relation: itemKind says that a DataItem is a Document, a Physical thing or Information, three of the thirteen values it can take (10.1.1, table 7). Its four connectors say that one DataItem is part of another, lies in another, is mapped to another or refers to another for its structure (10.3.2 to 10.3.5). None says that a Document carries data out of an Information DataItem</td></tr>
+<tr><td><a href="../../file/C-223/index.html">skapar <small>C-223</small></a></td><td>skapar goes from a behaviour to the object it creates. SDMN has no behaviour: every connector runs from one DataItem to another (10.3.1)</td></tr>
+</table>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

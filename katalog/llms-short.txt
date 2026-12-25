@@ -1,0 +1,1993 @@
+# GestaltaDet
+
+Den korta katalogen: varje begrepp med termer, definition, typ och relationer, och relationstyperna.
+
+- Skriven från version c111a3b49bfd av den 2026-12-25.
+- Frågor: [fragor@gestaltadet.se](mailto:fragor@gestaltadet.se). Licens: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.sv). Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.
+- Den fullständiga katalogen, med anmärkningarna och mappningstabellerna, är llms-full.txt bredvid den här filen.
+- Filen ligger överst på webbplatsen; webbplatsens sidor ligger bredvid den.
+- Hemsida: https://gestaltadet.se/
+- Katalogens dokument finns inte i den här filen; varje dokument är en sida på webbplatsen, under document/.
+
+## Begrepp
+
+### Ledningssystem (C-001)
+
+sammanhängande uppsättning av styrformer, processer och strukturer genom vilka verksamheten fastställer mål och styr mot dem
+
+- Webbadress: https://gestaltadet.se/katalog/C-001
+- Relaterat, angivet av det andra begreppet: Styrning (C-002) (omfattas av)
+
+### Styrning (C-002)
+
+åtgärder som ledningen, eller den som har ledningens mandat, vidtar avseende ett styrobjekt för att uppnå ett avsett resultat
+
+- Webbadress: https://gestaltadet.se/katalog/C-002
+- omfattas av: Ledningssystem (C-001)
+- Sorter av detta begrepp: Aspektbaserad styrning (C-006), Objektbaserad styrning (C-005)
+
+### Styrobjekt (C-003)
+
+företeelse som en styrning avser
+
+- Webbadress: https://gestaltadet.se/katalog/C-003
+- tjänar: Ändamål (C-022)
+- Sorter av detta begrepp: Arkitekturobjekt (C-032)
+- Relaterat, angivet av det andra begreppet: Ansvar (C-209) (avser), Aspekt (C-004) (är en egenskap hos), Aspektbaserad styrning (C-006) (utövas på), Centralisering (C-220) (avser), Komplexitet (C-219) (finns hos), Koppling (C-211) (råder mellan), Mandat (C-189) (avser), Objektbaserad styrning (C-005) (avgränsas av), Ram (C-210) (tilldelas), Samordning (C-217) (råder mellan)
+
+### Aspekt (C-004)
+
+egenskap hos det som styrs, som gäller tvärs över alla arkitekturperspektiv och som en styrning eller ett styrmedel tar sikte på
+
+- Webbadress: https://gestaltadet.se/katalog/C-004
+- Termer: Styraspekt (Svenska, tillåten)
+- är en egenskap hos: Styrobjekt (C-003)
+- Sorter av detta begrepp: Ekonomi (C-114), Juridik (C-113), Struktur och sammanhang (C-115), Säkerhet (C-112)
+- Relaterat, angivet av det andra begreppet: Aspektbaserad styrning (C-006) (avgränsas av), Styrmedel (C-015) (kan ta sikte på)
+
+### Objektbaserad styrning (C-005)
+
+styrning avgränsad av ett styrobjekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-005
+- Är en sorts: Styrning (C-002)
+- avgränsas av: Styrobjekt (C-003)
+- Sorter av detta begrepp: Initiativstyrning (C-045), Lösningsstyrning (C-047), Portföljstyrning (C-044), Produktionsstyrning (C-215), Utvecklingsstyrning (C-043), Verksamhetsstyrning (C-042)
+
+### Aspektbaserad styrning (C-006)
+
+styrning avgränsad av en styraspekt och utövad tvärs över flera styrobjekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-006
+- Är en sorts: Styrning (C-002)
+- avgränsas av: Aspekt (C-004)
+- utövas på: Styrobjekt (C-003)
+- Sorter av detta begrepp: Arkitekturstyrning (C-049), Ekonomistyrning (C-050)
+
+### Verksamhet (C-007)
+
+samlad uppsättning av verksamhetsförmågor och processer genom vilka organisationen fullgör sitt uppdrag
+
+- Webbadress: https://gestaltadet.se/katalog/C-007
+- Typ: En arkitekturobjekttyp
+- Är en sorts: Arkitekturobjekt (C-032)
+- Relaterat, angivet av det andra begreppet: Livskraft (C-216) (prövas på), Portfölj (C-011) (ingår i), Uppdrag (C-149) (fullgörs av), Verksamhetsdomän (C-008) (ingår i), Verksamhetsstyrning (C-042) (avgränsas av)
+
+### Verksamhetsdomän (C-008)
+
+avgränsad del av verksamheten med eget uppdrag och egen styrning
+
+- Webbadress: https://gestaltadet.se/katalog/C-008
+- Typ: En arkitekturobjekttyp
+- Är en sorts: Arkitekturobjekt (C-032)
+- ingår i: Verksamhet (C-007)
+- kan ingå i: Verksamhetsdomän (C-008)
+- Delar av detta begrepp: Portfölj (C-011)
+- Relaterat, angivet av det andra begreppet: Livskraft (C-216) (prövas på), Lösning (C-055) (hör hemma i), Produktionsstyrning (C-215) (avgränsas av), Uppdrag (C-149) (avgränsar), Utvecklingsstyrning (C-043) (avgränsas av)
+
+### Portfölj (C-011)
+
+sammanhållen mängd av ramar för ändring och initiativ som ägaren till en verksamhet eller verksamhetsdomän väger mot varandra
+
+- Webbadress: https://gestaltadet.se/katalog/C-011
+- Typ: En elementtyp
+- Är en del av: Verksamhetsdomän (C-008)
+- väger: Ram (C-210)
+- ingår i: Verksamhet (C-007)
+- kan ingå i: Portfölj (C-011)
+- Delar av detta begrepp: Initiativ (C-012)
+- Relaterat, angivet av det andra begreppet: Portföljstyrning (C-044) (avgränsas av)
+
+### Initiativ (C-012)
+
+tidsbegränsad förändringsinsats med definierat slut
+
+- Webbadress: https://gestaltadet.se/katalog/C-012
+- Typ: En elementtyp
+- Är en del av: Portfölj (C-011)
+- åstadkommer: Verksamhetsförändring (C-172)
+- utvecklar: Verksamhetsförmåga (C-069)
+- prövas mot: Mål (C-017)
+- Sorter av detta begrepp: Projekt (C-013)
+- Relaterat, angivet av det andra begreppet: Avveckling (C-227) (görs som), Initiativstyrning (C-045) (avgränsas av), Innovation (C-228) (görs som), Leverabel (C-171) (lämnas av), Nyutveckling (C-226) (görs som), Vidareutveckling (C-225) (görs som)
+
+### Projekt (C-013)
+
+initiativ som genomförs i projektform, med egen organisation och avslutspunkt
+
+- Webbadress: https://gestaltadet.se/katalog/C-013
+- Är en sorts: Initiativ (C-012)
+
+### Produkt (C-014)
+
+varaktigt erbjudande av tjänster och/eller varor som levereras som en helhet till en mottagare
+
+- Webbadress: https://gestaltadet.se/katalog/C-014
+- Termer: Förmågeprodukt (Svenska, tillåten)
+- Typ: En elementtyp
+- regleras av: Överenskommelse (C-084)
+- levereras till: Aktör (C-073)
+- aggregerar: Verksamhetsobjekt (C-159)
+- kan bestå av: Produkt (C-014)
+- erbjuds av: Lösning (C-055)
+- aggregerar: Verksamhetstjänst (C-127)
+- Sorter av detta begrepp: Bedömningsunderlag (C-221), Extern produkt (C-119), Intern produkt (C-118), Leveransprodukt (C-174), Verksamhetsprodukt (C-173)
+- Relaterat, angivet av det andra begreppet: Värdeerbjudande (C-148) (bygger på)
+
+### Styrmedel (C-015)
+
+innehåll som en överordnad styrning producerar för att påverka ett styrobjekt i en avsedd riktning
+
+- Webbadress: https://gestaltadet.se/katalog/C-015
+- kan ta sikte på: Aspekt (C-004)
+- Sorter av detta begrepp: Mål (C-017), Princip (C-018), Ram (C-210), Regel (C-020), Styrbeslut (C-019)
+- Relaterat, angivet av det andra begreppet: Avvikelse (C-213) (mäts mot), Bedömning (C-185) (prövar mot), Bärare (C-016) (bär), Mandat (C-189) (utövas genom)
+
+### Bärare (C-016)
+
+dokument eller artefakt som ett eller flera styrmedel, ändamål eller bedömningar står i
+
+- Webbadress: https://gestaltadet.se/katalog/C-016
+- Typ: En typ av styrande element
+- bär: Styrmedel (C-015)
+- bär: Ändamål (C-022)
+- bär: Bedömning (C-185)
+- Relaterat, angivet av det andra begreppet: Gallring (C-200) (beslutas i), Ändamål (C-022) (uttolkas ur)
+
+### Mål (C-017)
+
+styrmedel som anger ett tillstånd som styrobjektet ska nå eller upprätthålla
+
+- Webbadress: https://gestaltadet.se/katalog/C-017
+- Typ: En typ av styrande element
+- Är en sorts: Styrmedel (C-015)
+- gör prövbart: Ändamål (C-022)
+- härleds ur: Ändamål (C-022)
+- Sorter av detta begrepp: Effektmål (C-170), Verksamhetsmål (C-169), Vision (C-187)
+- Relaterat, angivet av det andra begreppet: Bedömning (C-185) (prövar mot), Initiativ (C-012) (prövas mot)
+
+### Princip (C-018)
+
+styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga
+
+- Webbadress: https://gestaltadet.se/katalog/C-018
+- Typ: En typ av styrande element
+- Är en sorts: Styrmedel (C-015)
+- härleds ur: Ändamål (C-022)
+- härleds ur: Påverkan (C-184)
+- härleds ur: Bedömning (C-185)
+- anger: Konsekvens (C-023)
+- Sorter av detta begrepp: Arkitekturprincip (C-040)
+- Relaterat, angivet av det andra begreppet: Krav (C-021) (kan härledas ur), Regel (C-020) (kan härledas ur), Styrbeslut (C-019) (fattas enligt)
+
+### Styrbeslut (C-019)
+
+styrmedel som anger vilket alternativ som valts i en enskild fråga
+
+- Webbadress: https://gestaltadet.se/katalog/C-019
+- Termer: Beslut (Svenska, tillåten)
+- Typ: En typ av styrande element
+- Är en sorts: Styrmedel (C-015)
+- fattas enligt: Princip (C-018)
+- kan godta: Avvikelse (C-213)
+- Relaterat, angivet av det andra begreppet: Arbetssätt (C-196) (väljs genom), Bedömning (C-185) (leder till), Strategi (C-188) (består av)
+
+### Regel (C-020)
+
+styrmedel som binärt anger vad som ska gälla eller inte gälla
+
+- Webbadress: https://gestaltadet.se/katalog/C-020
+- Typ: En typ av styrande element
+- Är en sorts: Styrmedel (C-015)
+- kan härledas ur: Princip (C-018)
+- kan komma direkt ur: Påverkan (C-184)
+- Sorter av detta begrepp: Krav (C-021)
+- Relaterat, angivet av det andra begreppet: Beslutslogik (C-178) (härleds ur), Delegation (C-214) (sker genom), Konsekvens (C-023) (uttrycks som), Mandat (C-189) (ges som)
+
+### Krav (C-021)
+
+regel som anger en egenskap som styrobjektet ska ha
+
+- Webbadress: https://gestaltadet.se/katalog/C-021
+- Typ: En typ av styrande element
+- Är en sorts: Regel (C-020)
+- kan härledas ur: Princip (C-018)
+- Relaterat, angivet av det andra begreppet: Konsekvens (C-023) (uttrycks som)
+
+### Ändamål (C-022)
+
+det som ett styrobjekt ska tjäna löpande och som aldrig blir avklarat
+
+- Webbadress: https://gestaltadet.se/katalog/C-022
+- Typ: En typ av styrande element
+- uttolkas ur: Extern påverkan (C-029)
+- uttolkas ur: Intern påverkan (C-030)
+- härleds ur: Ändamål (C-022)
+- uttolkas ur: Bärare (C-016)
+- Relaterat, angivet av det andra begreppet: Bedömning (C-185) (prövar mot), Bärare (C-016) (bär), Mål (C-017) (gör prövbart), Mål (C-017) (härleds ur), Princip (C-018) (härleds ur), Styrobjekt (C-003) (tjänar)
+
+### Konsekvens (C-023)
+
+följd av att välja i en princips riktning, uttryckt som krav, regel eller effekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-023
+- uttrycks som: Krav (C-021)
+- uttrycks som: Regel (C-020)
+- uttrycks som: Effekt (C-024)
+- Relaterat, angivet av det andra begreppet: Princip (C-018) (anger)
+
+### Effekt (C-024)
+
+verkan hos verksamheten eller styrobjektet som följer av ett val eller en förändring
+
+- Webbadress: https://gestaltadet.se/katalog/C-024
+- Sorter av detta begrepp: Verksamhetsförändring (C-172)
+- Relaterat, angivet av det andra begreppet: Konsekvens (C-023) (uttrycks som)
+
+### Hållning (C-025)
+
+uppfattning eller förväntat sätt att agera som riktas mot personen
+
+- Webbadress: https://gestaltadet.se/katalog/C-025
+- Sorter av detta begrepp: Förhållningssätt (C-027), Värdering (C-026)
+
+### Värdering (C-026)
+
+hållning som uttrycker vad som är eftersträvansvärt
+
+- Webbadress: https://gestaltadet.se/katalog/C-026
+- Är en sorts: Hållning (C-025)
+
+### Förhållningssätt (C-027)
+
+hållning som uttrycker hur en person förväntas agera eller tänka i allmänhet
+
+- Webbadress: https://gestaltadet.se/katalog/C-027
+- Är en sorts: Hållning (C-025)
+
+### Bedömningsutrymme (C-028)
+
+del av valet som ett styrmedel lämnar kvar till den som ska följa det
+
+- Webbadress: https://gestaltadet.se/katalog/C-028
+
+### Extern påverkan (C-029)
+
+påverkan som kommer från utanför organisationen
+
+- Webbadress: https://gestaltadet.se/katalog/C-029
+- Är en sorts: Påverkan (C-184)
+- Relaterat, angivet av det andra begreppet: Beslutslogik (C-178) (härleds ur), Ändamål (C-022) (uttolkas ur)
+
+### Intern påverkan (C-030)
+
+påverkan som kommer inifrån organisationen
+
+- Webbadress: https://gestaltadet.se/katalog/C-030
+- Är en sorts: Påverkan (C-184)
+- Relaterat, angivet av det andra begreppet: Ändamål (C-022) (uttolkas ur)
+
+### Arkitektur (C-031)
+
+grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras
+
+- Webbadress: https://gestaltadet.se/katalog/C-031
+- kan utformas enligt: Referensarkitektur (C-041)
+- realiseras enligt: Målarkitektur (C-054)
+- avser: Arkitekturobjekt (C-032)
+- gäller på: Arkitekturnivå (C-033)
+- kan ingå i: Arkitektur (C-031)
+- Delar av detta begrepp: Arkitekturelement (C-034), Arkitekturprincip (C-040)
+- Relaterat, angivet av det andra begreppet: Arkitekturbeskrivning (C-035) (beskriver)
+
+### Arkitekturobjekt (C-032)
+
+styrobjekt som har en utformning: verksamheten, en verksamhetsdomän eller en lösning
+
+- Webbadress: https://gestaltadet.se/katalog/C-032
+- Är en sorts: Styrobjekt (C-003)
+- Sorter av detta begrepp: Lösning (C-055), Verksamhet (C-007), Verksamhetsdomän (C-008)
+- Relaterat, angivet av det andra begreppet: Aktör (C-073) (är leverantör till), Arkitektur (C-031) (avser), Arkitekturansvar (C-117) (gäller), Arkitekturnivå (C-033) (följer av)
+
+### Arkitekturnivå (C-033)
+
+nivå hos en arkitektur som följer av arkitekturobjektet: enterprise, domän eller lösning
+
+- Webbadress: https://gestaltadet.se/katalog/C-033
+- följer av: Arkitekturobjekt (C-032)
+- Relaterat, angivet av det andra begreppet: Arkitektur (C-031) (gäller på), Arkitekturprincip (C-040) (gäller på)
+
+### Arkitekturelement (C-034)
+
+beståndsdel av en arkitektur, av en typ som en metamodell definierar
+
+- Webbadress: https://gestaltadet.se/katalog/C-034
+- Är en del av: Arkitektur (C-031)
+- Relaterat, angivet av det andra begreppet: Arkitekturprincip (C-040) (tillämpas på), Metamodell (C-039) (definierar typerna av)
+
+### Arkitekturbeskrivning (C-035)
+
+beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer
+
+- Webbadress: https://gestaltadet.se/katalog/C-035
+- beskriver: Arkitektur (C-031)
+- prövas mot: Arkitekturprincip (C-040)
+- har: Tidsperspektiv (C-037)
+- har: Abstraktionsgrad (C-038)
+- följer: Metamodell (C-039)
+- Sorter av detta begrepp: Målarkitektur (C-054), Nulägesarkitektur (C-057), Referensarkitektur (C-041), Transitionsarkitektur (C-056)
+- Delar av detta begrepp: Arkitekturvy (C-052)
+- Relaterat, angivet av det andra begreppet: Gapanalys (C-105) (jämför)
+
+### Arkitekturperspektiv (C-036)
+
+synvinkel som styr en arkitekturvy och avgör vilka elementtyper den täcker
+
+- Webbadress: https://gestaltadet.se/katalog/C-036
+- styr: Arkitekturvy (C-052)
+- hör till: Arkitekturdisciplin (C-116)
+- Sorter av detta begrepp: Applikationsperspektiv (C-110), Begreppsperspektiv (C-240), Förändringsperspektiv (C-235), Informationsperspektiv (C-066), Strategiperspektiv (C-108), Teknikperspektiv (C-111), Upplevelseperspektiv (C-144), Verksamhetsperspektiv (C-109)
+- Relaterat, angivet av det andra begreppet: Arkitekturansvar (C-117) (gäller), Arkitekturprincip (C-040) (gäller för)
+
+### Tidsperspektiv (C-037)
+
+egenskap hos en arkitekturbeskrivning som anger om den avser nuläge, transition eller målläge
+
+- Webbadress: https://gestaltadet.se/katalog/C-037
+- Relaterat, angivet av det andra begreppet: Arkitekturbeskrivning (C-035) (har)
+
+### Abstraktionsgrad (C-038)
+
+egenskap hos en arkitekturbeskrivning eller ett arkitekturelement som anger om den är konceptuell, logisk eller fysisk
+
+- Webbadress: https://gestaltadet.se/katalog/C-038
+- Termer: Detaljeringsgrad (Svenska, avrådd); Abstraktionsnivå (Svenska, tillåten)
+- Sorter av detta begrepp: Fysisk abstraktionsgrad (C-238), Konceptuell abstraktionsgrad (C-236), Logisk abstraktionsgrad (C-237)
+- Relaterat, angivet av det andra begreppet: Arkitekturbeskrivning (C-035) (har)
+
+### Metamodell (C-039)
+
+modell som definierar vilka typer av arkitekturelement och relationer en arkitekturbeskrivning får använda
+
+- Webbadress: https://gestaltadet.se/katalog/C-039
+- definierar typerna av: Arkitekturelement (C-034)
+- Relaterat, angivet av det andra begreppet: Arkitekturbeskrivning (C-035) (följer), Notation (C-212) (står för typerna i)
+
+### Arkitekturprincip (C-040)
+
+princip som ingår i en arkitektur och anger vilken riktning som ska väljas mellan designalternativ
+
+- Webbadress: https://gestaltadet.se/katalog/C-040
+- Typ: En typ av styrande element
+- Är en sorts: Princip (C-018)
+- Är en del av: Arkitektur (C-031)
+- gäller på: Arkitekturnivå (C-033)
+- gäller för: Arkitekturperspektiv (C-036)
+- tillämpas på: Arkitekturelement (C-034)
+- Relaterat, angivet av det andra begreppet: Arkitekturbeskrivning (C-035) (prövas mot), Referensarkitektur (C-041) (uttrycker)
+
+### Referensarkitektur (C-041)
+
+arkitekturbeskrivning som uttrycker arkitekturprinciper, ensamma eller tillämpade i ett återanvändbart mönster
+
+- Webbadress: https://gestaltadet.se/katalog/C-041
+- Är en sorts: Arkitekturbeskrivning (C-035)
+- uttrycker: Arkitekturprincip (C-040)
+- Relaterat, angivet av det andra begreppet: Arkitektur (C-031) (kan utformas enligt)
+
+### Verksamhetsstyrning (C-042)
+
+objektbaserad styrning där styrobjektet är verksamheten
+
+- Webbadress: https://gestaltadet.se/katalog/C-042
+- Är en sorts: Objektbaserad styrning (C-005)
+- avgränsas av: Verksamhet (C-007)
+
+### Utvecklingsstyrning (C-043)
+
+objektbaserad styrning där styrobjektet är en verksamhetsdomän, sedd från hur dess lösningar utformas och ändras
+
+- Webbadress: https://gestaltadet.se/katalog/C-043
+- Är en sorts: Objektbaserad styrning (C-005)
+- avgränsas av: Verksamhetsdomän (C-008)
+
+### Portföljstyrning (C-044)
+
+objektbaserad styrning där styrobjektet är en portfölj
+
+- Webbadress: https://gestaltadet.se/katalog/C-044
+- Är en sorts: Objektbaserad styrning (C-005)
+- avgränsas av: Portfölj (C-011)
+
+### Initiativstyrning (C-045)
+
+objektbaserad styrning där styrobjektet är ett initiativ
+
+- Webbadress: https://gestaltadet.se/katalog/C-045
+- Är en sorts: Objektbaserad styrning (C-005)
+- avgränsas av: Initiativ (C-012)
+- Sorter av detta begrepp: Projektstyrning (C-046)
+
+### Projektstyrning (C-046)
+
+initiativstyrning där initiativet har formen projekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-046
+- Är en sorts: Initiativstyrning (C-045)
+
+### Lösningsstyrning (C-047)
+
+objektbaserad styrning där styrobjektet är en lösning
+
+- Webbadress: https://gestaltadet.se/katalog/C-047
+- Termer: Produktstyrning (Svenska, avrådd); Objektstyrning (Svenska, avrådd)
+- Är en sorts: Objektbaserad styrning (C-005)
+- avgränsas av: Lösning (C-055)
+
+### Arkitekturstyrning (C-049)
+
+aspektbaserad styrning med aspekten struktur och sammanhang
+
+- Webbadress: https://gestaltadet.se/katalog/C-049
+- Är en sorts: Aspektbaserad styrning (C-006)
+
+### Ekonomistyrning (C-050)
+
+aspektbaserad styrning med aspekten ekonomi
+
+- Webbadress: https://gestaltadet.se/katalog/C-050
+- Är en sorts: Aspektbaserad styrning (C-006)
+
+### Arkitekturvy (C-052)
+
+del av en arkitekturbeskrivning som uttrycker arkitekturen ur ett arkitekturperspektiv
+
+- Webbadress: https://gestaltadet.se/katalog/C-052
+- Är en del av: Arkitekturbeskrivning (C-035)
+- Relaterat, angivet av det andra begreppet: Arkitekturperspektiv (C-036) (styr), Korrespondens (C-053) (förbinder)
+
+### Korrespondens (C-053)
+
+relation som anger hur arkitekturelement i en arkitekturvy hänger ihop med arkitekturelement i en annan vy av samma arkitekturbeskrivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-053
+- förbinder: Arkitekturvy (C-052)
+
+### Målarkitektur (C-054)
+
+arkitekturbeskrivning som avser tidsperspektivet målläge och uttrycker den avsedda arkitekturen hos ett arkitekturobjekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-054
+- Är en sorts: Arkitekturbeskrivning (C-035)
+- förfinar: Målarkitektur (C-054)
+- prövas mot: Målarkitektur (C-054)
+- Relaterat, angivet av det andra begreppet: Arkitektur (C-031) (realiseras enligt), Transitionsarkitektur (C-056) (leder mot)
+
+### Lösning (C-055)
+
+kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål
+
+- Webbadress: https://gestaltadet.se/katalog/C-055
+- Termer: Förmågekonfiguration (Svenska, tillåten); Förvaltningsobjekt (Svenska, tillåten)
+- Typ: En arkitekturobjekttyp
+- Är en sorts: Arkitekturobjekt (C-032)
+- realiserar: Verksamhetsförmåga (C-069)
+- tar i anspråk: Resurs (C-122)
+- hör hemma i: Verksamhetsdomän (C-008)
+- kan ingå i: Lösning (C-055)
+- avgränsas av: Koppling (C-211)
+- använder: Leveransprodukt (C-174)
+- aggregerar: Informationsområde (C-198)
+- Relaterat, angivet av det andra begreppet: Avveckling (C-227) (lägger ned), Fas (C-229) (skede i livet hos), Innovation (C-228) (prövar en idé om), Koppling (C-211) (råder mellan), Lösningsstyrning (C-047) (avgränsas av), Nyutveckling (C-226) (skapar), Produkt (C-014) (erbjuds av), Vidareutveckling (C-225) (ändrar), Vidmakthållande (C-224) (håller i skick)
+
+### Transitionsarkitektur (C-056)
+
+arkitekturbeskrivning som avser tidsperspektivet transition och uttrycker ett avsett mellanläge på vägen mot målarkitekturen
+
+- Webbadress: https://gestaltadet.se/katalog/C-056
+- Är en sorts: Arkitekturbeskrivning (C-035)
+- leder mot: Målarkitektur (C-054)
+
+### Nulägesarkitektur (C-057)
+
+arkitekturbeskrivning som avser tidsperspektivet nuläge och uttrycker den aktuella arkitekturen hos ett arkitekturobjekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-057
+- Är en sorts: Arkitekturbeskrivning (C-035)
+
+### Informationsobjekt (C-060)
+
+avgränsad mängd information som verksamheten hanterar som en enhet
+
+- Webbadress: https://gestaltadet.se/katalog/C-060
+- Termer: entitetstyp (Svenska, tillåten)
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+- Sorter av detta begrepp: Händelsedata (C-205), Referensdata (C-203), Resursdata (C-202), Transaktionsdata (C-204)
+- Delar av detta begrepp: Uppgift (C-161)
+- Relaterat, angivet av det andra begreppet: Beslutslogik (C-178) (har åtkomst till), Datakategori (C-201) (indelar), Informationsområde (C-198) (består av), Informationstillgång (C-166) (omfattar), Informationsägare (C-167) (ansvarar för), Representation (C-085) (ger form åt), Verksamhetsbeteende (C-157) (skapar), Verksamhetsobjekt (C-159) (realiseras av)
+
+### Informationsperspektiv (C-066)
+
+arkitekturperspektiv som avser den information och de data verksamheten hanterar och sambanden mellan dem
+
+- Webbadress: https://gestaltadet.se/katalog/C-066
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Verksamhetsförmåga (C-069)
+
+vad verksamheten kan göra, oberoende av hur och av vem det utförs
+
+- Webbadress: https://gestaltadet.se/katalog/C-069
+- Typ: En elementtyp
+- kan bestå av: Verksamhetsförmåga (C-069)
+- Relaterat, angivet av det andra begreppet: Informationsområde (C-198) (hör hemma i), Initiativ (C-012) (utvecklar), Koppling (C-211) (råder mellan), Lösning (C-055) (realiserar), Värdeström (C-190) (använder)
+
+### Process (C-070)
+
+beteende med start och slut, vars steg följer en ordning som är bestämd i förväg och tillsammans ger ett resultat
+
+- Webbadress: https://gestaltadet.se/katalog/C-070
+- Sorter av detta begrepp: Applikationsprocess (C-131), Teknikprocess (C-132), Verksamhetsprocess (C-130)
+
+### Applikation (C-071)
+
+avgränsad programvara som tillhandahåller funktionalitet åt verksamheten genom ett eget gränssnitt
+
+- Webbadress: https://gestaltadet.se/katalog/C-071
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+- använder: Applikationstjänst (C-128)
+- använder: Applikation (C-071)
+- använder: Tekniktjänst (C-129)
+- använder: Plattform (C-072)
+- använder: Nod (C-079)
+- består av: Applikationsgränssnitt (C-139)
+- använder: Applikationsgränssnitt (C-139)
+- använder: Teknikgränssnitt (C-140)
+- Relaterat, angivet av det andra begreppet: Applikationstjänst (C-128) (realiseras av), Informationstillgång (C-166) (omfattar), Lagringsyta (C-165) (tillhandahålls av), Verksamhetsaktivitet (C-175) (använder), Verksamhetsbeteende (C-157) (använder), Verksamhetsgränssnitt (C-138) (realiseras av)
+
+### Plattform (C-072)
+
+teknisk infrastruktur som flera lösningar körs på
+
+- Webbadress: https://gestaltadet.se/katalog/C-072
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+- består av: Teknikgränssnitt (C-140)
+- Relaterat, angivet av det andra begreppet: Applikation (C-071) (använder), Tekniktjänst (C-129) (realiseras av)
+
+### Aktör (C-073)
+
+person, team eller organisation som kan agera inom eller mot verksamheten
+
+- Webbadress: https://gestaltadet.se/katalog/C-073
+- Typ: En elementtyp
+- är leverantör till: Arkitekturobjekt (C-032)
+- består av: Verksamhetsgränssnitt (C-138)
+- Sorter av detta begrepp: Befattning (C-222), Organisationsenhet (C-121), Team (C-123)
+- Relaterat, angivet av det andra begreppet: Produkt (C-014) (levereras till), Värdeerbjudande (C-148) (riktas till), Överenskommelse (C-084) (ingås med)
+
+### Roll (C-074)
+
+det en aktör agerar som inom organisationen, med det ansvar som hör till
+
+- Webbadress: https://gestaltadet.se/katalog/C-074
+- Typ: En elementtyp
+- kräver: Kompetens (C-125)
+- Sorter av detta begrepp: Informationsägare (C-167), Linjechef (C-207), Processägare (C-206)
+- Relaterat, angivet av det andra begreppet: Ansvar (C-209) (bärs av), Befattning (C-222) (fyller), Mandat (C-189) (bärs av)
+
+### Tjänst (C-075)
+
+värde som ges till en omgivning genom ett avgränsat, synligt beteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-075
+- Sorter av detta begrepp: Applikationstjänst (C-128), Tekniktjänst (C-129), Verksamhetstjänst (C-127)
+
+### Gränssnitt (C-076)
+
+punkt där en tjänst eller en funktion görs tillgänglig för sin omgivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-076
+- Sorter av detta begrepp: Applikationsgränssnitt (C-139), Teknikgränssnitt (C-140), Verksamhetsgränssnitt (C-138)
+
+### Funktion (C-077)
+
+beteende som håller något i ett önskat skick över tid och därför aldrig blir färdigt
+
+- Webbadress: https://gestaltadet.se/katalog/C-077
+- Sorter av detta begrepp: Applikationsfunktion (C-133), Teknikfunktion (C-134), Verksamhetsfunktion (C-158)
+
+### Händelse (C-078)
+
+något som inträffar och som kan starta eller vara resultatet av ett beteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-078
+- Sorter av detta begrepp: Applikationshändelse (C-136), Teknikhändelse (C-137), Verksamhetshändelse (C-135)
+
+### Nod (C-079)
+
+teknisk resurs som kör eller är värd för mjukvara och annan teknik
+
+- Webbadress: https://gestaltadet.se/katalog/C-079
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+- består av: Teknikgränssnitt (C-140)
+- Relaterat, angivet av det andra begreppet: Applikation (C-071) (använder), Tekniktjänst (C-129) (realiseras av)
+
+### Enhet (C-080)
+
+fysisk teknisk resurs som mjukvara och annan teknik kan köras på
+
+- Webbadress: https://gestaltadet.se/katalog/C-080
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Artefakt (C-081)
+
+fysisk databärare som verksamheten eller tekniken använder
+
+- Webbadress: https://gestaltadet.se/katalog/C-081
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Samverkan (C-082)
+
+två eller flera aktörer, applikationer eller tekniska resurser som tillsammans utför ett gemensamt beteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-082
+- Sorter av detta begrepp: Applikationssamverkan (C-142), Tekniksamverkan (C-143), Verksamhetssamverkan (C-141)
+
+### Interaktion (C-083)
+
+det beteende en samverkan utför gemensamt
+
+- Webbadress: https://gestaltadet.se/katalog/C-083
+
+### Överenskommelse (C-084)
+
+formellt eller informellt samförstånd mellan parter om vad som tillhandahålls och på vilka villkor
+
+- Webbadress: https://gestaltadet.se/katalog/C-084
+- Termer: Kontrakt (Svenska, tillåten)
+- Typ: En elementtyp
+- ingås med: Aktör (C-073)
+- Relaterat, angivet av det andra begreppet: Produkt (C-014) (regleras av)
+
+### Representation (C-085)
+
+konkret, ofta mänskligt läsbar form som ett informationsobjekt tar
+
+- Webbadress: https://gestaltadet.se/katalog/C-085
+- Termer: informationsbärare (Svenska, tillåten); handling (Svenska, tillåten); handlingstyp (Svenska, tillåten)
+- Typ: En elementtyp
+- ger form åt: Informationsobjekt (C-060)
+- ligger på: Lagringsyta (C-165)
+- Sorter av detta begrepp: Allmän handling (C-199), Sammanställning (C-162)
+- Relaterat, angivet av det andra begreppet: Gallring (C-200) (tar bort)
+
+### Systemprogramvara (C-087)
+
+programvara som förmedlar funktioner mellan en teknisk resurs och det som körs på den
+
+- Webbadress: https://gestaltadet.se/katalog/C-087
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Kommunikationsnätverk (C-088)
+
+fysisk förbindelse mellan två eller flera tekniska resurser, avsedd för dataöverföring
+
+- Webbadress: https://gestaltadet.se/katalog/C-088
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Sökväg (C-089)
+
+länk över vilken två eller flera parter kan utbyta information eller resurser
+
+- Webbadress: https://gestaltadet.se/katalog/C-089
+- Typ: En elementtyp
+
+### Utrustning (C-090)
+
+fysisk materiel eller maskinvara som verksamheten använder
+
+- Webbadress: https://gestaltadet.se/katalog/C-090
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Anläggning (C-091)
+
+fysisk struktur eller lokal som verksamheten använder
+
+- Webbadress: https://gestaltadet.se/katalog/C-091
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Distributionsnätverk (C-092)
+
+fysiskt nätverk avsett att transportera materiel eller energi
+
+- Webbadress: https://gestaltadet.se/katalog/C-092
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Material (C-093)
+
+fysisk materia som verksamheten hanterar
+
+- Webbadress: https://gestaltadet.se/katalog/C-093
+- Typ: En elementtyp
+- Är en sorts: Resurs (C-122)
+
+### Gapanalys (C-105)
+
+jämförelse mellan två arkitekturbeskrivningar av samma arkitekturobjekt som anger vilka arkitekturelement och relationer som tillkommer och upphör mellan dem
+
+- Webbadress: https://gestaltadet.se/katalog/C-105
+- jämför: Arkitekturbeskrivning (C-035)
+
+### Diagram (C-106)
+
+bild, ritad i ett verktyg, som visar delar av en eller flera arkitekturvyer i en arkitekturbeskrivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-106
+- ritas med: Notation (C-212)
+
+### Kartläggning (C-107)
+
+undersökning som fastställer hur ett arkitekturobjekts arkitektur faktiskt ser ut vid en angiven tidpunkt och resulterar i en nulägesarkitektur
+
+- Webbadress: https://gestaltadet.se/katalog/C-107
+
+### Strategiperspektiv (C-108)
+
+arkitekturperspektiv som avser vad verksamheten lovar sin omgivning och behöver kunna för att nå sin inriktning
+
+- Webbadress: https://gestaltadet.se/katalog/C-108
+- Termer: Affärsperspektiv (Svenska, tillåten)
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Verksamhetsperspektiv (C-109)
+
+arkitekturperspektiv som avser vad verksamheten gör, vem som gör det och vilka tjänster den ger sin omgivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-109
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Applikationsperspektiv (C-110)
+
+arkitekturperspektiv som avser verksamhetens applikationer, deras gränssnitt, vad de gör för verksamheten och var informationen förvaras
+
+- Webbadress: https://gestaltadet.se/katalog/C-110
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Teknikperspektiv (C-111)
+
+arkitekturperspektiv som avser den tekniska infrastruktur och de fysiska resurser som verksamhetens applikationer och information vilar på
+
+- Webbadress: https://gestaltadet.se/katalog/C-111
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Säkerhet (C-112)
+
+aspekt som gäller att det som styrs skyddas mot hot, förlust och obehörig åtkomst
+
+- Webbadress: https://gestaltadet.se/katalog/C-112
+- Typ: En aspekt
+- Är en sorts: Aspekt (C-004)
+
+### Juridik (C-113)
+
+aspekt som gäller att det som styrs följer lag, förordning och andra bindande regler
+
+- Webbadress: https://gestaltadet.se/katalog/C-113
+- Typ: En aspekt
+- Är en sorts: Aspekt (C-004)
+
+### Ekonomi (C-114)
+
+aspekt som gäller de ekonomiska resurser det som styrs kräver och ger
+
+- Webbadress: https://gestaltadet.se/katalog/C-114
+- Typ: En aspekt
+- Är en sorts: Aspekt (C-004)
+
+### Struktur och sammanhang (C-115)
+
+aspekt som gäller hur det som styrs är uppbyggt och hur dess delar hänger ihop med varandra och med omgivningen
+
+- Webbadress: https://gestaltadet.se/katalog/C-115
+- Typ: En aspekt
+- Är en sorts: Aspekt (C-004)
+
+### Arkitekturdisciplin (C-116)
+
+disciplin vars område är arkitektur
+
+- Webbadress: https://gestaltadet.se/katalog/C-116
+- Är en sorts: Disciplin (C-124)
+- Relaterat, angivet av det andra begreppet: Arkitekturperspektiv (C-036) (hör till)
+
+### Arkitekturansvar (C-117)
+
+ansvar för att arkitekturbeskrivningarna av ett eller flera arkitekturobjekt tas fram ur ett eller flera perspektiv och är riktiga och sammanhängande
+
+- Webbadress: https://gestaltadet.se/katalog/C-117
+- Är en sorts: Ansvar (C-209)
+- gäller: Arkitekturperspektiv (C-036)
+- gäller: Arkitekturobjekt (C-032)
+
+### Intern produkt (C-118)
+
+produkt vars mottagare finns inom organisationen
+
+- Webbadress: https://gestaltadet.se/katalog/C-118
+- Är en sorts: Produkt (C-014)
+
+### Extern produkt (C-119)
+
+produkt vars mottagare finns utanför organisationen
+
+- Webbadress: https://gestaltadet.se/katalog/C-119
+- Är en sorts: Produkt (C-014)
+
+### Organisationsenhet (C-121)
+
+avgränsad del av en organisation med eget ansvar och egen ledning
+
+- Webbadress: https://gestaltadet.se/katalog/C-121
+- Är en sorts: Aktör (C-073)
+- förfogar över: Resurs (C-122)
+- Relaterat, angivet av det andra begreppet: Linjechef (C-207) (leder)
+
+### Resurs (C-122)
+
+tillgång som verksamheten förfogar över och behöver för att utföra sina aktiviteter
+
+- Webbadress: https://gestaltadet.se/katalog/C-122
+- Sorter av detta begrepp: Anläggning (C-091), Applikation (C-071), Artefakt (C-081), Distributionsnätverk (C-092), Enhet (C-080), Informationsobjekt (C-060), Informationstillgång (C-166), Kommunikationsnätverk (C-088), Kompetens (C-125), Material (C-093), Nod (C-079), Plattform (C-072), Systemprogramvara (C-087), Utrustning (C-090)
+- Relaterat, angivet av det andra begreppet: Lösning (C-055) (tar i anspråk), Organisationsenhet (C-121) (förfogar över)
+
+### Team (C-123)
+
+grupp av personer som arbetar tillsammans med en gemensam uppgift, inom en organisationsenhet eller tvärs över flera
+
+- Webbadress: https://gestaltadet.se/katalog/C-123
+- Är en sorts: Aktör (C-073)
+
+### Disciplin (C-124)
+
+område av kunskap och praxis som är vidare än någon enskild organisation
+
+- Webbadress: https://gestaltadet.se/katalog/C-124
+- Sorter av detta begrepp: Arkitekturdisciplin (C-116), Tjänstedesign (C-150)
+- Relaterat, angivet av det andra begreppet: Arbetssätt (C-196) (hör till), Kompetens (C-125) (hämtas ur)
+
+### Kompetens (C-125)
+
+kunskap, färdighet och erfarenhet som en person eller ett team har och som en viss sorts aktivitet kräver
+
+- Webbadress: https://gestaltadet.se/katalog/C-125
+- Är en sorts: Resurs (C-122)
+- hämtas ur: Disciplin (C-124)
+- Relaterat, angivet av det andra begreppet: Roll (C-074) (kräver)
+
+### Aktivitet (C-126)
+
+odelat stycke arbete som utförs som ett steg i ett beteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-126
+- Sorter av detta begrepp: Applikationsaktivitet (C-176), Teknikaktivitet (C-177), Verksamhetsaktivitet (C-175)
+- Relaterat, angivet av det andra begreppet: Beslutslogik (C-178) (används av)
+
+### Verksamhetstjänst (C-127)
+
+tjänst som verksamheten ger sin omgivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-127
+- Typ: En elementtyp
+- Är en sorts: Tjänst (C-075)
+- realiseras av: Verksamhetsbeteende (C-157)
+- nås genom: Verksamhetsgränssnitt (C-138)
+- Relaterat, angivet av det andra begreppet: Produkt (C-014) (aggregerar)
+
+### Applikationstjänst (C-128)
+
+tjänst som en applikation ger sin omgivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-128
+- Typ: En elementtyp
+- Är en sorts: Tjänst (C-075)
+- realiseras av: Applikation (C-071)
+- nås genom: Applikationsgränssnitt (C-139)
+- Relaterat, angivet av det andra begreppet: Applikation (C-071) (använder), Beslutslogik (C-178) (realiseras av), Verksamhetsaktivitet (C-175) (använder), Verksamhetsbeteende (C-157) (använder)
+
+### Tekniktjänst (C-129)
+
+tjänst som en teknisk resurs ger sin omgivning
+
+- Webbadress: https://gestaltadet.se/katalog/C-129
+- Typ: En elementtyp
+- Är en sorts: Tjänst (C-075)
+- realiseras av: Plattform (C-072)
+- realiseras av: Nod (C-079)
+- nås genom: Teknikgränssnitt (C-140)
+- Relaterat, angivet av det andra begreppet: Applikation (C-071) (använder)
+
+### Verksamhetsprocess (C-130)
+
+process som aktörer i verksamheten utför
+
+- Webbadress: https://gestaltadet.se/katalog/C-130
+- Typ: En elementtyp
+- Är en sorts: Process (C-070)
+
+### Applikationsprocess (C-131)
+
+process som en applikation utför
+
+- Webbadress: https://gestaltadet.se/katalog/C-131
+- Typ: En elementtyp
+- Är en sorts: Process (C-070)
+
+### Teknikprocess (C-132)
+
+process som en teknisk resurs utför
+
+- Webbadress: https://gestaltadet.se/katalog/C-132
+- Typ: En elementtyp
+- Är en sorts: Process (C-070)
+
+### Applikationsfunktion (C-133)
+
+funktion som en applikation utför
+
+- Webbadress: https://gestaltadet.se/katalog/C-133
+- Typ: En elementtyp
+- Är en sorts: Funktion (C-077)
+
+### Teknikfunktion (C-134)
+
+funktion som en teknisk resurs utför
+
+- Webbadress: https://gestaltadet.se/katalog/C-134
+- Typ: En elementtyp
+- Är en sorts: Funktion (C-077)
+
+### Verksamhetshändelse (C-135)
+
+händelse som inträffar i verksamheten eller dess omvärld
+
+- Webbadress: https://gestaltadet.se/katalog/C-135
+- Typ: En elementtyp
+- Är en sorts: Händelse (C-078)
+- Relaterat, angivet av det andra begreppet: Tillstånd (C-182) (nås genom en)
+
+### Applikationshändelse (C-136)
+
+händelse som inträffar i en applikation
+
+- Webbadress: https://gestaltadet.se/katalog/C-136
+- Typ: En elementtyp
+- Är en sorts: Händelse (C-078)
+
+### Teknikhändelse (C-137)
+
+händelse som inträffar i en teknisk resurs
+
+- Webbadress: https://gestaltadet.se/katalog/C-137
+- Typ: En elementtyp
+- Är en sorts: Händelse (C-078)
+
+### Verksamhetsgränssnitt (C-138)
+
+gränssnitt där en aktör gör verksamhetstjänster tillgängliga
+
+- Webbadress: https://gestaltadet.se/katalog/C-138
+- Termer: Kanal (Svenska, tillåten)
+- Typ: En elementtyp
+- Är en sorts: Gränssnitt (C-076)
+- realiseras av: Applikationsgränssnitt (C-139)
+- realiseras av: Applikation (C-071)
+- Relaterat, angivet av det andra begreppet: Aktör (C-073) (består av), Resa (C-147) (går genom), Verksamhetstjänst (C-127) (nås genom)
+
+### Applikationsgränssnitt (C-139)
+
+gränssnitt där en applikation gör sina tjänster tillgängliga
+
+- Webbadress: https://gestaltadet.se/katalog/C-139
+- Typ: En elementtyp
+- Är en sorts: Gränssnitt (C-076)
+- Relaterat, angivet av det andra begreppet: Applikation (C-071) (består av), Applikation (C-071) (använder), Applikationstjänst (C-128) (nås genom), Verksamhetsaktivitet (C-175) (använder), Verksamhetsbeteende (C-157) (använder), Verksamhetsgränssnitt (C-138) (realiseras av)
+
+### Teknikgränssnitt (C-140)
+
+gränssnitt där en teknisk resurs gör sina tjänster tillgängliga
+
+- Webbadress: https://gestaltadet.se/katalog/C-140
+- Typ: En elementtyp
+- Är en sorts: Gränssnitt (C-076)
+- Relaterat, angivet av det andra begreppet: Applikation (C-071) (använder), Nod (C-079) (består av), Plattform (C-072) (består av), Tekniktjänst (C-129) (nås genom)
+
+### Verksamhetssamverkan (C-141)
+
+samverkan mellan två eller flera aktörer
+
+- Webbadress: https://gestaltadet.se/katalog/C-141
+- Typ: En elementtyp
+- Är en sorts: Samverkan (C-082)
+- Sorter av detta begrepp: Forum (C-156)
+
+### Applikationssamverkan (C-142)
+
+samverkan mellan två eller flera applikationer
+
+- Webbadress: https://gestaltadet.se/katalog/C-142
+- Typ: En elementtyp
+- Är en sorts: Samverkan (C-082)
+
+### Tekniksamverkan (C-143)
+
+samverkan mellan två eller flera tekniska resurser
+
+- Webbadress: https://gestaltadet.se/katalog/C-143
+- Typ: En elementtyp
+- Är en sorts: Samverkan (C-082)
+
+### Upplevelseperspektiv (C-144)
+
+arkitekturperspektiv som avser vilka verksamheten finns till för, vad de behöver och vad de går igenom i sina liv
+
+- Webbadress: https://gestaltadet.se/katalog/C-144
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Målgrupp (C-145)
+
+människor som delar ett behov eller en situation och som verksamheten finns till för
+
+- Webbadress: https://gestaltadet.se/katalog/C-145
+- Typ: En elementtyp
+- har: Behov (C-146)
+- Relaterat, angivet av det andra begreppet: Värdeerbjudande (C-148) (riktas till)
+
+### Behov (C-146)
+
+det som människor strävar efter att åstadkomma i en viss situation
+
+- Webbadress: https://gestaltadet.se/katalog/C-146
+- Termer: kunduppgift (Svenska, tillåten)
+- Typ: En elementtyp
+- Är en del av: Resa (C-147)
+- Delar av detta begrepp: Hinder (C-192), Vinst (C-193)
+- Relaterat, angivet av det andra begreppet: Hjälp (C-194) (gäller ett), Målgrupp (C-145) (har), Värdeerbjudande (C-148) (möter)
+
+### Resa (C-147)
+
+skeende i människors liv, med en början och ett slut, som de går igenom och som kan beröra flera verksamheter
+
+- Webbadress: https://gestaltadet.se/katalog/C-147
+- Typ: En elementtyp
+- går genom: Verksamhetsgränssnitt (C-138)
+- Delar av detta begrepp: Behov (C-146)
+
+### Värdeerbjudande (C-148)
+
+det som en eller flera produkter utlovas göra för en målgrupp eller en namngiven aktör
+
+- Webbadress: https://gestaltadet.se/katalog/C-148
+- Typ: En elementtyp
+- riktas till: Målgrupp (C-145)
+- riktas till: Aktör (C-073)
+- möter: Behov (C-146)
+- bygger på: Produkt (C-014)
+- Delar av detta begrepp: Hjälp (C-194), Värde (C-195)
+- Relaterat, angivet av det andra begreppet: Värdeström (C-190) (realiserar)
+
+### Uppdrag (C-149)
+
+den löpande verksamhet som en organisation, eller en del av den, finns till för att bedriva
+
+- Webbadress: https://gestaltadet.se/katalog/C-149
+- avgränsar: Verksamhetsdomän (C-008)
+- fullgörs av: Verksamhet (C-007)
+- kan ingå i: Uppdrag (C-149)
+
+### Tjänstedesign (C-150)
+
+disciplin som utformar och prövar både hur en tjänst upplevs av dem den är till för och hur den är löst
+
+- Webbadress: https://gestaltadet.se/katalog/C-150
+- Är en sorts: Disciplin (C-124)
+
+### Forum (C-156)
+
+återkommande verksamhetssamverkan där ärenden bereds eller diskuteras
+
+- Webbadress: https://gestaltadet.se/katalog/C-156
+- Typ: En elementtyp
+- Är en sorts: Verksamhetssamverkan (C-141)
+
+### Verksamhetsbeteende (C-157)
+
+det aktörer i verksamheten gör, ordnat som process, handläggning eller funktion
+
+- Webbadress: https://gestaltadet.se/katalog/C-157
+- har åtkomst till: Verksamhetsobjekt (C-159)
+- skapar: Verksamhetsobjekt (C-159)
+- skapar: Informationsobjekt (C-060)
+- använder: Applikationstjänst (C-128)
+- använder: Applikation (C-071)
+- använder: Applikationsgränssnitt (C-139)
+- Sorter av detta begrepp: Handläggning (C-160)
+- Delar av detta begrepp: Verksamhetsaktivitet (C-175)
+- Relaterat, angivet av det andra begreppet: Arbetssätt (C-196) (följs av), Behandling (C-168) (utförs inom), Processägare (C-206) (ansvarar för), Verksamhetstjänst (C-127) (realiseras av)
+
+### Verksamhetsfunktion (C-158)
+
+funktion som aktörer i verksamheten utför
+
+- Webbadress: https://gestaltadet.se/katalog/C-158
+- Typ: En elementtyp
+- Är en sorts: Funktion (C-077)
+
+### Verksamhetsobjekt (C-159)
+
+det en verksamhetsprocess, en handläggning eller en verksamhetsfunktion hanterar och lämnar vidare
+
+- Webbadress: https://gestaltadet.se/katalog/C-159
+- Typ: En elementtyp
+- realiseras av: Informationsobjekt (C-060)
+- Sorter av detta begrepp: Vara (C-191), Ärendebeslut (C-181)
+- Delar av detta begrepp: Tillstånd (C-182)
+- Relaterat, angivet av det andra begreppet: Produkt (C-014) (aggregerar), Verksamhetsbeteende (C-157) (har åtkomst till), Verksamhetsbeteende (C-157) (skapar)
+
+### Handläggning (C-160)
+
+verksamhetsbeteende kring ett enskilt ärende, med start och slut, vars steg väljs efter hand
+
+- Webbadress: https://gestaltadet.se/katalog/C-160
+- Typ: En elementtyp
+- Är en sorts: Verksamhetsbeteende (C-157)
+
+### Uppgift (C-161)
+
+information om en enskild egenskap hos en företeelse, den minsta enhet ett informationsobjekt består av
+
+- Webbadress: https://gestaltadet.se/katalog/C-161
+- Termer: attribut (Svenska, tillåten)
+- Är en del av: Informationsobjekt (C-060)
+- Relaterat, angivet av det andra begreppet: Behandling (C-168) (behandlar), Sammanställning (C-162) (sätter samman), Värdemängd (C-197) (gäller en)
+
+### Sammanställning (C-162)
+
+representation som satts samman av uppgifter ur ett eller flera informationsobjekt för ett bestämt ändamål
+
+- Webbadress: https://gestaltadet.se/katalog/C-162
+- Är en sorts: Representation (C-085)
+- sätter samman: Uppgift (C-161)
+- Relaterat, angivet av det andra begreppet: Behandling (C-168) (ger upphov till)
+
+### Behandlingsändamål (C-163)
+
+särskilt och uttryckligt angivet syfte med en behandling av personuppgifter
+
+- Webbadress: https://gestaltadet.se/katalog/C-163
+- vilar på: Rättslig grund (C-164)
+- Relaterat, angivet av det andra begreppet: Behandling (C-168) (har)
+
+### Rättslig grund (C-164)
+
+förutsättning i dataskyddsförordningens artikel 6 som gör en behandling av personuppgifter laglig
+
+- Webbadress: https://gestaltadet.se/katalog/C-164
+- Relaterat, angivet av det andra begreppet: Behandlingsändamål (C-163) (vilar på)
+
+### Lagringsyta (C-165)
+
+plats där representationer av information förvaras
+
+- Webbadress: https://gestaltadet.se/katalog/C-165
+- Typ: En elementtyp
+- tillhandahålls av: Applikation (C-071)
+- Relaterat, angivet av det andra begreppet: Informationstillgång (C-166) (omfattar), Representation (C-085) (ligger på)
+
+### Informationstillgång (C-166)
+
+resurs som bär, behandlar eller förmedlar information och som därför omfattas av informationssäkerhetsarbetet
+
+- Webbadress: https://gestaltadet.se/katalog/C-166
+- Är en sorts: Resurs (C-122)
+- omfattar: Informationsobjekt (C-060)
+- omfattar: Applikation (C-071)
+- omfattar: Lagringsyta (C-165)
+
+### Informationsägare (C-167)
+
+roll som ansvarar för ett informationsobjekt och beslutar hur det klassas och får behandlas
+
+- Webbadress: https://gestaltadet.se/katalog/C-167
+- Typ: En elementtyp
+- Är en sorts: Roll (C-074)
+- ansvarar för: Informationsobjekt (C-060)
+- ansvarar för: Informationsområde (C-198)
+
+### Behandling (C-168)
+
+åtgärd som utförs på uppgifter, som att samla in, sammanställa, ändra, lämna ut eller radera dem, för ett bestämt behandlingsändamål
+
+- Webbadress: https://gestaltadet.se/katalog/C-168
+- Termer: bearbetning (Svenska, tillåten)
+- behandlar: Uppgift (C-161)
+- ger upphov till: Sammanställning (C-162)
+- har: Behandlingsändamål (C-163)
+- utförs inom: Verksamhetsbeteende (C-157)
+
+### Verksamhetsmål (C-169)
+
+mål som anger vilken prestation, leverans eller förändring verksamheten ska ha uppnått inom en planeringsperiod
+
+- Webbadress: https://gestaltadet.se/katalog/C-169
+- Är en sorts: Mål (C-017)
+- förfinar: Vision (C-187)
+- Relaterat, angivet av det andra begreppet: Effektmål (C-170) (förfinar)
+
+### Effektmål (C-170)
+
+mål som anger det mätbara resultat som ska ha nåtts vid en given tidpunkt
+
+- Webbadress: https://gestaltadet.se/katalog/C-170
+- Är en sorts: Mål (C-017)
+- förfinar: Verksamhetsmål (C-169)
+- Relaterat, angivet av det andra begreppet: Verksamhetsförändring (C-172) (prövas mot)
+
+### Leverabel (C-171)
+
+resultat som ett initiativ lämnar ifrån sig när det är klart
+
+- Webbadress: https://gestaltadet.se/katalog/C-171
+- Typ: En elementtyp
+- lämnas av: Initiativ (C-012)
+
+### Verksamhetsförändring (C-172)
+
+skillnaden mellan hur verksamheten är och hur den ska bli, den verkan ett initiativ ska åstadkomma
+
+- Webbadress: https://gestaltadet.se/katalog/C-172
+- Är en sorts: Effekt (C-024)
+- prövas mot: Effektmål (C-170)
+- Relaterat, angivet av det andra begreppet: Initiativ (C-012) (åstadkommer)
+
+### Verksamhetsprodukt (C-173)
+
+produkt som en organisation levererar till dem den finns till för, för att fullgöra sitt uppdrag
+
+- Webbadress: https://gestaltadet.se/katalog/C-173
+- Är en sorts: Produkt (C-014)
+
+### Leveransprodukt (C-174)
+
+produkt som mottagaren använder för att själv kunna producera
+
+- Webbadress: https://gestaltadet.se/katalog/C-174
+- Termer: Objektprodukt (Svenska, tillåten)
+- Är en sorts: Produkt (C-014)
+- Relaterat, angivet av det andra begreppet: Lösning (C-055) (använder)
+
+### Verksamhetsaktivitet (C-175)
+
+odelat stycke arbete som en aktör i verksamheten utför som ett steg i ett verksamhetsbeteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-175
+- Typ: En elementtyp
+- Är en sorts: Aktivitet (C-126)
+- Är en del av: Verksamhetsbeteende (C-157)
+- använder: Applikationstjänst (C-128)
+- använder: Applikation (C-071)
+- använder: Applikationsgränssnitt (C-139)
+
+### Applikationsaktivitet (C-176)
+
+odelat stycke arbete som en applikation utför som ett steg i ett applikationsbeteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-176
+- Typ: En elementtyp
+- Är en sorts: Aktivitet (C-126)
+- Är en del av: Applikationsbeteende (C-179)
+
+### Teknikaktivitet (C-177)
+
+odelat stycke arbete som en teknisk resurs utför som ett steg i ett teknikbeteende
+
+- Webbadress: https://gestaltadet.se/katalog/C-177
+- Typ: En elementtyp
+- Är en sorts: Aktivitet (C-126)
+- Är en del av: Teknikbeteende (C-180)
+
+### Beslutslogik (C-178)
+
+återanvändbar regel för hur ett utfall bestäms ur indata
+
+- Webbadress: https://gestaltadet.se/katalog/C-178
+- Typ: En elementtyp
+- används av: Aktivitet (C-126)
+- härleds ur: Regel (C-020)
+- härleds ur: Extern påverkan (C-029)
+- har åtkomst till: Informationsobjekt (C-060)
+- realiseras av: Applikationstjänst (C-128)
+
+### Applikationsbeteende (C-179)
+
+det en applikation gör, ordnat som process eller funktion
+
+- Webbadress: https://gestaltadet.se/katalog/C-179
+- Delar av detta begrepp: Applikationsaktivitet (C-176)
+
+### Teknikbeteende (C-180)
+
+det en teknisk resurs gör, ordnat som process eller funktion
+
+- Webbadress: https://gestaltadet.se/katalog/C-180
+- Delar av detta begrepp: Teknikaktivitet (C-177)
+
+### Ärendebeslut (C-181)
+
+beslut som en handläggning fattar i ett enskilt ärende
+
+- Webbadress: https://gestaltadet.se/katalog/C-181
+- Är en sorts: Verksamhetsobjekt (C-159)
+
+### Tillstånd (C-182)
+
+läge ett verksamhetsobjekt befinner sig i under sin livstid
+
+- Webbadress: https://gestaltadet.se/katalog/C-182
+- Typ: En elementtyp
+- Är en del av: Verksamhetsobjekt (C-159)
+- nås genom en: Verksamhetshändelse (C-135)
+- Relaterat, angivet av det andra begreppet: Värdemängd (C-197) (är statusuppgiftens)
+
+### Påverkan (C-184)
+
+förhållande som kan ändra vad ett styrobjekt ska tjäna eller hur det styrs
+
+- Webbadress: https://gestaltadet.se/katalog/C-184
+- Typ: En typ av styrande element
+- Sorter av detta begrepp: Extern påverkan (C-029), Intern påverkan (C-030)
+- Relaterat, angivet av det andra begreppet: Bedömning (C-185) (härleds ur), Princip (C-018) (härleds ur), Regel (C-020) (kan komma direkt ur)
+
+### Bedömning (C-185)
+
+omdöme om hur en påverkan slår mot ett styrobjekts ändamål, mål eller styrmedel
+
+- Webbadress: https://gestaltadet.se/katalog/C-185
+- Typ: En typ av styrande element
+- härleds ur: Påverkan (C-184)
+- prövar mot: Mål (C-017)
+- leder till: Styrbeslut (C-019)
+- prövar mot: Ändamål (C-022)
+- prövar mot: Styrmedel (C-015)
+- Sorter av detta begrepp: Risk (C-186)
+- Relaterat, angivet av det andra begreppet: Ansvar (C-209) (prövas genom), Bärare (C-016) (bär), Granskning (C-218) (leder till), Innovation (C-228) (lämnar), Princip (C-018) (härleds ur)
+
+### Risk (C-186)
+
+bedömning som anger sannolikheten för och följden av en osäker händelse för ett mål
+
+- Webbadress: https://gestaltadet.se/katalog/C-186
+- Är en sorts: Bedömning (C-185)
+
+### Vision (C-187)
+
+mål som anger det tillstånd verksamheten vill nå på lång sikt, utan mått och tidpunkt
+
+- Webbadress: https://gestaltadet.se/katalog/C-187
+- Är en sorts: Mål (C-017)
+- Relaterat, angivet av det andra begreppet: Verksamhetsmål (C-169) (förfinar)
+
+### Strategi (C-188)
+
+sammanhängande uppsättning styrbeslut som anger var verksamheten ska verka och hur den ska lyckas
+
+- Webbadress: https://gestaltadet.se/katalog/C-188
+- består av: Styrbeslut (C-019)
+
+### Mandat (C-189)
+
+befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen
+
+- Webbadress: https://gestaltadet.se/katalog/C-189
+- ges som: Regel (C-020)
+- bärs av: Roll (C-074)
+- avser: Styrobjekt (C-003)
+- utövas genom: Styrmedel (C-015)
+- Relaterat, angivet av det andra begreppet: Ansvar (C-209) (förutsätter), Delegation (C-214) (överlämnar), Ram (C-210) (följer)
+
+### Värdeström (C-190)
+
+uppsättning steg som vart och ett tillför en del av det värde ett värdeerbjudande utlovar
+
+- Webbadress: https://gestaltadet.se/katalog/C-190
+- Typ: En elementtyp
+- använder: Verksamhetsförmåga (C-069)
+- realiserar: Värdeerbjudande (C-148)
+- använder: Värde (C-195)
+- kan bestå av: Värdeström (C-190)
+- Relaterat, angivet av det andra begreppet: Värde (C-195) (realiseras av)
+
+### Vara (C-191)
+
+verksamhetsobjekt som lämnas över till mottagaren och blir mottagarens
+
+- Webbadress: https://gestaltadet.se/katalog/C-191
+- Är en sorts: Verksamhetsobjekt (C-159)
+
+### Hinder (C-192)
+
+det som står i vägen för människorna i ett behov
+
+- Webbadress: https://gestaltadet.se/katalog/C-192
+- Är en del av: Behov (C-146)
+
+### Vinst (C-193)
+
+det människorna får när ett behov möts
+
+- Webbadress: https://gestaltadet.se/katalog/C-193
+- Är en del av: Behov (C-146)
+
+### Hjälp (C-194)
+
+hur ett värdeerbjudande hjälper människor med ett behov, röjer dess hinder och ger dess vinst
+
+- Webbadress: https://gestaltadet.se/katalog/C-194
+- Termer: Svar (Svenska, avrådd)
+- Är en del av: Värdeerbjudande (C-148)
+- gäller ett: Behov (C-146)
+- bedöms efter: Värde (C-195)
+
+### Värde (C-195)
+
+nytta som det en produkt levererar ger sin mottagare och som går att mäta
+
+- Webbadress: https://gestaltadet.se/katalog/C-195
+- Termer: värdeobjekt (Svenska, avrådd)
+- Typ: En elementtyp
+- Är en del av: Värdeerbjudande (C-148)
+- realiseras av: Värdeström (C-190)
+- Relaterat, angivet av det andra begreppet: Hjälp (C-194) (bedöms efter), Värdeström (C-190) (använder)
+
+### Arbetssätt (C-196)
+
+beprövat sätt att utföra en sorts arbete, beskrivet oberoende av den verksamhet som följer det
+
+- Webbadress: https://gestaltadet.se/katalog/C-196
+- Termer: Metod (Svenska, tillåten)
+- följs av: Verksamhetsbeteende (C-157)
+- hör till: Disciplin (C-124)
+- väljs genom: Styrbeslut (C-019)
+
+### Värdemängd (C-197)
+
+mängd av de värden en uppgift får anta
+
+- Webbadress: https://gestaltadet.se/katalog/C-197
+- Termer: värdeförråd (Svenska, tillåten); kodverk (Svenska, tillåten); domän (Svenska, avrådd)
+- gäller en: Uppgift (C-161)
+- är statusuppgiftens: Tillstånd (C-182)
+- Relaterat, angivet av det andra begreppet: Referensdata (C-203) (ger värdena i)
+
+### Informationsområde (C-198)
+
+gruppering av informationsobjekt som hör ihop och vars förekomster skapas i samma verksamhetsförmåga
+
+- Webbadress: https://gestaltadet.se/katalog/C-198
+- Termer: informationsgrupp (Svenska, tillåten); ämnesområde (Svenska, tillåten)
+- Typ: En elementtyp
+- hör hemma i: Verksamhetsförmåga (C-069)
+- består av: Informationsobjekt (C-060)
+- kan bestå av: Informationsområde (C-198)
+- Relaterat, angivet av det andra begreppet: Informationsägare (C-167) (ansvarar för), Lösning (C-055) (aggregerar)
+
+### Allmän handling (C-199)
+
+representation som förvaras hos myndigheten och som har kommit in dit eller upprättats där
+
+- Webbadress: https://gestaltadet.se/katalog/C-199
+- Är en sorts: Representation (C-085)
+
+### Gallring (C-200)
+
+förstöring av allmänna handlingar, beslutad per handlingsslag eller handlingstyp med en frist
+
+- Webbadress: https://gestaltadet.se/katalog/C-200
+- tar bort: Representation (C-085)
+- beslutas i: Bärare (C-016)
+
+### Datakategori (C-201)
+
+indelning av informationsobjekt efter hur verksamheten håller och fångar deras förekomster
+
+- Webbadress: https://gestaltadet.se/katalog/C-201
+- Termer: datatyp (Svenska, avrådd)
+- indelar: Informationsobjekt (C-060)
+
+### Resursdata (C-202)
+
+informationsobjekt om det verksamheten har och som dess transaktioner hänvisar till
+
+- Webbadress: https://gestaltadet.se/katalog/C-202
+- Termer: masterdata (Svenska, tillåten); kärndata (Svenska, tillåten)
+- Typ: En datakategori
+- Är en sorts: Informationsobjekt (C-060)
+
+### Referensdata (C-203)
+
+informationsobjekt vars förekomster är fastställda standardvärden som andra objekts uppgifter hänvisar till
+
+- Webbadress: https://gestaltadet.se/katalog/C-203
+- Typ: En datakategori
+- Är en sorts: Informationsobjekt (C-060)
+- ger värdena i: Värdemängd (C-197)
+
+### Transaktionsdata (C-204)
+
+informationsobjekt om något som sker i verksamheten och förs genom tillstånd
+
+- Webbadress: https://gestaltadet.se/katalog/C-204
+- Typ: En datakategori
+- Är en sorts: Informationsobjekt (C-060)
+
+### Händelsedata (C-205)
+
+informationsobjekt om något som inträffat vid en tidpunkt och som inte ändras efteråt
+
+- Webbadress: https://gestaltadet.se/katalog/C-205
+- Typ: En datakategori
+- Är en sorts: Informationsobjekt (C-060)
+
+### Processägare (C-206)
+
+roll som ansvarar för ett verksamhetsbeteende: hur det är ordnat och att det följer de regler och beslut som gäller för det
+
+- Webbadress: https://gestaltadet.se/katalog/C-206
+- Typ: En elementtyp
+- Är en sorts: Roll (C-074)
+- ansvarar för: Verksamhetsbeteende (C-157)
+
+### Linjechef (C-207)
+
+chef för en organisationsenhet, som svarar för att enhetens personal utför de beteenden enheten tilldelas och hanterar informationen i dem som informationsägaren och processägaren beslutat
+
+- Webbadress: https://gestaltadet.se/katalog/C-207
+- Termer: chef (Svenska, tillåten)
+- Är en sorts: Roll (C-074)
+- leder: Organisationsenhet (C-121)
+
+### Ansvar (C-209)
+
+skyldighet för en roll att svara för ett styrobjekts utfall, för ett arkitekturelement, för förekomsterna av det eller för arkitekturbeskrivningarna av ett arkitekturobjekt, och att stå till svars för det
+
+- Webbadress: https://gestaltadet.se/katalog/C-209
+- bärs av: Roll (C-074)
+- avser: Styrobjekt (C-003)
+- förutsätter: Mandat (C-189)
+- prövas genom: Bedömning (C-185)
+- Sorter av detta begrepp: Arkitekturansvar (C-117)
+
+### Ram (C-210)
+
+styrmedel som anger vilka resurser ett styrobjekt får förbruka under en planeringsperiod
+
+- Webbadress: https://gestaltadet.se/katalog/C-210
+- Är en sorts: Styrmedel (C-015)
+- tilldelas: Styrobjekt (C-003)
+- följer: Mandat (C-189)
+- Relaterat, angivet av det andra begreppet: Portfölj (C-011) (väger)
+
+### Koppling (C-211)
+
+grad i vilken en ändring i ett arkitekturelement, en lösning eller ett styrobjekt tvingar fram en ändring i ett annat vid samma tidpunkt
+
+- Webbadress: https://gestaltadet.se/katalog/C-211
+- råder mellan: Lösning (C-055)
+- råder mellan: Styrobjekt (C-003)
+- råder mellan: Verksamhetsförmåga (C-069)
+- Relaterat, angivet av det andra begreppet: Lösning (C-055) (avgränsas av)
+
+### Notation (C-212)
+
+uppsättning symboler, med regler för hur de används, som arkitekturelement och relationer ritas med i ett diagram
+
+- Webbadress: https://gestaltadet.se/katalog/C-212
+- står för typerna i: Metamodell (C-039)
+- Relaterat, angivet av det andra begreppet: Diagram (C-106) (ritas med)
+
+### Avvikelse (C-213)
+
+skillnad mellan vad ett styrmedel anger och det som prövas mot det
+
+- Webbadress: https://gestaltadet.se/katalog/C-213
+- mäts mot: Styrmedel (C-015)
+- Relaterat, angivet av det andra begreppet: Styrbeslut (C-019) (kan godta)
+
+### Delegation (C-214)
+
+överlämnande av beslutanderätt, genom en regel, från den som har den till en annan roll eller aktör
+
+- Webbadress: https://gestaltadet.se/katalog/C-214
+- sker genom: Regel (C-020)
+- överlämnar: Mandat (C-189)
+- Relaterat, angivet av det andra begreppet: Granskning (C-218) (följer)
+
+### Produktionsstyrning (C-215)
+
+objektbaserad styrning där styrobjektet är en verksamhetsdomän, sedd från dess produktion
+
+- Webbadress: https://gestaltadet.se/katalog/C-215
+- Är en sorts: Objektbaserad styrning (C-005)
+- avgränsas av: Verksamhetsdomän (C-008)
+
+### Livskraft (C-216)
+
+förmåga hos en verksamhet eller verksamhetsdomän att fullgöra sitt uppdrag i dag och att ändra sig i tid när omvärlden ändras
+
+- Webbadress: https://gestaltadet.se/katalog/C-216
+- prövas på: Verksamhetsdomän (C-008)
+- prövas på: Verksamhet (C-007)
+
+### Samordning (C-217)
+
+åtgärder som får jämbördiga styrobjekt att gå i takt
+
+- Webbadress: https://gestaltadet.se/katalog/C-217
+- råder mellan: Styrobjekt (C-003)
+
+### Granskning (C-218)
+
+prövning av förekomster mot styrmedel, på uppdrag av den som delegerat och oberoende av den som svarar för förekomsterna
+
+- Webbadress: https://gestaltadet.se/katalog/C-218
+- leder till: Bedömning (C-185)
+- följer: Delegation (C-214)
+
+### Komplexitet (C-219)
+
+antal olika lägen som ett styrobjekt kan ställa sin ägare inför
+
+- Webbadress: https://gestaltadet.se/katalog/C-219
+- finns hos: Styrobjekt (C-003)
+
+### Centralisering (C-220)
+
+grad i vilken beslut om ett styrobjekt fattas ovanför dess ägare
+
+- Webbadress: https://gestaltadet.se/katalog/C-220
+- avser: Styrobjekt (C-003)
+
+### Bedömningsunderlag (C-221)
+
+produkt som mottagaren använder för att göra en bedömning
+
+- Webbadress: https://gestaltadet.se/katalog/C-221
+- Är en sorts: Produkt (C-014)
+
+### Befattning (C-222)
+
+det en person är anställd som i en organisation
+
+- Webbadress: https://gestaltadet.se/katalog/C-222
+- Termer: yrkesroll (Svenska, tillåten); position (Svenska, tillåten)
+- Är en sorts: Aktör (C-073)
+- fyller: Roll (C-074)
+
+### Vidmakthållande (C-224)
+
+arbete med en lösning som håller den i det skick den ska ha, utan att ändra vad den ska göra eller hur väl den ska göra det
+
+- Webbadress: https://gestaltadet.se/katalog/C-224
+- håller i skick: Lösning (C-055)
+
+### Vidareutveckling (C-225)
+
+arbete med en lösning som finns, som ändrar vad den ska göra eller hur väl den ska göra det
+
+- Webbadress: https://gestaltadet.se/katalog/C-225
+- ändrar: Lösning (C-055)
+- görs som: Initiativ (C-012)
+
+### Nyutveckling (C-226)
+
+arbete som skapar en lösning som inte fanns
+
+- Webbadress: https://gestaltadet.se/katalog/C-226
+- skapar: Lösning (C-055)
+- görs som: Initiativ (C-012)
+
+### Avveckling (C-227)
+
+arbete som lägger ned en lösning, så att den inte längre erbjuder någon produkt
+
+- Webbadress: https://gestaltadet.se/katalog/C-227
+- lägger ned: Lösning (C-055)
+- görs som: Initiativ (C-012)
+
+### Innovation (C-228)
+
+arbete som prövar en idé om en lösning i liten skala och lämnar en bedömning av om idén ska genomföras
+
+- Webbadress: https://gestaltadet.se/katalog/C-228
+- prövar en idé om: Lösning (C-055)
+- görs som: Initiativ (C-012)
+- lämnar: Bedömning (C-185)
+
+### Fas (C-229)
+
+skede i en lösnings liv som avgör vilket arbete med lösningen som pågår
+
+- Webbadress: https://gestaltadet.se/katalog/C-229
+- skede i livet hos: Lösning (C-055)
+
+### Mått (C-233)
+
+sätt att ange en egenskap hos en företeelse som ett jämförbart tal eller betyg, bestämt så att två som använder det får samma svar
+
+- Webbadress: https://gestaltadet.se/katalog/C-233
+- Termer: mätetal (Svenska, avrådd)
+- anger: Mätbar egenskap (C-234)
+
+### Mätbar egenskap (C-234)
+
+egenskap som går att ange med ett mått och som hör till en namngiven företeelse
+
+- Webbadress: https://gestaltadet.se/katalog/C-234
+- Relaterat, angivet av det andra begreppet: Mått (C-233) (anger)
+
+### Förändringsperspektiv (C-235)
+
+arkitekturperspektiv som avser verksamhetens tidsbegränsade förändringsinsatser, det de lämnar ifrån sig och portföljerna där de vägs mot varandra
+
+- Webbadress: https://gestaltadet.se/katalog/C-235
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+### Konceptuell abstraktionsgrad (C-236)
+
+abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger vad något är eller gör, men lämnar öppet hur det är uppbyggt och vad som realiserar det
+
+- Webbadress: https://gestaltadet.se/katalog/C-236
+- Är en sorts: Abstraktionsgrad (C-038)
+
+### Logisk abstraktionsgrad (C-237)
+
+abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement säger hur något är uppbyggt, men lämnar öppet vad som realiserar det
+
+- Webbadress: https://gestaltadet.se/katalog/C-237
+- Är en sorts: Abstraktionsgrad (C-038)
+
+### Fysisk abstraktionsgrad (C-238)
+
+abstraktionsgrad där en arkitekturbeskrivning eller ett arkitekturelement pekar ut det som realiserar något
+
+- Webbadress: https://gestaltadet.se/katalog/C-238
+- Är en sorts: Abstraktionsgrad (C-038)
+
+### Begrepp (C-239)
+
+kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition
+
+- Webbadress: https://gestaltadet.se/katalog/C-239
+- Typ: En elementtyp
+
+### Begreppsperspektiv (C-240)
+
+arkitekturperspektiv som avser verksamhetens begrepp och sambanden mellan dem
+
+- Webbadress: https://gestaltadet.se/katalog/C-240
+- Är en sorts: Arkitekturperspektiv (C-036)
+
+## Relationstyper
+
+### består av (C-062)
+
+relationstyp som anger att ett arkitekturelement har ett annat arkitekturelement som del
+
+- Webbadress: https://gestaltadet.se/katalog/C-062
+- Typ: En relationstyp
+
+### specialiserar (C-063)
+
+relationstyp som anger att ett arkitekturelement är en typ av ett annat, mer allmänt arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-063
+- Typ: En relationstyp
+
+### härleds ur (C-064)
+
+relationstyp som anger att ett arkitekturelement har sitt ursprung i och motiveras av ett annat arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-064
+- Typ: En relationstyp
+
+### beskriver (C-065)
+
+relationstyp som anger att ett arkitekturelement uttrycker eller redogör för ett annat arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-065
+- Typ: En relationstyp
+
+### realiseras av (C-094)
+
+relationstyp som anger att ett arkitekturelement förverkligas av ett annat, mer konkret arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-094
+- Typ: En relationstyp
+
+### använder (C-095)
+
+relationstyp som anger att ett arkitekturelement nyttjar den funktionalitet ett annat arkitekturelement tillhandahåller
+
+- Webbadress: https://gestaltadet.se/katalog/C-095
+- Typ: En relationstyp
+
+### tilldelas (C-096)
+
+relationstyp som anger att ett arkitekturelement utför ett annat arkitekturelements beteende eller att en aktör fyller en roll
+
+- Webbadress: https://gestaltadet.se/katalog/C-096
+- Typ: En relationstyp
+
+### flödar till (C-097)
+
+relationstyp som anger att något som inte är ett eget element i lagret går från ett arkitekturelement till ett annat
+
+- Webbadress: https://gestaltadet.se/katalog/C-097
+- Typ: En relationstyp
+
+### utlöser (C-098)
+
+relationstyp som anger att ett arkitekturelement startar ett annat arkitekturelement i tiden
+
+- Webbadress: https://gestaltadet.se/katalog/C-098
+- Typ: En relationstyp
+
+### associeras med (C-099)
+
+relationstyp som anger att ett arkitekturelement har ett samband med ett annat arkitekturelement som ingen annan relationstyp fångar
+
+- Webbadress: https://gestaltadet.se/katalog/C-099
+- Typ: En relationstyp
+
+### aggregerar (C-100)
+
+relationstyp som anger att ett arkitekturelement har ett annat arkitekturelement som en icke-exklusiv del
+
+- Webbadress: https://gestaltadet.se/katalog/C-100
+- Typ: En relationstyp
+
+### har åtkomst till (C-101)
+
+relationstyp som anger att ett arkitekturelement kan läsa eller skriva ett annat arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-101
+- Typ: En relationstyp
+
+### påverkar (C-102)
+
+relationstyp som anger att ett arkitekturelement förändrar ett annat arkitekturelements egenskaper, tillstånd eller drivkraft
+
+- Webbadress: https://gestaltadet.se/katalog/C-102
+- Typ: En relationstyp
+
+### förfinar (C-103)
+
+relationstyp som anger att ett arkitekturelement preciserar och konkretiserar ett annat, mer allmänt hållet arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-103
+- Typ: En relationstyp
+
+### ersätter (C-104)
+
+relationstyp som anger att ett arkitekturelement tar över ett annat arkitekturelements plats i arkitekturen
+
+- Webbadress: https://gestaltadet.se/katalog/C-104
+- Typ: En relationstyp
+
+### har behov (C-151)
+
+relationstyp som anger att människorna i en målgrupp har ett visst behov
+
+- Webbadress: https://gestaltadet.se/katalog/C-151
+- Typ: En relationstyp
+
+### riktas till (C-152)
+
+relationstyp som anger vilken målgrupp eller namngiven aktör ett värdeerbjudande är ställt till
+
+- Webbadress: https://gestaltadet.se/katalog/C-152
+- Typ: En relationstyp
+
+### möter (C-153)
+
+relationstyp som anger att ett värdeerbjudande hjälper människor med ett behov
+
+- Webbadress: https://gestaltadet.se/katalog/C-153
+- Typ: En relationstyp
+
+### levereras till (C-154)
+
+relationstyp som anger att en produkt tas emot av en namngiven aktör
+
+- Webbadress: https://gestaltadet.se/katalog/C-154
+- Typ: En relationstyp
+
+### är leverantör till (C-155)
+
+relationstyp som anger att en aktör tillhandahåller något som ett arkitekturobjekt behöver för att tjäna sina ändamål
+
+- Webbadress: https://gestaltadet.se/katalog/C-155
+- Typ: En relationstyp
+
+### fastställs av (C-183)
+
+relationstyp som anger att ett styrmedel eller en bärare har beslutats eller antagits av ett annat arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-183
+- Termer: beslutas av (Svenska, tillåten)
+- Typ: En relationstyp
+
+### ansvarar för (C-208)
+
+relationstyp som anger att en roll äger ett annat arkitekturelement och svarar för det
+
+- Webbadress: https://gestaltadet.se/katalog/C-208
+- Typ: En relationstyp
+
+### skapar (C-223)
+
+relationstyp som anger att ett arkitekturelement skapar förekomsterna av ett annat arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-223
+- Typ: En relationstyp
+
+### nås genom (C-230)
+
+relationstyp som anger vilket gränssnitt en tjänst görs tillgänglig i
+
+- Webbadress: https://gestaltadet.se/katalog/C-230
+- Typ: En relationstyp
+
+### gäller för (C-231)
+
+relationstyp som anger att en regel eller extern påverkan ska tillämpas på ett arkitekturelement
+
+- Webbadress: https://gestaltadet.se/katalog/C-231
+- Typ: En relationstyp
+
+### ger form åt (C-232)
+
+relationstyp som anger att en representation bär uppgifter ur förekomsterna av ett informationsobjekt
+
+- Webbadress: https://gestaltadet.se/katalog/C-232
+- Typ: En relationstyp

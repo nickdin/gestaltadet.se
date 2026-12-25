@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flödar till C-097 - GestaltaDet</title>
+<link rel="stylesheet" href="../../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../../static/theme.css">
+<script src="../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../search-index.json">
+<script src="../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../../index.html">Start</a>
+<a href="../../files/index.html">Register</a>
+<a href="../../proposals/index.html">Förslag</a>
+<a href="../../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>flödar till <small>C-097</small></h1>
+<p class="definition">relationstyp som anger att något som inte är ett eget element i lagret går från ett <span class="term-mark" tabindex="0">arkitekturelement<span class="term-box" role="tooltip"><a href="../C-034/index.html">Arkitekturelement</a> <span class="term-definition">beståndsdel av en arkitektur, av en typ som en metamodell definierar</span></span></span> till ett annat</p>
+<p class="concept-kind">En relationstyp</p>
+<h2>Anmärkning</h2>
+<p>Relationen går från det avsändande elementet till mottagaren, och det som går står i relationens beskrivning: ett meddelande, en signal, en överlämning utan eget objekt. Det som är ett element i lagret flödar aldrig som text. Ett <span class="term-mark" tabindex="0">verksamhetsobjekt<span class="term-box" role="tooltip"><a href="../C-159/index.html">Verksamhetsobjekt</a> <span class="term-definition">det en verksamhetsprocess, en handläggning eller en verksamhetsfunktion hanterar och lämnar vidare</span></span></span> (<a href="../C-159/index.html">Verksamhetsobjekt <small>C-159</small></a>) eller ett <span class="term-mark" tabindex="0">informationsobjekt<span class="term-box" role="tooltip"><a href="../C-060/index.html">Informationsobjekt</a> <span class="term-definition">avgränsad mängd information som verksamheten hanterar som en enhet</span></span></span> (<a href="../C-060/index.html">Informationsobjekt <small>C-060</small></a>) når beteendet med <span class="term-mark" tabindex="0">har åtkomst till<span class="term-box" role="tooltip"><a href="../C-101/index.html">har åtkomst till</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement kan läsa eller skriva ett annat arkitekturelement</span></span></span> (<a href="../C-101/index.html">har åtkomst till <small>C-101</small></a>): avsändaren skriver det och mottagaren läser det. Pilen mellan de två beteendena är programmets slutsats ur de två åtkomsterna, aldrig en lagrad relation. Den som vill kontrollera vad som går gör det till ett element; då härleds pilen. Två steg som båda läser och skriver samma objekt får pilar åt båda hållen; ordningen i kedjan är <span class="term-mark" tabindex="0">utlösers<span class="term-box" role="tooltip"><a href="../C-098/index.html">utlöser</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement startar ett annat arkitekturelement i tiden</span></span></span> (<a href="../C-098/index.html">utlöser <small>C-098</small></a>) sak.</p>
+<h2>Motsvarigheter</h2>
+<p>Motsvarar Message Flow i BPMN™ när etiketten är fri text.</p>
+<p>I Unified Modeling Language (UML®) bär ObjectFlow och InformationFlow alltid ett element, liksom DeliverableFlow i Value Delivery Modeling Language (VDML™); de är åtkomstparet, inte denna relation.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../authorship/index.html">Alla avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-097</td></tr>
+<tr><th>term</th><td>flödar till</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>flödar till</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>source</th><td>catalogue</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>relationstyp som anger att något som inte är ett eget element i lagret går från ett arkitekturelement till ett annat</td></tr>
+<tr><th>kind</th><td>relation-type</td></tr>
+<tr><th>key</th><td>flows_to</td></tr>
+<tr><th>flow</th><td>yes</td></tr>
+</table>
+</details>
+<p class="last-changed">Senast ändrad 2026-12-10</p>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 480 222" width="480" height="222" font-family="sans-serif">
+  <title>Enhet C-080</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect class="background" x="20" y="20" width="480" height="222" fill="#ffffff" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-080">
+      <rect x="40" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="120" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Enhet</text>
+    </g>
+    <g class="box" data-store-id="C-122">
+      <rect x="320" y="40" width="160" height="108" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="400" y="94" font-size="14" text-anchor="middle" dominant-baseline="central">Resurs</text>
+    </g>
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-080" data-to="C-122">
+      <polyline points="200,94 320,94" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1.5" fill="none" />
+      <rect class="label-background" x="221.5" y="85" width="77" height="18" fill="#ffffff" />
+      <text class="label" x="260" y="94" font-size="12" text-anchor="middle" dominant-baseline="central">är en sorts</text>
+    </g>
+  </g>
+  <g class="legend">
+    <g class="legend-entry">
+      <rect x="40" y="178" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="3" />
+      <text x="74" y="185" font-size="12" dominant-baseline="central">detta begrepp</text>
+    </g>
+    <g class="legend-entry">
+      <rect x="40" y="200" width="24" height="14" fill="#ffffff" stroke="#333333" stroke-width="1.5" />
+      <text x="74" y="207" font-size="12" dominant-baseline="central">relaterat begrepp</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Så märks texterna - GestaltaDet</title>
+<link rel="stylesheet" href="../static/page.css">
+<style>
+header nav.site-menu { flex-basis: 100%; padding-bottom: .4rem; border-bottom: 1px solid var(--color-rule); }
+header nav.site-menu a[aria-current="true"] { background: var(--color-menu-current); box-shadow: inset 0 -3px var(--color-menu-mark); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../static/theme.css">
+<script src="../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../search-index.json">
+<script src="../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/">Artiklar</a>
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<nav>
+<a href="../index.html">Start</a>
+<a href="../files/index.html">Register</a>
+<a href="../proposals/index.html">Förslag</a>
+<a href="../catalogue/index.html">Katalog</a>
+</nav>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök i förrådet" aria-label="Sök i förrådet" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+</header>
+<main>
+<h1>Så märks texterna</h1>
+<p>Gestaltadet.se visar vem som har skrivit en text och om jag har granskat den. Oftast står det på en rad för hela sidan, efter sidans texter. En text som avviker från raden har ett kort märke, som säger detsamma om just den texten. Nästan all text här är skriven av AI: jag bestämmer innehållet, och AI formulerar det. Du ska därför kunna se om en text är min egen ord för ord eller en formulering som jag ännu inte har läst.</p>
+<h2>De fyra lägena</h2>
+<p>En text har alltid ett av fyra lägen. Raden säger i en hel mening vilket läge sidans texter har. I de tre första lägena står mitt namn, Nicklas Grandin, i hela meningen. I det fjärde läget nämner hela meningen inget namn. Märket är kortare och nämner aldrig mitt namn. Sist på den här sidan står varje märke bredvid hela meningen.</p>
+<ul>
+<li><strong>Skriven av mig.</strong> Jag har skrivit orden själv.</li>
+<li><strong>Skriven av mig, redigerad av AI och godkänd.</strong> Jag har skrivit texten, AI har ändrat i den och jag har godkänt ändringarna.</li>
+<li><strong>Skriven av AI, granskad och godkänd av mig.</strong> AI har skrivit orden. Jag har läst dem och står för dem.</li>
+<li><strong>Skriven av AI, inte granskad.</strong> AI har skrivit orden, och jag har inte läst just den formuleringen.</li>
+</ul>
+<p>Den som skrev orden räknas som skribent. En definition som jag har bestämt och AI har formulerat är alltså skriven av AI.</p>
+<h2>Vad ett godkännande betyder</h2>
+<p>Ett godkännande gäller ordalydelsen. Jag har läst just den formuleringen och står för den som min egen. Att jag har bestämt innehållet räcker inte. En godkänd text visar vilken dag jag godkände den.</p>
+<p>Bara jag godkänner en text, och jag godkänner en text i taget. AI märker aldrig en text som godkänd.</p>
+<h2>När en godkänd text ändras</h2>
+<p>Varje ändring som AI gör i en godkänd text tar bort godkännandet, även ett kommatecken. Texten är då inte granskad förrän jag har läst den igen. Ny text från AI börjar alltid i läget <em>inte granskad</em>.</p>
+<p>Två ändringar tar inte bort godkännandet:</p>
+<ul>
+<li>Texten flyttas eller får en ändrad länk.</li>
+<li>Ett ord byts mot ett annat som jag själv har beställt.</li>
+</ul>
+<h2>Vad som märks</h2>
+<p>Märkningen gäller formulerad text:</p>
+<ul>
+<li>På en begreppssida märks definitionen, anmärkningen och exemplen var för sig.</li>
+<li>En mappningstabell och en ritning är en text var.</li>
+<li>Startsidan märks per avsnitt.</li>
+</ul>
+<p>Termer, relationer och de sidor som byggs ur dem märks inte. De är <span class="term-mark" tabindex="0">uppgifter<span class="term-box" role="tooltip"><a href="../file/C-161/index.html">Uppgift</a> <span class="term-definition">information om en enskild egenskap hos en företeelse, den minsta enhet ett informationsobjekt består av</span></span></span>, inte formulerad text.</p>
+<h2>Hur långt <span class="term-mark" tabindex="0">granskningen<span class="term-box" role="tooltip"><a href="../file/C-218/index.html">Granskning</a> <span class="term-definition">prövning av förekomster mot styrmedel, på uppdrag av den som delegerat och oberoende av den som svarar för förekomsterna</span></span></span> har kommit</h2>
+<p>Allt som fanns när märkningen infördes började i läget <em>inte granskad</em>. Jag granskar texterna efter hand, definitionerna först. Meningen här under visar hur många texter som var granskade när sajten senast byggdes.</p>
+<p class="authorship-count">11 av 697 texter är granskade</p>
+<ul class="authorship-states">
+<li><span class="authorship authorship-mark authorship-owner">Utan AI</span> – Skriven av Nicklas Grandin</li>
+<li><span class="authorship authorship-mark authorship-owner-ai-edited">AI-redigerad · godkänd ÅÅÅÅ-MM-DD</span> – Skriven av Nicklas Grandin, redigerad av AI · godkänd ÅÅÅÅ-MM-DD</li>
+<li><span class="authorship authorship-mark authorship-ai-approved">AI · godkänd ÅÅÅÅ-MM-DD</span> – Skriven av AI · granskad och godkänd av Nicklas Grandin ÅÅÅÅ-MM-DD</li>
+<li><span class="authorship authorship-mark authorship-ai-unreviewed">AI · inte granskad</span> – Skriven av AI · inte granskad</li>
+</ul>
+</main>
+<footer>
+<p>Frågor: <a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a>. Licens: <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a>. Använd och bygg vidare, med GestaltaDet och Nicklas Grandin som källa. UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

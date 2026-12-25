@@ -1,0 +1,553 @@
+:START_ID,:END_ID,:TYPE,relation,type_address,access,label
+https://gestaltadet.se/katalog/C-002,https://gestaltadet.se/katalog/C-001,RELATED,,,,omfattas av
+https://gestaltadet.se/katalog/C-003,https://gestaltadet.se/katalog/C-022,RELATED,,,,tjänar
+https://gestaltadet.se/katalog/C-004,https://gestaltadet.se/katalog/C-003,RELATED,,,,är en egenskap hos
+https://gestaltadet.se/katalog/C-005,https://gestaltadet.se/katalog/C-002,GENERIC,,,,
+https://gestaltadet.se/katalog/C-005,https://gestaltadet.se/katalog/C-003,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-006,https://gestaltadet.se/katalog/C-002,GENERIC,,,,
+https://gestaltadet.se/katalog/C-006,https://gestaltadet.se/katalog/C-004,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-006,https://gestaltadet.se/katalog/C-003,RELATED,,,,utövas på
+https://gestaltadet.se/katalog/C-007,https://gestaltadet.se/katalog/C-032,GENERIC,,,,
+https://gestaltadet.se/katalog/C-008,https://gestaltadet.se/katalog/C-032,GENERIC,,,,
+https://gestaltadet.se/katalog/C-008,https://gestaltadet.se/katalog/C-007,RELATED,,,,ingår i
+https://gestaltadet.se/katalog/C-008,https://gestaltadet.se/katalog/C-008,RELATED,,,,kan ingå i
+https://gestaltadet.se/katalog/C-011,https://gestaltadet.se/katalog/C-008,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-011,https://gestaltadet.se/katalog/C-210,RELATED,,,,väger
+https://gestaltadet.se/katalog/C-011,https://gestaltadet.se/katalog/C-007,RELATED,,,,ingår i
+https://gestaltadet.se/katalog/C-011,https://gestaltadet.se/katalog/C-011,RELATED,,,,kan ingå i
+https://gestaltadet.se/katalog/C-012,https://gestaltadet.se/katalog/C-011,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-012,https://gestaltadet.se/katalog/C-172,RELATED,,,,åstadkommer
+https://gestaltadet.se/katalog/C-012,https://gestaltadet.se/katalog/C-069,RELATED,,,,utvecklar
+https://gestaltadet.se/katalog/C-012,https://gestaltadet.se/katalog/C-017,RELATED,,,,prövas mot
+https://gestaltadet.se/katalog/C-013,https://gestaltadet.se/katalog/C-012,GENERIC,,,,
+https://gestaltadet.se/katalog/C-014,https://gestaltadet.se/katalog/C-084,RELATED,,,,regleras av
+https://gestaltadet.se/katalog/C-014,https://gestaltadet.se/katalog/C-073,RELATED,,,,levereras till
+https://gestaltadet.se/katalog/C-014,https://gestaltadet.se/katalog/C-159,RELATED,,,,aggregerar
+https://gestaltadet.se/katalog/C-014,https://gestaltadet.se/katalog/C-014,RELATED,,,,kan bestå av
+https://gestaltadet.se/katalog/C-014,https://gestaltadet.se/katalog/C-055,RELATED,,,,erbjuds av
+https://gestaltadet.se/katalog/C-014,https://gestaltadet.se/katalog/C-127,RELATED,,,,aggregerar
+https://gestaltadet.se/katalog/C-015,https://gestaltadet.se/katalog/C-004,RELATED,,,,kan ta sikte på
+https://gestaltadet.se/katalog/C-016,https://gestaltadet.se/katalog/C-015,RELATED,,,,bär
+https://gestaltadet.se/katalog/C-016,https://gestaltadet.se/katalog/C-022,RELATED,,,,bär
+https://gestaltadet.se/katalog/C-016,https://gestaltadet.se/katalog/C-185,RELATED,,,,bär
+https://gestaltadet.se/katalog/C-017,https://gestaltadet.se/katalog/C-015,GENERIC,,,,
+https://gestaltadet.se/katalog/C-017,https://gestaltadet.se/katalog/C-022,RELATED,,,,gör prövbart
+https://gestaltadet.se/katalog/C-017,https://gestaltadet.se/katalog/C-022,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-018,https://gestaltadet.se/katalog/C-015,GENERIC,,,,
+https://gestaltadet.se/katalog/C-018,https://gestaltadet.se/katalog/C-022,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-018,https://gestaltadet.se/katalog/C-184,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-018,https://gestaltadet.se/katalog/C-185,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-018,https://gestaltadet.se/katalog/C-023,RELATED,,,,anger
+https://gestaltadet.se/katalog/C-019,https://gestaltadet.se/katalog/C-015,GENERIC,,,,
+https://gestaltadet.se/katalog/C-019,https://gestaltadet.se/katalog/C-018,RELATED,,,,fattas enligt
+https://gestaltadet.se/katalog/C-019,https://gestaltadet.se/katalog/C-213,RELATED,,,,kan godta
+https://gestaltadet.se/katalog/C-020,https://gestaltadet.se/katalog/C-015,GENERIC,,,,
+https://gestaltadet.se/katalog/C-020,https://gestaltadet.se/katalog/C-018,RELATED,,,,kan härledas ur
+https://gestaltadet.se/katalog/C-020,https://gestaltadet.se/katalog/C-184,RELATED,,,,kan komma direkt ur
+https://gestaltadet.se/katalog/C-021,https://gestaltadet.se/katalog/C-020,GENERIC,,,,
+https://gestaltadet.se/katalog/C-021,https://gestaltadet.se/katalog/C-018,RELATED,,,,kan härledas ur
+https://gestaltadet.se/katalog/C-022,https://gestaltadet.se/katalog/C-029,RELATED,,,,uttolkas ur
+https://gestaltadet.se/katalog/C-022,https://gestaltadet.se/katalog/C-030,RELATED,,,,uttolkas ur
+https://gestaltadet.se/katalog/C-022,https://gestaltadet.se/katalog/C-022,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-022,https://gestaltadet.se/katalog/C-016,RELATED,,,,uttolkas ur
+https://gestaltadet.se/katalog/C-023,https://gestaltadet.se/katalog/C-021,RELATED,,,,uttrycks som
+https://gestaltadet.se/katalog/C-023,https://gestaltadet.se/katalog/C-020,RELATED,,,,uttrycks som
+https://gestaltadet.se/katalog/C-023,https://gestaltadet.se/katalog/C-024,RELATED,,,,uttrycks som
+https://gestaltadet.se/katalog/C-026,https://gestaltadet.se/katalog/C-025,GENERIC,,,,
+https://gestaltadet.se/katalog/C-027,https://gestaltadet.se/katalog/C-025,GENERIC,,,,
+https://gestaltadet.se/katalog/C-029,https://gestaltadet.se/katalog/C-184,GENERIC,,,,
+https://gestaltadet.se/katalog/C-030,https://gestaltadet.se/katalog/C-184,GENERIC,,,,
+https://gestaltadet.se/katalog/C-031,https://gestaltadet.se/katalog/C-041,RELATED,,,,kan utformas enligt
+https://gestaltadet.se/katalog/C-031,https://gestaltadet.se/katalog/C-054,RELATED,,,,realiseras enligt
+https://gestaltadet.se/katalog/C-031,https://gestaltadet.se/katalog/C-032,RELATED,,,,avser
+https://gestaltadet.se/katalog/C-031,https://gestaltadet.se/katalog/C-033,RELATED,,,,gäller på
+https://gestaltadet.se/katalog/C-031,https://gestaltadet.se/katalog/C-031,RELATED,,,,kan ingå i
+https://gestaltadet.se/katalog/C-032,https://gestaltadet.se/katalog/C-003,GENERIC,,,,
+https://gestaltadet.se/katalog/C-033,https://gestaltadet.se/katalog/C-032,RELATED,,,,följer av
+https://gestaltadet.se/katalog/C-034,https://gestaltadet.se/katalog/C-031,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-035,https://gestaltadet.se/katalog/C-031,RELATED,,,,beskriver
+https://gestaltadet.se/katalog/C-035,https://gestaltadet.se/katalog/C-040,RELATED,,,,prövas mot
+https://gestaltadet.se/katalog/C-035,https://gestaltadet.se/katalog/C-037,RELATED,,,,har
+https://gestaltadet.se/katalog/C-035,https://gestaltadet.se/katalog/C-038,RELATED,,,,har
+https://gestaltadet.se/katalog/C-035,https://gestaltadet.se/katalog/C-039,RELATED,,,,följer
+https://gestaltadet.se/katalog/C-036,https://gestaltadet.se/katalog/C-052,RELATED,,,,styr
+https://gestaltadet.se/katalog/C-036,https://gestaltadet.se/katalog/C-116,RELATED,,,,hör till
+https://gestaltadet.se/katalog/C-039,https://gestaltadet.se/katalog/C-034,RELATED,,,,definierar typerna av
+https://gestaltadet.se/katalog/C-040,https://gestaltadet.se/katalog/C-018,GENERIC,,,,
+https://gestaltadet.se/katalog/C-040,https://gestaltadet.se/katalog/C-031,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-040,https://gestaltadet.se/katalog/C-033,RELATED,,,,gäller på
+https://gestaltadet.se/katalog/C-040,https://gestaltadet.se/katalog/C-036,RELATED,,,,gäller för
+https://gestaltadet.se/katalog/C-040,https://gestaltadet.se/katalog/C-034,RELATED,,,,tillämpas på
+https://gestaltadet.se/katalog/C-041,https://gestaltadet.se/katalog/C-035,GENERIC,,,,
+https://gestaltadet.se/katalog/C-041,https://gestaltadet.se/katalog/C-040,RELATED,,,,uttrycker
+https://gestaltadet.se/katalog/C-042,https://gestaltadet.se/katalog/C-005,GENERIC,,,,
+https://gestaltadet.se/katalog/C-042,https://gestaltadet.se/katalog/C-007,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-043,https://gestaltadet.se/katalog/C-005,GENERIC,,,,
+https://gestaltadet.se/katalog/C-043,https://gestaltadet.se/katalog/C-008,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-044,https://gestaltadet.se/katalog/C-005,GENERIC,,,,
+https://gestaltadet.se/katalog/C-044,https://gestaltadet.se/katalog/C-011,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-045,https://gestaltadet.se/katalog/C-005,GENERIC,,,,
+https://gestaltadet.se/katalog/C-045,https://gestaltadet.se/katalog/C-012,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-046,https://gestaltadet.se/katalog/C-045,GENERIC,,,,
+https://gestaltadet.se/katalog/C-047,https://gestaltadet.se/katalog/C-005,GENERIC,,,,
+https://gestaltadet.se/katalog/C-047,https://gestaltadet.se/katalog/C-055,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-049,https://gestaltadet.se/katalog/C-006,GENERIC,,,,
+https://gestaltadet.se/katalog/C-050,https://gestaltadet.se/katalog/C-006,GENERIC,,,,
+https://gestaltadet.se/katalog/C-052,https://gestaltadet.se/katalog/C-035,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-053,https://gestaltadet.se/katalog/C-052,RELATED,,,,förbinder
+https://gestaltadet.se/katalog/C-054,https://gestaltadet.se/katalog/C-035,GENERIC,,,,
+https://gestaltadet.se/katalog/C-054,https://gestaltadet.se/katalog/C-054,RELATED,,,,förfinar
+https://gestaltadet.se/katalog/C-054,https://gestaltadet.se/katalog/C-054,RELATED,,,,prövas mot
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-032,GENERIC,,,,
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-069,RELATED,,,,realiserar
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-122,RELATED,,,,tar i anspråk
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-008,RELATED,,,,hör hemma i
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-055,RELATED,,,,kan ingå i
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-211,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-174,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-055,https://gestaltadet.se/katalog/C-198,RELATED,,,,aggregerar
+https://gestaltadet.se/katalog/C-056,https://gestaltadet.se/katalog/C-035,GENERIC,,,,
+https://gestaltadet.se/katalog/C-056,https://gestaltadet.se/katalog/C-054,RELATED,,,,leder mot
+https://gestaltadet.se/katalog/C-057,https://gestaltadet.se/katalog/C-035,GENERIC,,,,
+https://gestaltadet.se/katalog/C-060,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-066,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-066,https://gestaltadet.se/katalog/C-060,COVERS,,,,
+https://gestaltadet.se/katalog/C-066,https://gestaltadet.se/katalog/C-085,COVERS,,,,
+https://gestaltadet.se/katalog/C-066,https://gestaltadet.se/katalog/C-198,COVERS,,,,
+https://gestaltadet.se/katalog/C-069,https://gestaltadet.se/katalog/C-069,RELATED,,,,kan bestå av
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-128,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-071,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-129,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-072,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-079,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-139,RELATED,,,,består av
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-139,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-071,https://gestaltadet.se/katalog/C-140,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-072,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-072,https://gestaltadet.se/katalog/C-140,RELATED,,,,består av
+https://gestaltadet.se/katalog/C-073,https://gestaltadet.se/katalog/C-032,RELATED,,,,är leverantör till
+https://gestaltadet.se/katalog/C-073,https://gestaltadet.se/katalog/C-138,RELATED,,,,består av
+https://gestaltadet.se/katalog/C-074,https://gestaltadet.se/katalog/C-125,RELATED,,,,kräver
+https://gestaltadet.se/katalog/C-079,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-079,https://gestaltadet.se/katalog/C-140,RELATED,,,,består av
+https://gestaltadet.se/katalog/C-080,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-081,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-084,https://gestaltadet.se/katalog/C-073,RELATED,,,,ingås med
+https://gestaltadet.se/katalog/C-085,https://gestaltadet.se/katalog/C-060,RELATED,,,,ger form åt
+https://gestaltadet.se/katalog/C-085,https://gestaltadet.se/katalog/C-165,RELATED,,,,ligger på
+https://gestaltadet.se/katalog/C-087,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-088,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-090,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-091,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-092,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-093,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-105,https://gestaltadet.se/katalog/C-035,RELATED,,,,jämför
+https://gestaltadet.se/katalog/C-106,https://gestaltadet.se/katalog/C-212,RELATED,,,,ritas med
+https://gestaltadet.se/katalog/C-108,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-108,https://gestaltadet.se/katalog/C-069,COVERS,,,,
+https://gestaltadet.se/katalog/C-108,https://gestaltadet.se/katalog/C-190,COVERS,,,,
+https://gestaltadet.se/katalog/C-108,https://gestaltadet.se/katalog/C-148,COVERS,,,,
+https://gestaltadet.se/katalog/C-108,https://gestaltadet.se/katalog/C-195,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-007,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-008,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-055,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-014,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-073,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-074,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-167,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-206,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-084,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-127,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-130,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-135,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-138,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-141,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-156,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-158,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-159,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-182,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-160,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-175,COVERS,,,,
+https://gestaltadet.se/katalog/C-109,https://gestaltadet.se/katalog/C-178,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-071,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-165,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-128,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-131,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-176,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-133,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-136,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-139,COVERS,,,,
+https://gestaltadet.se/katalog/C-110,https://gestaltadet.se/katalog/C-142,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-072,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-079,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-080,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-081,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-087,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-088,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-089,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-090,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-091,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-092,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-093,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-129,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-132,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-177,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-134,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-137,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-140,COVERS,,,,
+https://gestaltadet.se/katalog/C-111,https://gestaltadet.se/katalog/C-143,COVERS,,,,
+https://gestaltadet.se/katalog/C-112,https://gestaltadet.se/katalog/C-004,GENERIC,,,,
+https://gestaltadet.se/katalog/C-113,https://gestaltadet.se/katalog/C-004,GENERIC,,,,
+https://gestaltadet.se/katalog/C-114,https://gestaltadet.se/katalog/C-004,GENERIC,,,,
+https://gestaltadet.se/katalog/C-115,https://gestaltadet.se/katalog/C-004,GENERIC,,,,
+https://gestaltadet.se/katalog/C-116,https://gestaltadet.se/katalog/C-124,GENERIC,,,,
+https://gestaltadet.se/katalog/C-117,https://gestaltadet.se/katalog/C-209,GENERIC,,,,
+https://gestaltadet.se/katalog/C-117,https://gestaltadet.se/katalog/C-036,RELATED,,,,gäller
+https://gestaltadet.se/katalog/C-117,https://gestaltadet.se/katalog/C-032,RELATED,,,,gäller
+https://gestaltadet.se/katalog/C-118,https://gestaltadet.se/katalog/C-014,GENERIC,,,,
+https://gestaltadet.se/katalog/C-119,https://gestaltadet.se/katalog/C-014,GENERIC,,,,
+https://gestaltadet.se/katalog/C-121,https://gestaltadet.se/katalog/C-073,GENERIC,,,,
+https://gestaltadet.se/katalog/C-121,https://gestaltadet.se/katalog/C-122,RELATED,,,,förfogar över
+https://gestaltadet.se/katalog/C-123,https://gestaltadet.se/katalog/C-073,GENERIC,,,,
+https://gestaltadet.se/katalog/C-125,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-125,https://gestaltadet.se/katalog/C-124,RELATED,,,,hämtas ur
+https://gestaltadet.se/katalog/C-127,https://gestaltadet.se/katalog/C-075,GENERIC,,,,
+https://gestaltadet.se/katalog/C-127,https://gestaltadet.se/katalog/C-157,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-127,https://gestaltadet.se/katalog/C-138,RELATED,,,,nås genom
+https://gestaltadet.se/katalog/C-128,https://gestaltadet.se/katalog/C-075,GENERIC,,,,
+https://gestaltadet.se/katalog/C-128,https://gestaltadet.se/katalog/C-071,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-128,https://gestaltadet.se/katalog/C-139,RELATED,,,,nås genom
+https://gestaltadet.se/katalog/C-129,https://gestaltadet.se/katalog/C-075,GENERIC,,,,
+https://gestaltadet.se/katalog/C-129,https://gestaltadet.se/katalog/C-072,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-129,https://gestaltadet.se/katalog/C-079,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-129,https://gestaltadet.se/katalog/C-140,RELATED,,,,nås genom
+https://gestaltadet.se/katalog/C-130,https://gestaltadet.se/katalog/C-070,GENERIC,,,,
+https://gestaltadet.se/katalog/C-131,https://gestaltadet.se/katalog/C-070,GENERIC,,,,
+https://gestaltadet.se/katalog/C-132,https://gestaltadet.se/katalog/C-070,GENERIC,,,,
+https://gestaltadet.se/katalog/C-133,https://gestaltadet.se/katalog/C-077,GENERIC,,,,
+https://gestaltadet.se/katalog/C-134,https://gestaltadet.se/katalog/C-077,GENERIC,,,,
+https://gestaltadet.se/katalog/C-135,https://gestaltadet.se/katalog/C-078,GENERIC,,,,
+https://gestaltadet.se/katalog/C-136,https://gestaltadet.se/katalog/C-078,GENERIC,,,,
+https://gestaltadet.se/katalog/C-137,https://gestaltadet.se/katalog/C-078,GENERIC,,,,
+https://gestaltadet.se/katalog/C-138,https://gestaltadet.se/katalog/C-076,GENERIC,,,,
+https://gestaltadet.se/katalog/C-138,https://gestaltadet.se/katalog/C-139,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-138,https://gestaltadet.se/katalog/C-071,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-139,https://gestaltadet.se/katalog/C-076,GENERIC,,,,
+https://gestaltadet.se/katalog/C-140,https://gestaltadet.se/katalog/C-076,GENERIC,,,,
+https://gestaltadet.se/katalog/C-141,https://gestaltadet.se/katalog/C-082,GENERIC,,,,
+https://gestaltadet.se/katalog/C-142,https://gestaltadet.se/katalog/C-082,GENERIC,,,,
+https://gestaltadet.se/katalog/C-143,https://gestaltadet.se/katalog/C-082,GENERIC,,,,
+https://gestaltadet.se/katalog/C-144,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-144,https://gestaltadet.se/katalog/C-145,COVERS,,,,
+https://gestaltadet.se/katalog/C-144,https://gestaltadet.se/katalog/C-146,COVERS,,,,
+https://gestaltadet.se/katalog/C-144,https://gestaltadet.se/katalog/C-147,COVERS,,,,
+https://gestaltadet.se/katalog/C-145,https://gestaltadet.se/katalog/C-146,RELATED,,,,har
+https://gestaltadet.se/katalog/C-145,https://gestaltadet.se/katalog/C-151,NEEDS_RELATION,,,,
+https://gestaltadet.se/katalog/C-146,https://gestaltadet.se/katalog/C-147,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-147,https://gestaltadet.se/katalog/C-138,RELATED,,,,går genom
+https://gestaltadet.se/katalog/C-148,https://gestaltadet.se/katalog/C-145,RELATED,,,,riktas till
+https://gestaltadet.se/katalog/C-148,https://gestaltadet.se/katalog/C-073,RELATED,,,,riktas till
+https://gestaltadet.se/katalog/C-148,https://gestaltadet.se/katalog/C-146,RELATED,,,,möter
+https://gestaltadet.se/katalog/C-148,https://gestaltadet.se/katalog/C-014,RELATED,,,,bygger på
+https://gestaltadet.se/katalog/C-148,https://gestaltadet.se/katalog/C-152,AIMED_AT,,,,
+https://gestaltadet.se/katalog/C-148,https://gestaltadet.se/katalog/C-153,MEETS,,,,
+https://gestaltadet.se/katalog/C-149,https://gestaltadet.se/katalog/C-008,RELATED,,,,avgränsar
+https://gestaltadet.se/katalog/C-149,https://gestaltadet.se/katalog/C-007,RELATED,,,,fullgörs av
+https://gestaltadet.se/katalog/C-149,https://gestaltadet.se/katalog/C-149,RELATED,,,,kan ingå i
+https://gestaltadet.se/katalog/C-150,https://gestaltadet.se/katalog/C-124,GENERIC,,,,
+https://gestaltadet.se/katalog/C-156,https://gestaltadet.se/katalog/C-141,GENERIC,,,,
+https://gestaltadet.se/katalog/C-157,https://gestaltadet.se/katalog/C-159,RELATED,,,,har åtkomst till
+https://gestaltadet.se/katalog/C-157,https://gestaltadet.se/katalog/C-159,RELATED,,,,skapar
+https://gestaltadet.se/katalog/C-157,https://gestaltadet.se/katalog/C-060,RELATED,,,,skapar
+https://gestaltadet.se/katalog/C-157,https://gestaltadet.se/katalog/C-128,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-157,https://gestaltadet.se/katalog/C-071,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-157,https://gestaltadet.se/katalog/C-139,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-158,https://gestaltadet.se/katalog/C-077,GENERIC,,,,
+https://gestaltadet.se/katalog/C-159,https://gestaltadet.se/katalog/C-060,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-160,https://gestaltadet.se/katalog/C-157,GENERIC,,,,
+https://gestaltadet.se/katalog/C-161,https://gestaltadet.se/katalog/C-060,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-162,https://gestaltadet.se/katalog/C-085,GENERIC,,,,
+https://gestaltadet.se/katalog/C-162,https://gestaltadet.se/katalog/C-161,RELATED,,,,sätter samman
+https://gestaltadet.se/katalog/C-163,https://gestaltadet.se/katalog/C-164,RELATED,,,,vilar på
+https://gestaltadet.se/katalog/C-165,https://gestaltadet.se/katalog/C-071,RELATED,,,,tillhandahålls av
+https://gestaltadet.se/katalog/C-166,https://gestaltadet.se/katalog/C-122,GENERIC,,,,
+https://gestaltadet.se/katalog/C-166,https://gestaltadet.se/katalog/C-060,RELATED,,,,omfattar
+https://gestaltadet.se/katalog/C-166,https://gestaltadet.se/katalog/C-071,RELATED,,,,omfattar
+https://gestaltadet.se/katalog/C-166,https://gestaltadet.se/katalog/C-165,RELATED,,,,omfattar
+https://gestaltadet.se/katalog/C-167,https://gestaltadet.se/katalog/C-074,GENERIC,,,,
+https://gestaltadet.se/katalog/C-167,https://gestaltadet.se/katalog/C-060,RELATED,,,,ansvarar för
+https://gestaltadet.se/katalog/C-167,https://gestaltadet.se/katalog/C-198,RELATED,,,,ansvarar för
+https://gestaltadet.se/katalog/C-168,https://gestaltadet.se/katalog/C-161,RELATED,,,,behandlar
+https://gestaltadet.se/katalog/C-168,https://gestaltadet.se/katalog/C-162,RELATED,,,,ger upphov till
+https://gestaltadet.se/katalog/C-168,https://gestaltadet.se/katalog/C-163,RELATED,,,,har
+https://gestaltadet.se/katalog/C-168,https://gestaltadet.se/katalog/C-157,RELATED,,,,utförs inom
+https://gestaltadet.se/katalog/C-169,https://gestaltadet.se/katalog/C-017,GENERIC,,,,
+https://gestaltadet.se/katalog/C-169,https://gestaltadet.se/katalog/C-187,RELATED,,,,förfinar
+https://gestaltadet.se/katalog/C-170,https://gestaltadet.se/katalog/C-017,GENERIC,,,,
+https://gestaltadet.se/katalog/C-170,https://gestaltadet.se/katalog/C-169,RELATED,,,,förfinar
+https://gestaltadet.se/katalog/C-171,https://gestaltadet.se/katalog/C-012,RELATED,,,,lämnas av
+https://gestaltadet.se/katalog/C-172,https://gestaltadet.se/katalog/C-024,GENERIC,,,,
+https://gestaltadet.se/katalog/C-172,https://gestaltadet.se/katalog/C-170,RELATED,,,,prövas mot
+https://gestaltadet.se/katalog/C-173,https://gestaltadet.se/katalog/C-014,GENERIC,,,,
+https://gestaltadet.se/katalog/C-174,https://gestaltadet.se/katalog/C-014,GENERIC,,,,
+https://gestaltadet.se/katalog/C-175,https://gestaltadet.se/katalog/C-126,GENERIC,,,,
+https://gestaltadet.se/katalog/C-175,https://gestaltadet.se/katalog/C-157,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-175,https://gestaltadet.se/katalog/C-128,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-175,https://gestaltadet.se/katalog/C-071,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-175,https://gestaltadet.se/katalog/C-139,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-176,https://gestaltadet.se/katalog/C-126,GENERIC,,,,
+https://gestaltadet.se/katalog/C-176,https://gestaltadet.se/katalog/C-179,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-177,https://gestaltadet.se/katalog/C-126,GENERIC,,,,
+https://gestaltadet.se/katalog/C-177,https://gestaltadet.se/katalog/C-180,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-178,https://gestaltadet.se/katalog/C-126,RELATED,,,,används av
+https://gestaltadet.se/katalog/C-178,https://gestaltadet.se/katalog/C-020,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-178,https://gestaltadet.se/katalog/C-029,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-178,https://gestaltadet.se/katalog/C-060,RELATED,,,,har åtkomst till
+https://gestaltadet.se/katalog/C-178,https://gestaltadet.se/katalog/C-128,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-181,https://gestaltadet.se/katalog/C-159,GENERIC,,,,
+https://gestaltadet.se/katalog/C-182,https://gestaltadet.se/katalog/C-159,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-182,https://gestaltadet.se/katalog/C-135,RELATED,,,,nås genom en
+https://gestaltadet.se/katalog/C-185,https://gestaltadet.se/katalog/C-184,RELATED,,,,härleds ur
+https://gestaltadet.se/katalog/C-185,https://gestaltadet.se/katalog/C-017,RELATED,,,,prövar mot
+https://gestaltadet.se/katalog/C-185,https://gestaltadet.se/katalog/C-019,RELATED,,,,leder till
+https://gestaltadet.se/katalog/C-185,https://gestaltadet.se/katalog/C-022,RELATED,,,,prövar mot
+https://gestaltadet.se/katalog/C-185,https://gestaltadet.se/katalog/C-015,RELATED,,,,prövar mot
+https://gestaltadet.se/katalog/C-186,https://gestaltadet.se/katalog/C-185,GENERIC,,,,
+https://gestaltadet.se/katalog/C-187,https://gestaltadet.se/katalog/C-017,GENERIC,,,,
+https://gestaltadet.se/katalog/C-188,https://gestaltadet.se/katalog/C-019,RELATED,,,,består av
+https://gestaltadet.se/katalog/C-189,https://gestaltadet.se/katalog/C-020,RELATED,,,,ges som
+https://gestaltadet.se/katalog/C-189,https://gestaltadet.se/katalog/C-074,RELATED,,,,bärs av
+https://gestaltadet.se/katalog/C-189,https://gestaltadet.se/katalog/C-003,RELATED,,,,avser
+https://gestaltadet.se/katalog/C-189,https://gestaltadet.se/katalog/C-015,RELATED,,,,utövas genom
+https://gestaltadet.se/katalog/C-190,https://gestaltadet.se/katalog/C-069,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-190,https://gestaltadet.se/katalog/C-148,RELATED,,,,realiserar
+https://gestaltadet.se/katalog/C-190,https://gestaltadet.se/katalog/C-195,RELATED,,,,använder
+https://gestaltadet.se/katalog/C-190,https://gestaltadet.se/katalog/C-190,RELATED,,,,kan bestå av
+https://gestaltadet.se/katalog/C-191,https://gestaltadet.se/katalog/C-159,GENERIC,,,,
+https://gestaltadet.se/katalog/C-192,https://gestaltadet.se/katalog/C-146,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-193,https://gestaltadet.se/katalog/C-146,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-194,https://gestaltadet.se/katalog/C-148,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-194,https://gestaltadet.se/katalog/C-146,RELATED,,,,gäller ett
+https://gestaltadet.se/katalog/C-194,https://gestaltadet.se/katalog/C-195,RELATED,,,,bedöms efter
+https://gestaltadet.se/katalog/C-195,https://gestaltadet.se/katalog/C-148,PARTITIVE,,,,
+https://gestaltadet.se/katalog/C-195,https://gestaltadet.se/katalog/C-190,RELATED,,,,realiseras av
+https://gestaltadet.se/katalog/C-196,https://gestaltadet.se/katalog/C-157,RELATED,,,,följs av
+https://gestaltadet.se/katalog/C-196,https://gestaltadet.se/katalog/C-124,RELATED,,,,hör till
+https://gestaltadet.se/katalog/C-196,https://gestaltadet.se/katalog/C-019,RELATED,,,,väljs genom
+https://gestaltadet.se/katalog/C-197,https://gestaltadet.se/katalog/C-161,RELATED,,,,gäller en
+https://gestaltadet.se/katalog/C-197,https://gestaltadet.se/katalog/C-182,RELATED,,,,är statusuppgiftens
+https://gestaltadet.se/katalog/C-198,https://gestaltadet.se/katalog/C-069,RELATED,,,,hör hemma i
+https://gestaltadet.se/katalog/C-198,https://gestaltadet.se/katalog/C-060,RELATED,,,,består av
+https://gestaltadet.se/katalog/C-198,https://gestaltadet.se/katalog/C-198,RELATED,,,,kan bestå av
+https://gestaltadet.se/katalog/C-199,https://gestaltadet.se/katalog/C-085,GENERIC,,,,
+https://gestaltadet.se/katalog/C-200,https://gestaltadet.se/katalog/C-085,RELATED,,,,tar bort
+https://gestaltadet.se/katalog/C-200,https://gestaltadet.se/katalog/C-016,RELATED,,,,beslutas i
+https://gestaltadet.se/katalog/C-201,https://gestaltadet.se/katalog/C-060,RELATED,,,,indelar
+https://gestaltadet.se/katalog/C-202,https://gestaltadet.se/katalog/C-060,GENERIC,,,,
+https://gestaltadet.se/katalog/C-203,https://gestaltadet.se/katalog/C-060,GENERIC,,,,
+https://gestaltadet.se/katalog/C-203,https://gestaltadet.se/katalog/C-197,RELATED,,,,ger värdena i
+https://gestaltadet.se/katalog/C-204,https://gestaltadet.se/katalog/C-060,GENERIC,,,,
+https://gestaltadet.se/katalog/C-205,https://gestaltadet.se/katalog/C-060,GENERIC,,,,
+https://gestaltadet.se/katalog/C-206,https://gestaltadet.se/katalog/C-074,GENERIC,,,,
+https://gestaltadet.se/katalog/C-206,https://gestaltadet.se/katalog/C-157,RELATED,,,,ansvarar för
+https://gestaltadet.se/katalog/C-207,https://gestaltadet.se/katalog/C-074,GENERIC,,,,
+https://gestaltadet.se/katalog/C-207,https://gestaltadet.se/katalog/C-121,RELATED,,,,leder
+https://gestaltadet.se/katalog/C-209,https://gestaltadet.se/katalog/C-074,RELATED,,,,bärs av
+https://gestaltadet.se/katalog/C-209,https://gestaltadet.se/katalog/C-003,RELATED,,,,avser
+https://gestaltadet.se/katalog/C-209,https://gestaltadet.se/katalog/C-189,RELATED,,,,förutsätter
+https://gestaltadet.se/katalog/C-209,https://gestaltadet.se/katalog/C-185,RELATED,,,,prövas genom
+https://gestaltadet.se/katalog/C-210,https://gestaltadet.se/katalog/C-015,GENERIC,,,,
+https://gestaltadet.se/katalog/C-210,https://gestaltadet.se/katalog/C-003,RELATED,,,,tilldelas
+https://gestaltadet.se/katalog/C-210,https://gestaltadet.se/katalog/C-189,RELATED,,,,följer
+https://gestaltadet.se/katalog/C-211,https://gestaltadet.se/katalog/C-055,RELATED,,,,råder mellan
+https://gestaltadet.se/katalog/C-211,https://gestaltadet.se/katalog/C-003,RELATED,,,,råder mellan
+https://gestaltadet.se/katalog/C-211,https://gestaltadet.se/katalog/C-069,RELATED,,,,råder mellan
+https://gestaltadet.se/katalog/C-212,https://gestaltadet.se/katalog/C-039,RELATED,,,,står för typerna i
+https://gestaltadet.se/katalog/C-213,https://gestaltadet.se/katalog/C-015,RELATED,,,,mäts mot
+https://gestaltadet.se/katalog/C-214,https://gestaltadet.se/katalog/C-020,RELATED,,,,sker genom
+https://gestaltadet.se/katalog/C-214,https://gestaltadet.se/katalog/C-189,RELATED,,,,överlämnar
+https://gestaltadet.se/katalog/C-215,https://gestaltadet.se/katalog/C-005,GENERIC,,,,
+https://gestaltadet.se/katalog/C-215,https://gestaltadet.se/katalog/C-008,RELATED,,,,avgränsas av
+https://gestaltadet.se/katalog/C-216,https://gestaltadet.se/katalog/C-008,RELATED,,,,prövas på
+https://gestaltadet.se/katalog/C-216,https://gestaltadet.se/katalog/C-007,RELATED,,,,prövas på
+https://gestaltadet.se/katalog/C-217,https://gestaltadet.se/katalog/C-003,RELATED,,,,råder mellan
+https://gestaltadet.se/katalog/C-218,https://gestaltadet.se/katalog/C-185,RELATED,,,,leder till
+https://gestaltadet.se/katalog/C-218,https://gestaltadet.se/katalog/C-214,RELATED,,,,följer
+https://gestaltadet.se/katalog/C-219,https://gestaltadet.se/katalog/C-003,RELATED,,,,finns hos
+https://gestaltadet.se/katalog/C-220,https://gestaltadet.se/katalog/C-003,RELATED,,,,avser
+https://gestaltadet.se/katalog/C-221,https://gestaltadet.se/katalog/C-014,GENERIC,,,,
+https://gestaltadet.se/katalog/C-222,https://gestaltadet.se/katalog/C-073,GENERIC,,,,
+https://gestaltadet.se/katalog/C-222,https://gestaltadet.se/katalog/C-074,RELATED,,,,fyller
+https://gestaltadet.se/katalog/C-224,https://gestaltadet.se/katalog/C-055,RELATED,,,,håller i skick
+https://gestaltadet.se/katalog/C-225,https://gestaltadet.se/katalog/C-055,RELATED,,,,ändrar
+https://gestaltadet.se/katalog/C-225,https://gestaltadet.se/katalog/C-012,RELATED,,,,görs som
+https://gestaltadet.se/katalog/C-226,https://gestaltadet.se/katalog/C-055,RELATED,,,,skapar
+https://gestaltadet.se/katalog/C-226,https://gestaltadet.se/katalog/C-012,RELATED,,,,görs som
+https://gestaltadet.se/katalog/C-227,https://gestaltadet.se/katalog/C-055,RELATED,,,,lägger ned
+https://gestaltadet.se/katalog/C-227,https://gestaltadet.se/katalog/C-012,RELATED,,,,görs som
+https://gestaltadet.se/katalog/C-228,https://gestaltadet.se/katalog/C-055,RELATED,,,,prövar en idé om
+https://gestaltadet.se/katalog/C-228,https://gestaltadet.se/katalog/C-012,RELATED,,,,görs som
+https://gestaltadet.se/katalog/C-228,https://gestaltadet.se/katalog/C-185,RELATED,,,,lämnar
+https://gestaltadet.se/katalog/C-229,https://gestaltadet.se/katalog/C-055,RELATED,,,,skede i livet hos
+https://gestaltadet.se/katalog/C-233,https://gestaltadet.se/katalog/C-234,RELATED,,,,anger
+https://gestaltadet.se/katalog/C-235,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-235,https://gestaltadet.se/katalog/C-012,COVERS,,,,
+https://gestaltadet.se/katalog/C-235,https://gestaltadet.se/katalog/C-011,COVERS,,,,
+https://gestaltadet.se/katalog/C-235,https://gestaltadet.se/katalog/C-171,COVERS,,,,
+https://gestaltadet.se/katalog/C-236,https://gestaltadet.se/katalog/C-038,GENERIC,,,,
+https://gestaltadet.se/katalog/C-237,https://gestaltadet.se/katalog/C-038,GENERIC,,,,
+https://gestaltadet.se/katalog/C-238,https://gestaltadet.se/katalog/C-038,GENERIC,,,,
+https://gestaltadet.se/katalog/C-240,https://gestaltadet.se/katalog/C-036,GENERIC,,,,
+https://gestaltadet.se/katalog/C-240,https://gestaltadet.se/katalog/C-239,COVERS,,,,
+https://gestaltadet.se/katalog/E-0177,https://gestaltadet.se/katalog/C-055,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/C-158,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0179,https://gestaltadet.se/katalog/C-060,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0180,https://gestaltadet.se/katalog/C-060,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0181,https://gestaltadet.se/katalog/C-060,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0182,https://gestaltadet.se/katalog/C-060,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0183,https://gestaltadet.se/katalog/C-060,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0184,https://gestaltadet.se/katalog/C-085,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0185,https://gestaltadet.se/katalog/C-060,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0186,https://gestaltadet.se/katalog/C-085,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0187,https://gestaltadet.se/katalog/C-085,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0188,https://gestaltadet.se/katalog/C-165,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0189,https://gestaltadet.se/katalog/C-165,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0190,https://gestaltadet.se/katalog/C-071,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0191,https://gestaltadet.se/katalog/C-071,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0192,https://gestaltadet.se/katalog/C-071,OF_TYPE,,,,
+https://gestaltadet.se/katalog/R-0044,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0044,https://gestaltadet.se/katalog/E-0179,TO,,,,
+https://gestaltadet.se/katalog/R-0044,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0179,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0044,https://gestaltadet.se/katalog/C-101,read,
+https://gestaltadet.se/katalog/R-0045,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0045,https://gestaltadet.se/katalog/E-0180,TO,,,,
+https://gestaltadet.se/katalog/R-0045,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0180,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0045,https://gestaltadet.se/katalog/C-101,read,
+https://gestaltadet.se/katalog/R-0046,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0046,https://gestaltadet.se/katalog/E-0181,TO,,,,
+https://gestaltadet.se/katalog/R-0046,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0181,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0046,https://gestaltadet.se/katalog/C-101,read,
+https://gestaltadet.se/katalog/R-0047,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0047,https://gestaltadet.se/katalog/E-0182,TO,,,,
+https://gestaltadet.se/katalog/R-0047,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0182,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0047,https://gestaltadet.se/katalog/C-101,read,
+https://gestaltadet.se/katalog/R-0048,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0048,https://gestaltadet.se/katalog/E-0183,TO,,,,
+https://gestaltadet.se/katalog/R-0048,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0183,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0048,https://gestaltadet.se/katalog/C-101,read,
+https://gestaltadet.se/katalog/R-0049,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0049,https://gestaltadet.se/katalog/E-0184,TO,,,,
+https://gestaltadet.se/katalog/R-0049,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0184,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0049,https://gestaltadet.se/katalog/C-101,write,
+https://gestaltadet.se/katalog/R-0050,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0050,https://gestaltadet.se/katalog/E-0185,TO,,,,
+https://gestaltadet.se/katalog/R-0050,https://gestaltadet.se/katalog/C-223,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0185,SKAPAR,https://gestaltadet.se/katalog/R-0050,https://gestaltadet.se/katalog/C-223,,
+https://gestaltadet.se/katalog/R-0051,https://gestaltadet.se/katalog/E-0186,FROM,,,,
+https://gestaltadet.se/katalog/R-0051,https://gestaltadet.se/katalog/E-0179,TO,,,,
+https://gestaltadet.se/katalog/R-0051,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0186,https://gestaltadet.se/katalog/E-0179,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0051,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0052,https://gestaltadet.se/katalog/E-0186,FROM,,,,
+https://gestaltadet.se/katalog/R-0052,https://gestaltadet.se/katalog/E-0180,TO,,,,
+https://gestaltadet.se/katalog/R-0052,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0186,https://gestaltadet.se/katalog/E-0180,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0052,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0053,https://gestaltadet.se/katalog/E-0186,FROM,,,,
+https://gestaltadet.se/katalog/R-0053,https://gestaltadet.se/katalog/E-0181,TO,,,,
+https://gestaltadet.se/katalog/R-0053,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0186,https://gestaltadet.se/katalog/E-0181,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0053,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0054,https://gestaltadet.se/katalog/E-0186,FROM,,,,
+https://gestaltadet.se/katalog/R-0054,https://gestaltadet.se/katalog/E-0182,TO,,,,
+https://gestaltadet.se/katalog/R-0054,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0186,https://gestaltadet.se/katalog/E-0182,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0054,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0055,https://gestaltadet.se/katalog/E-0186,FROM,,,,
+https://gestaltadet.se/katalog/R-0055,https://gestaltadet.se/katalog/E-0183,TO,,,,
+https://gestaltadet.se/katalog/R-0055,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0186,https://gestaltadet.se/katalog/E-0183,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0055,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0056,https://gestaltadet.se/katalog/E-0187,FROM,,,,
+https://gestaltadet.se/katalog/R-0056,https://gestaltadet.se/katalog/E-0185,TO,,,,
+https://gestaltadet.se/katalog/R-0056,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0187,https://gestaltadet.se/katalog/E-0185,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0056,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0057,https://gestaltadet.se/katalog/E-0184,FROM,,,,
+https://gestaltadet.se/katalog/R-0057,https://gestaltadet.se/katalog/E-0183,TO,,,,
+https://gestaltadet.se/katalog/R-0057,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0184,https://gestaltadet.se/katalog/E-0183,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0057,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0058,https://gestaltadet.se/katalog/E-0184,FROM,,,,
+https://gestaltadet.se/katalog/R-0058,https://gestaltadet.se/katalog/E-0182,TO,,,,
+https://gestaltadet.se/katalog/R-0058,https://gestaltadet.se/katalog/C-232,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0184,https://gestaltadet.se/katalog/E-0182,GER_FORM_ÅT,https://gestaltadet.se/katalog/R-0058,https://gestaltadet.se/katalog/C-232,,
+https://gestaltadet.se/katalog/R-0059,https://gestaltadet.se/katalog/E-0188,FROM,,,,
+https://gestaltadet.se/katalog/R-0059,https://gestaltadet.se/katalog/E-0186,TO,,,,
+https://gestaltadet.se/katalog/R-0059,https://gestaltadet.se/katalog/C-100,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0188,https://gestaltadet.se/katalog/E-0186,AGGREGERAR,https://gestaltadet.se/katalog/R-0059,https://gestaltadet.se/katalog/C-100,,
+https://gestaltadet.se/katalog/R-0060,https://gestaltadet.se/katalog/E-0189,FROM,,,,
+https://gestaltadet.se/katalog/R-0060,https://gestaltadet.se/katalog/E-0187,TO,,,,
+https://gestaltadet.se/katalog/R-0060,https://gestaltadet.se/katalog/C-100,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0189,https://gestaltadet.se/katalog/E-0187,AGGREGERAR,https://gestaltadet.se/katalog/R-0060,https://gestaltadet.se/katalog/C-100,,
+https://gestaltadet.se/katalog/R-0061,https://gestaltadet.se/katalog/E-0190,FROM,,,,
+https://gestaltadet.se/katalog/R-0061,https://gestaltadet.se/katalog/E-0188,TO,,,,
+https://gestaltadet.se/katalog/R-0061,https://gestaltadet.se/katalog/C-099,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0190,https://gestaltadet.se/katalog/E-0188,ASSOCIERAS_MED,https://gestaltadet.se/katalog/R-0061,https://gestaltadet.se/katalog/C-099,,
+https://gestaltadet.se/katalog/R-0062,https://gestaltadet.se/katalog/E-0190,FROM,,,,
+https://gestaltadet.se/katalog/R-0062,https://gestaltadet.se/katalog/E-0191,TO,,,,
+https://gestaltadet.se/katalog/R-0062,https://gestaltadet.se/katalog/C-095,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0190,https://gestaltadet.se/katalog/E-0191,ANVÄNDER,https://gestaltadet.se/katalog/R-0062,https://gestaltadet.se/katalog/C-095,,
+https://gestaltadet.se/katalog/R-0063,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0063,https://gestaltadet.se/katalog/E-0188,TO,,,,
+https://gestaltadet.se/katalog/R-0063,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0188,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0063,https://gestaltadet.se/katalog/C-101,read,
+https://gestaltadet.se/katalog/R-0064,https://gestaltadet.se/katalog/E-0178,FROM,,,,
+https://gestaltadet.se/katalog/R-0064,https://gestaltadet.se/katalog/E-0189,TO,,,,
+https://gestaltadet.se/katalog/R-0064,https://gestaltadet.se/katalog/C-101,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0178,https://gestaltadet.se/katalog/E-0189,HAR_ÅTKOMST_TILL,https://gestaltadet.se/katalog/R-0064,https://gestaltadet.se/katalog/C-101,write,
+https://gestaltadet.se/katalog/R-0065,https://gestaltadet.se/katalog/E-0177,FROM,,,,
+https://gestaltadet.se/katalog/R-0065,https://gestaltadet.se/katalog/E-0178,TO,,,,
+https://gestaltadet.se/katalog/R-0065,https://gestaltadet.se/katalog/C-100,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0177,https://gestaltadet.se/katalog/E-0178,AGGREGERAR,https://gestaltadet.se/katalog/R-0065,https://gestaltadet.se/katalog/C-100,,
+https://gestaltadet.se/katalog/R-0066,https://gestaltadet.se/katalog/E-0177,FROM,,,,
+https://gestaltadet.se/katalog/R-0066,https://gestaltadet.se/katalog/E-0188,TO,,,,
+https://gestaltadet.se/katalog/R-0066,https://gestaltadet.se/katalog/C-100,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0177,https://gestaltadet.se/katalog/E-0188,AGGREGERAR,https://gestaltadet.se/katalog/R-0066,https://gestaltadet.se/katalog/C-100,,
+https://gestaltadet.se/katalog/R-0067,https://gestaltadet.se/katalog/E-0177,FROM,,,,
+https://gestaltadet.se/katalog/R-0067,https://gestaltadet.se/katalog/E-0185,TO,,,,
+https://gestaltadet.se/katalog/R-0067,https://gestaltadet.se/katalog/C-100,OF_TYPE,,,,
+https://gestaltadet.se/katalog/E-0177,https://gestaltadet.se/katalog/E-0185,AGGREGERAR,https://gestaltadet.se/katalog/R-0067,https://gestaltadet.se/katalog/C-100,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0178,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0179,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0180,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0181,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0182,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0183,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0184,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0185,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0186,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0187,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0188,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0189,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0190,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0191,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0192,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/E-0177,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/V-0009,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/V-0010,LISTS,,,,
+https://gestaltadet.se/katalog/D-0002,https://gestaltadet.se/katalog/V-0011,LISTS,,,,
+https://gestaltadet.se/katalog/V-0009,https://gestaltadet.se/katalog/E-0178,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0009,https://gestaltadet.se/katalog/E-0177,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0179,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0180,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0181,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0182,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0183,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0184,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0185,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0186,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0010,https://gestaltadet.se/katalog/E-0187,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0011,https://gestaltadet.se/katalog/E-0188,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0011,https://gestaltadet.se/katalog/E-0189,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0011,https://gestaltadet.se/katalog/E-0190,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0011,https://gestaltadet.se/katalog/E-0191,SHOWS,,,,
+https://gestaltadet.se/katalog/V-0011,https://gestaltadet.se/katalog/E-0192,SHOWS,,,,
+https://gestaltadet.se/katalog/C-048,https://gestaltadet.se/katalog/C-047,REPLACED_BY,,,,
