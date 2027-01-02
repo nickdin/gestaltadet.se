@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 221" width="320" height="221" font-family="sans-serif" class="neighbourhood">
+  <title>Värdeström C-190</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="221" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-190">
+      <rect x="1" y="30" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="48" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Värdeström</text>
+    </g>
+    <g class="box" data-store-id="C-069">
+      <rect x="1" y="82" width="190.94" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="100" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Verksamhetsförmåga</text>
+    </g>
+    <g class="box" data-store-id="C-148">
+      <rect x="1" y="128" width="190.94" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="146" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Värdeerbjudande</text>
+    </g>
+    <g class="box" data-store-id="C-195">
+      <rect x="1" y="174" width="190.94" height="46" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="197" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Värde</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-190" data-to="C-190">
+      <polyline points="17,30 17,13.5 128.92,13.5 128.92,30" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="29" y="5" width="87.92" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="72.96" y="13.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">kan bestå av</text>
+    </g>
+    <g class="arrow" data-from="C-190" data-to="C-069">
+      <polyline points="305,66 305,100 191.94,100" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="216.75" y="91.5" width="63.44" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="248.47" y="100" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">använder</text>
+    </g>
+    <g class="arrow" data-from="C-190" data-to="C-148">
+      <polyline points="305,66 305,146 191.94,146" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="215.07" y="137.5" width="66.8" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="248.47" y="146" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">realiserar</text>
+    </g>
+    <g class="arrow" data-from="C-190" data-to="C-195">
+      <polyline points="305,66 305,186.5 191.94,186.5" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="216.75" y="178" width="63.44" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="248.47" y="186.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">använder</text>
+    </g>
+    <g class="arrow" data-from="C-195" data-to="C-190">
+      <polyline points="191.94,207.5 305,207.5 305,66" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <path class="head" d="M 295 203.5 L 303 207.5 L 295 211.5 z" fill="#333333" />
+      <rect x="204.27" y="199" width="88.4" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="248.47" y="207.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">realiseras av</text>
+    </g>
+  </g>
+</svg>

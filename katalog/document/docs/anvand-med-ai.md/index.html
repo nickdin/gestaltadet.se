@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Använd katalogen med din AI - GestaltaDet</title>
+<link rel="stylesheet" href="../../../static/page.css">
+<link rel="stylesheet" href="../../../static/theme.css">
+<script src="../../../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../../../search-index.json">
+<script src="../../../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<div class="header-row">
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök ett begrepp" aria-label="Sök ett begrepp" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/introduktion/">Introduktion</a>
+<a href="https://gestaltadet.se/artiklar/">Artiklar</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+</div>
+<div class="header-row store-row">
+<nav>
+<a href="../../../files/index.html">Alla begrepp</a>
+<a href="../../../catalogue/index.html">Katalogen som bild</a>
+<a href="../../../drawings/index.html">Diagram</a>
+<a href="../formbibliotek.md/index.html">Så ritar du</a>
+</nav>
+</div>
+</header>
+<main>
+<h1>Använd katalogen med din AI</h1>
+<p>Du kan ge din AI katalogens <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span>, så att den håller sig till samma definitioner som du läser här. Det finns tre vägar. Den första är enklast och räcker för de flesta.</p>
+<h2>Ge din AI den korta textfilen</h2>
+<p>Ladda ner <a href="https://gestaltadet.se/katalog/llms-short.txt">den korta textfilen</a> och ge den hel till din AI i början av samtalet. Filen har varje <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> med id, definition och relationer. Överst i filen står vilken dag den är skriven.</p>
+<p>Klistra sedan in den här instruktionen:</p>
+<p><code>Använd definitionerna i textfilen från gestaltadet.se ordagrant när du använder ett av katalogens begrepp. Ange begreppets id och vilket datum textfilen har. Säg till när ett ord som jag använder saknas i katalogen.</code></p>
+<p>Filen har också adressen till varje begreppssida. En AI som kan läsa webbsidor kan hämta sidan när den tvekar. På sidan står <span class="term-mark" tabindex="0">begreppets<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> anmärkning.</p>
+<p><a href="https://gestaltadet.se/katalog/llms-full.txt">Den fullständiga textfilen</a> har dessutom anmärkningarna, exemplen och mappningstabellerna. Mappningstabellerna visar vad <span class="term-mark" tabindex="0">begreppen<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> motsvarar i andra ramverk och standarder. Filen är ungefär åtta gånger så stor som den korta. Välj den när din AI behöver allt på en gång.</p>
+<h2>Peka din AI på sajten</h2>
+<p>En AI som kan läsa webbsidor behöver ingen fil från dig. Ge den adressen <a href="https://gestaltadet.se/katalog/llms.txt">https://gestaltadet.se/katalog/llms.txt</a> och instruktionen ovan. Adressen leder till en innehållsförteckning som är skriven för AI-<span class="term-mark" tabindex="0">tjänster<span class="term-box" role="tooltip"><a href="../../../tjanst-c-075/index.html">Tjänst</a> <span class="term-definition">värde som ges till en omgivning genom ett avgränsat, synligt beteende</span></span></span>. Den länkar till de två textfilerna, till katalogens sidor och till katalogens dokument.</p>
+<h2>Ladda ner källfilerna</h2>
+<p><a href="https://gestaltadet.se/katalog/catalogue.zip">Zip-filen</a> har katalogens källfiler: en fil för varje <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span>, mappningstabellerna, ritningarna och filerna i katalogens exempel. Den är för dig som vill ha allt, till exempel för att läsa in katalogen i ett eget verktyg. Filen <code>about-these-files.txt</code> i zip-filen säger vilken dag den byggdes.</p>
+<h2>Textfilen vägleder, den stoppar inget fel</h2>
+<p>Textfilen ger din AI vägledning. Ingenting stoppar en AI som har läst fel. Kontrollera därför det som är viktigt mot begreppssidan. Adressen till den står vid <span class="term-mark" tabindex="0">begreppet<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> i textfilen.</p>
+<p>En kontroll som stoppar felet kräver att en organisation har sina beskrivningar i ett eget lager i programmet interlingua. Ett lager är en mapp med organisationens egna <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> och beskrivningar, och programmet kontrollerar det som står där. Samma program bygger katalogens sidor. Det är inte släppt.</p>
+<h2>Ta hem <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> till ett eget lager</h2>
+<p>En organisation som har ett eget lager kan ta hem katalogen och välja vilka <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> den vill ha. <span class="term-mark" tabindex="0">Begreppen<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> är sedan organisationens egna, och organisationen ändrar dem som den vill. Katalogen erbjuder ingen prenumeration på ändringar. Ett <span class="term-mark" tabindex="0">begrepp<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> som ändras här ändras alltså inte hos den som har tagit hem det.</p>
+<h2>Det här ber katalogen om</h2>
+<p>Katalogen har licensen CC BY 4.0. Orden och <span class="term-mark" tabindex="0">begreppen<span class="term-box" role="tooltip"><a href="../../../begrepp-c-239/index.html">Begrepp</a> <span class="term-definition">kunskapsenhet som verksamheten använder för att förstå och sortera det den möter, avgränsad med en definition</span></span></span> är fria för alla. Katalogen ber dig inte om något när du bara talar eller skriver med orden.</p>
+<p>När du eller din AI återger en definition eller en annan text ur katalogen ber katalogen dig att ange källan: GestaltaDet och Nicklas Grandin. På varje begreppssida finns en källrad att kopiera. Namnet GestaltaDet och logotypen ingår inte i licensen.</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../../../authorship/index.html">Skriven av AI · inte granskad</a></p>
+</main>
+<footer>
+<p><span class="part"><a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a></span> <span class="part">Katalogen och introduktionen är fria under <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a></span> <span class="part"><a href="https://gestaltadet.se/licens/">Licens och namn</a></span> <span class="part"><a href="index.html">Hämta filerna</a></span></p>
+<p>UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

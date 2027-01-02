@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 136" width="320" height="136" font-family="sans-serif" class="neighbourhood">
+  <title>Avveckling C-227</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="136" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-227">
+      <rect x="1" y="1" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Avveckling</text>
+    </g>
+    <g class="box" data-store-id="C-055">
+      <rect x="1" y="53" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="71" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Lösning</text>
+    </g>
+    <g class="box" data-store-id="C-012">
+      <rect x="1" y="99" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="117" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Initiativ</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-227" data-to="C-055">
+      <polyline points="305,37 305,71 151,71" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="191.84" y="62.5" width="72.32" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="71" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">lägger ned</text>
+    </g>
+    <g class="arrow" data-from="C-227" data-to="C-012">
+      <polyline points="305,37 305,117 151,117" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="195.44" y="108.5" width="65.12" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="117" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">görs som</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 464" width="320" height="464" font-family="sans-serif" class="neighbourhood">
+  <title>Princip C-018</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="464" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-040">
+      <rect x="1" y="1" width="156.13" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Arkitekturprincip</text>
+    </g>
+    <g class="box" data-store-id="C-019">
+      <rect x="1" y="47" width="156.13" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="65" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Styrbeslut</text>
+    </g>
+    <g class="box" data-store-id="C-020">
+      <rect x="1" y="93" width="156.13" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="111" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Regel</text>
+    </g>
+    <g class="box" data-store-id="C-021">
+      <rect x="1" y="139" width="156.13" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="157" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Krav</text>
+    </g>
+    <g class="box" data-store-id="C-018">
+      <rect x="1" y="191" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="209" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Princip</text>
+    </g>
+    <g class="box" data-store-id="C-015">
+      <rect x="1" y="243" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="261" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Styrmedel</text>
+    </g>
+    <g class="box" data-store-id="C-022">
+      <rect x="1" y="289" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="307" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Ändamål</text>
+    </g>
+    <g class="box" data-store-id="C-184">
+      <rect x="1" y="335" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="353" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Påverkan</text>
+    </g>
+    <g class="box" data-store-id="C-185">
+      <rect x="1" y="381" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="399" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Bedömning</text>
+    </g>
+    <g class="box" data-store-id="C-023">
+      <rect x="1" y="427" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="445" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Konsekvens</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-040" data-to="C-018">
+      <polyline points="157.13,19 305,19 305,191" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="190.95" y="10.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="231.07" y="19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-019" data-to="C-018">
+      <polyline points="157.13,65 305,65 305,191" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="189.03" y="56.5" width="84.08" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="231.07" y="65" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">fattas enligt</text>
+    </g>
+    <g class="arrow" data-from="C-020" data-to="C-018">
+      <polyline points="157.13,111 305,111 305,191" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="179.07" y="102.5" width="104" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="231.07" y="111" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">kan härledas ur</text>
+    </g>
+    <g class="arrow" data-from="C-021" data-to="C-018">
+      <polyline points="157.13,157 305,157 305,191" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="179.07" y="148.5" width="104" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="231.07" y="157" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">kan härledas ur</text>
+    </g>
+    <g class="arrow" data-from="C-018" data-to="C-015">
+      <polyline points="305,227 305,261 151,261" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="187.88" y="252.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="261" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-018" data-to="C-022">
+      <polyline points="305,227 305,307 151,307" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="192.92" y="298.5" width="70.16" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="307" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">härleds ur</text>
+    </g>
+    <g class="arrow" data-from="C-018" data-to="C-184">
+      <polyline points="305,227 305,353 151,353" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="192.92" y="344.5" width="70.16" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="353" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">härleds ur</text>
+    </g>
+    <g class="arrow" data-from="C-018" data-to="C-185">
+      <polyline points="305,227 305,399 151,399" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="192.92" y="390.5" width="70.16" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="399" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">härleds ur</text>
+    </g>
+    <g class="arrow" data-from="C-018" data-to="C-023">
+      <polyline points="305,227 305,445 151,445" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="207.08" y="436.5" width="41.84" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="445" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">anger</text>
+    </g>
+  </g>
+</svg>

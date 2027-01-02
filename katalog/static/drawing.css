@@ -1,0 +1,25 @@
+/* The looks of a drawing in the catalogue's shapes (#2133): the Neighbourhood picture's on a concept's page, and those of a drawing
+   built elsewhere. `publish` writes this file as `static/drawing.css` and `page.css` takes it in. Its class names are a promise to
+   readers outside the program, listed in the README's *Drawing in the catalogue's looks*; a test pins them.
+
+   The colours are the page's named values (`page.css`), each with the value the page has without a theme, so a drawing works in a page
+   that loads no `page.css`, and a store's `theme.css` loaded after this file reaches it. Nothing here is set on `:root`.
+
+   The picture's markup carries its own black on white, for the file that stands alone; every property it sets is set here again, so
+   where this sheet is loaded the markup's values have no say. */
+svg.neighbourhood text { font-family: var(--font-side, system-ui, sans-serif); font-weight: 400; font-style: normal; letter-spacing: normal; dominant-baseline: central; fill: var(--color-text, CanvasText); }
+svg.neighbourhood .background, svg.neighbourhood .label-background { fill: var(--color-background, Canvas); stroke: none; }
+svg.neighbourhood :is(.box, .frame) > rect:first-of-type { fill: var(--color-background, Canvas); stroke: var(--color-text, CanvasText); stroke-width: 1px; rx: 6px; }
+svg.neighbourhood :is(.box, .frame) > rect.here { stroke: var(--color-accent, var(--color-menu-mark, LinkText)); stroke-width: 2px; }
+svg.neighbourhood .name { font-size: 14px; font-weight: 600; text-anchor: start; }
+svg.neighbourhood .type-word { font-size: 10px; text-anchor: start; }
+svg.neighbourhood .icon { fill: var(--color-text, CanvasText); stroke: none; }
+svg.neighbourhood .arrow polyline { fill: none; stroke: var(--color-text, CanvasText); stroke-width: 1px; }
+svg.neighbourhood marker path, svg.neighbourhood path.head { fill: var(--color-text, CanvasText); stroke: none; }
+svg.neighbourhood .label { font-size: 12px; text-anchor: middle; }
+svg.neighbourhood .gap { stroke: var(--color-background, Canvas); stroke-width: 4px; }
+svg.neighbourhood a:focus-visible { outline: 2px solid var(--color-focus, var(--drawing-focus, Highlight)); outline-offset: 2px; }
+svg.neighbourhood a:focus-visible > g > rect:first-of-type { stroke: var(--color-focus, var(--drawing-focus, Highlight)); stroke-width: 3px; }
+/* On a dark page Highlight stays a dark blue (#2134), so a focus that no `--color-focus` colours takes the link colour there, as the page's own does. */
+@media (prefers-color-scheme: dark) { svg.neighbourhood { --drawing-focus: LinkText; } }
+.here-mark { display: inline-block; width: .7em; height: .7em; border: 2px solid var(--color-accent, var(--color-menu-mark, LinkText)); border-radius: 2px; margin-right: .4em; }

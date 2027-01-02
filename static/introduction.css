@@ -1,0 +1,45 @@
+/* The introduction's own looks, written and linked only when the introduction is on. */
+
+.lesson-drawing { margin: 1.5rem 0; }
+.lesson-drawing .drawing { position: relative; }
+
+/* The lesson's title stands small over the steps, whose headings are the large ones. */
+.lesson h1 { margin: .2rem 0 1rem; font: 1rem/1.55 var(--font-interface); color: var(--color-menu-muted); }
+.lesson h2 { margin: 0 0 1rem; font-size: 1.9rem; line-height: 1.2; hyphens: manual; text-wrap: balance; }
+
+/* A lesson read one step at a time (introduction.js adds the class). Without the script none of this applies: the steps,
+   the drawing and the question stand one after another. */
+.stepping .lesson-step:not(.current), .stepping .later, .stepping .lesson-drawing.empty { display: none; }
+.stepping .lesson-step { scroll-margin-top: 9rem; }
+.step-nav { display: flex; align-items: center; gap: .8rem; font-family: var(--font-interface); }
+.step-nav button { min-height: 2.75rem; padding: 0 1.1rem; font: 1rem var(--font-interface); color: var(--color-text); background: var(--color-background); border: 1px solid var(--color-text); border-radius: 4px; cursor: pointer; }
+.step-nav button:focus-visible, .lesson-drawing .drawing-word:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.step-count { margin: 0; font-size: .875rem; color: var(--color-menu-muted); }
+
+/* What is new in the drawing at this step. */
+svg.neighbourhood :is(.box, .frame).new > rect:first-of-type, svg.neighbourhood .arrow.new polyline { stroke: var(--gd-accent); stroke-width: 2px; }
+
+/* The invisible word over a type word (introduction.js), which opens the box as a term in the text does. */
+.lesson-drawing .drawing-word { position: absolute; border-radius: 3px; text-decoration: none; }
+.lesson-drawing .drawing-word > .word { display: block; width: 100%; height: 100%; overflow: hidden; color: transparent; white-space: nowrap; user-select: none; }
+
+/* With room for both, the drawing stands to the right and stays there while the text scrolls. The window's width is
+   the one where an article gets its column: any narrower and the text beside the drawing gets too narrow to read. */
+@media (min-width: 62.5rem) {
+  .stepping { display: grid; grid-template-columns: minmax(0, 1fr) var(--drawing-width); grid-template-rows: auto 1fr; gap: 1rem 3.5rem; align-items: start; }
+  .stepping .lesson-story { grid-area: 1 / 1; }
+  .stepping .step-nav { grid-area: 2 / 1; }
+  .stepping .lesson-drawing { grid-area: 1 / 2 / 3 / 3; position: sticky; top: 12px; z-index: 2; margin: 1.5rem 0 0; }
+}
+/* In one column the drawing comes after the text, and the buttons stay at the foot of the window: at the end they take
+   their own place, so they cover neither. A definition's box (z-index 10) lies over them. */
+@media (max-width: 62.49rem) {
+  .stepping .step-nav { position: sticky; bottom: 0; z-index: 1; padding: .6rem 0; background: var(--color-background); border-top: 1px solid var(--color-rule); }
+  html:has(.stepping) { scroll-padding-bottom: 4.5rem; } /* what takes the keyboard's focus is not left under the buttons */
+}
+
+/* The drawing's words, and the heading in the line about the step, for a reader who does not see them. */
+.drawing-words, .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* On the page /introduktion/, a lesson with another marking than the page says so in its own row, close under its sentence. */
+.rows .authorship { margin: .25rem 0 0; }

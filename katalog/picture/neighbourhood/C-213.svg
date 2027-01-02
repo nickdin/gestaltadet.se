@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 142" width="320" height="142" font-family="sans-serif" class="neighbourhood">
+  <title>Avvikelse C-213</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="142" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-019">
+      <rect x="1" y="1" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Styrbeslut</text>
+    </g>
+    <g class="box" data-store-id="C-213">
+      <rect x="1" y="53" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="71" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Avvikelse</text>
+    </g>
+    <g class="box" data-store-id="C-015">
+      <rect x="1" y="105" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="123" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Styrmedel</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-019" data-to="C-213">
+      <polyline points="151,19 305,19 305,53" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="193.76" y="10.5" width="68.48" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">kan godta</text>
+    </g>
+    <g class="arrow" data-from="C-213" data-to="C-015">
+      <polyline points="305,89 305,123 151,123" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="194.6" y="114.5" width="66.8" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">mäts mot</text>
+    </g>
+  </g>
+</svg>

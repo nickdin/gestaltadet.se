@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 209" width="320" height="209" font-family="sans-serif" class="neighbourhood">
+  <title>Initiativstyrning C-045</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="209" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-046">
+      <rect x="1" y="1" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Projektstyrning</text>
+    </g>
+    <g class="box" data-store-id="C-045">
+      <rect x="1" y="53" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="71" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Initiativstyrning</text>
+    </g>
+    <g class="box" data-store-id="C-005">
+      <rect x="1" y="126" width="292" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="144" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Objektbaserad styrning</text>
+    </g>
+    <g class="box" data-store-id="C-012">
+      <rect x="1" y="172" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="190" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Initiativ</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-046" data-to="C-045">
+      <polyline points="151,19 305,19 305,53" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="187.88" y="10.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-045" data-to="C-005">
+      <polyline points="305,89 305,115.5 17,115.5 17,126" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="120.88" y="107" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="161" y="115.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-045" data-to="C-012">
+      <polyline points="305,89 305,190 151,190" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="182.96" y="181.5" width="90.08" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="190" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">avgränsas av</text>
+    </g>
+  </g>
+</svg>

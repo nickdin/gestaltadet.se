@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Referensarkitektur C-041 - GestaltaDet</title>
+<meta name="description" content="arkitekturbeskrivning som uttrycker arkitekturprinciper, ensamma eller tillämpade i ett återanvändbart mönster">
+<link rel="canonical" href="https://gestaltadet.se/katalog/referensarkitektur-c-041/">
+<link rel="stylesheet" href="../static/page.css">
+<link rel="stylesheet" href="../static/theme.css">
+<script src="../static/page.js" defer></script>
+<link rel="prefetch" id="search-index" href="../search-index.json">
+<script src="../static/search.js" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body>
+<header>
+<div class="header-row">
+<p class="site"><a href="https://gestaltadet.se/">GestaltaDet</a></p>
+<div class="search published-search" role="search" hidden data-none="Inget begrepp eller dokument har ett namn med den texten" data-document="Dokument">
+<input type="search" placeholder="Sök ett begrepp" aria-label="Sök ett begrepp" autocomplete="off">
+<ul class="search-hits"></ul>
+</div>
+<nav class="site-menu" aria-label="Menyn för webbplatsen runt förrådet">
+<a href="https://gestaltadet.se/katalog/" aria-current="true">Katalog</a>
+<a href="https://gestaltadet.se/introduktion/">Introduktion</a>
+<a href="https://gestaltadet.se/artiklar/">Artiklar</a>
+<a href="https://gestaltadet.se/om-mig/">Om mig</a>
+</nav>
+</div>
+<div class="header-row store-row">
+<nav>
+<a href="../files/index.html">Alla begrepp</a>
+<a href="../catalogue/index.html">Katalogen som bild</a>
+<a href="../drawings/index.html">Diagram</a>
+<a href="../document/docs/formbibliotek.md/index.html">Så ritar du</a>
+</nav>
+</div>
+</header>
+<main>
+<p class="way"><a href="../files/index.html">Katalog</a></p>
+<h1>Referensarkitektur <small>C-041</small></h1>
+<p class="definition"><span class="term-mark" tabindex="0">arkitekturbeskrivning<span class="term-box" role="tooltip"><a href="../arkitekturbeskrivning-c-035/index.html">Arkitekturbeskrivning</a> <span class="term-definition">beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer</span></span></span> som uttrycker <span class="term-mark" tabindex="0">arkitekturprinciper<span class="term-box" role="tooltip"><a href="../arkitekturprincip-c-040/index.html">Arkitekturprincip</a> <span class="term-definition">princip som ingår i en arkitektur och anger vilken riktning som ska väljas mellan designalternativ</span></span></span>, ensamma eller tillämpade i ett återanvändbart mönster</p>
+<div class="concept-columns">
+<div class="concept-text">
+<h2>Orden i definitionen</h2>
+<ul class="definition-words">
+<li><a href="../arkitekturbeskrivning-c-035/index.html">Arkitekturbeskrivning</a> <small>C-035</small>
+<span>beskrivning som uttrycker en <span class="term-mark" tabindex="0">arkitektur<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span>, eller ett arkitekturmönster, genom en eller flera <span class="term-mark" tabindex="0">arkitekturvyer<span class="term-box" role="tooltip"><a href="../arkitekturvy-c-052/index.html">Arkitekturvy</a> <span class="term-definition">del av en arkitekturbeskrivning som uttrycker arkitekturen ur ett arkitekturperspektiv</span></span></span></span></li>
+<li><a href="../arkitekturprincip-c-040/index.html">Arkitekturprincip</a> <small>C-040</small>
+<span><span class="term-mark" tabindex="0">princip<span class="term-box" role="tooltip"><a href="../princip-c-018/index.html">Princip</a> <span class="term-definition">styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga</span></span></span> som ingår i en <span class="term-mark" tabindex="0">arkitektur<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span> och anger vilken riktning som ska väljas mellan designalternativ</span></li>
+</ul>
+<h2>Anmärkning</h2>
+<p><span class="term-mark" tabindex="0">Beskriver<span class="term-box" role="tooltip"><a href="../beskriver-c-065/index.html">beskriver</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement uttrycker eller redogör för ett annat arkitekturelement</span></span></span> de allmänna valen i <span class="term-mark" tabindex="0">arkitekturen<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span> på sin nivå: <span class="term-mark" tabindex="0">principer<span class="term-box" role="tooltip"><a href="../princip-c-018/index.html">Princip</a> <span class="term-definition">styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga</span></span></span> och mönster som gäller alla val av en viss typ. Bara referensarkitekturen <span class="term-mark" tabindex="0">beslutar<span class="term-box" role="tooltip"><a href="../styrbeslut-c-019/index.html">Styrbeslut</a> <span class="term-definition">styrmedel som anger vilket alternativ som valts i en enskild fråga</span></span></span> <span class="term-mark" tabindex="0">principer<span class="term-box" role="tooltip"><a href="../princip-c-018/index.html">Princip</a> <span class="term-definition">styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga</span></span></span>. <span class="term-mark" tabindex="0">Målarkitekturen<span class="term-box" role="tooltip"><a href="../malarkitektur-c-054/index.html">Målarkitektur</a> <span class="term-definition">arkitekturbeskrivning som avser tidsperspektivet målläge och uttrycker den avsedda arkitekturen hos ett arkitekturobjekt</span></span></span> <span class="term-mark" tabindex="0">beskriver<span class="term-box" role="tooltip"><a href="../beskriver-c-065/index.html">beskriver</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement uttrycker eller redogör för ett annat arkitekturelement</span></span></span> de bestämda valen; tillsammans <span class="term-mark" tabindex="0">beskriver<span class="term-box" role="tooltip"><a href="../beskriver-c-065/index.html">beskriver</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement uttrycker eller redogör för ett annat arkitekturelement</span></span></span> de en och samma <span class="term-mark" tabindex="0">arkitektur<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span>, och en referensarkitektur är aldrig samtidigt en <span class="term-mark" tabindex="0">målarkitektur<span class="term-box" role="tooltip"><a href="../malarkitektur-c-054/index.html">Målarkitektur</a> <span class="term-definition">arkitekturbeskrivning som avser tidsperspektivet målläge och uttrycker den avsedda arkitekturen hos ett arkitekturobjekt</span></span></span>.</p>
+<p>Valen blir en del av <span class="term-mark" tabindex="0">arkitekturen<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span> när den som har <span class="term-mark" tabindex="0">mandatet<span class="term-box" role="tooltip"><a href="../mandat-c-189/index.html">Mandat</a> <span class="term-definition">befogenhet att fastställa styrning för ett styrobjekt, som följer av en roll i organisationen</span></span></span> (<a href="../mandat-c-189/index.html">Mandat <small>C-189</small></a>) fastställer referensarkitekturen (<a href="../faststalls-av-c-183/index.html">fastställs av <small>C-183</small></a>). Ett <span class="term-mark" tabindex="0">forum<span class="term-box" role="tooltip"><a href="../forum-c-156/index.html">Forum</a> <span class="term-definition">återkommande verksamhetssamverkan där ärenden bereds eller diskuteras</span></span></span> (<a href="../forum-c-156/index.html">Forum <small>C-156</small></a>) kan bereda den. En som inte är fastställd, till exempel en som kommer utifrån, <span class="term-mark" tabindex="0">beskriver<span class="term-box" role="tooltip"><a href="../beskriver-c-065/index.html">beskriver</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement uttrycker eller redogör för ett annat arkitekturelement</span></span></span> ingen bestämd <span class="term-mark" tabindex="0">arkitektur<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span>; därför <span class="term-mark" tabindex="0">beskriver<span class="term-box" role="tooltip"><a href="../beskriver-c-065/index.html">beskriver</a> <span class="term-definition">relationstyp som anger att ett arkitekturelement uttrycker eller redogör för ett annat arkitekturelement</span></span></span> en <span class="term-mark" tabindex="0">arkitekturbeskrivning<span class="term-box" role="tooltip"><a href="../arkitekturbeskrivning-c-035/index.html">Arkitekturbeskrivning</a> <span class="term-definition">beskrivning som uttrycker en arkitektur, eller ett arkitekturmönster, genom en eller flera arkitekturvyer</span></span></span> noll eller en <span class="term-mark" tabindex="0">arkitektur<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span>. Referensarkitekturen har inget <span class="term-mark" tabindex="0">tidsperspektiv<span class="term-box" role="tooltip"><a href="../tidsperspektiv-c-037/index.html">Tidsperspektiv</a> <span class="term-definition">egenskap hos en arkitekturbeskrivning som anger om den avser nuläge, transition eller målläge</span></span></span>: allmänna val gäller från att de fastställs tills de ändras.</p>
+<p>Referensarkitekturen gäller på en nivå och för ett eller flera perspektiv, som <span class="term-mark" tabindex="0">principen<span class="term-box" role="tooltip"><a href="../princip-c-018/index.html">Princip</a> <span class="term-definition">styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga</span></span></span>. Den fastställs för <span class="term-mark" tabindex="0">verksamheten<span class="term-box" role="tooltip"><a href="../verksamhet-c-007/index.html">Verksamhet</a> <span class="term-definition">samlad uppsättning av verksamhetsförmågor och processer genom vilka organisationen fullgör sitt uppdrag</span></span></span> eller en <span class="term-mark" tabindex="0">verksamhetsdomän<span class="term-box" role="tooltip"><a href="../verksamhetsdoman-c-008/index.html">Verksamhetsdomän</a> <span class="term-definition">avgränsad del av verksamheten med eget uppdrag och egen styrning</span></span></span>, på den lägsta nivå som har alla berörda <span class="term-mark" tabindex="0">lösningar<span class="term-box" role="tooltip"><a href="../losning-c-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span> under sig. En <span class="term-mark" tabindex="0">lösnings<span class="term-box" role="tooltip"><a href="../losning-c-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span> <span class="term-mark" tabindex="0">arkitektur<span class="term-box" role="tooltip"><a href="../arkitektur-c-031/index.html">Arkitektur</a> <span class="term-definition">grundläggande utformning av ett arkitekturobjekt, beskriven eller inte: dess form och funktion, vilka arkitekturobjekt det delas in i och de principer som styr hur det realiseras och förändras</span></span></span> kan utformas enligt den. En referensarkitektur för en sorts <span class="term-mark" tabindex="0">lösning<span class="term-box" role="tooltip"><a href="../losning-c-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span>, till exempel dataprodukter, handlar om <span class="term-mark" tabindex="0">lösningar<span class="term-box" role="tooltip"><a href="../losning-c-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span> men fastställs alltså inte för en enskild <span class="term-mark" tabindex="0">lösning<span class="term-box" role="tooltip"><a href="../losning-c-055/index.html">Lösning</a> <span class="term-definition">kombination av roller, processer, information och teknik som tillsammans realiserar en verksamhetsförmåga för ett eget ändamål</span></span></span>. En referensarkitektur kan innehålla enbart <span class="term-mark" tabindex="0">principer<span class="term-box" role="tooltip"><a href="../princip-c-018/index.html">Princip</a> <span class="term-definition">styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga</span></span></span>; en sådan för hela <span class="term-mark" tabindex="0">verksamheten<span class="term-box" role="tooltip"><a href="../verksamhet-c-007/index.html">Verksamhet</a> <span class="term-definition">samlad uppsättning av verksamhetsförmågor och processer genom vilka organisationen fullgör sitt uppdrag</span></span></span> är det översta lagret av <span class="term-mark" tabindex="0">principer<span class="term-box" role="tooltip"><a href="../princip-c-018/index.html">Princip</a> <span class="term-definition">styrmedel som anger vilken riktning som ska väljas när flera alternativ är möjliga</span></span></span>.</p>
+<details>
+<summary>Egenskaper</summary>
+<table>
+<tr><th>id</th><td>C-041</td></tr>
+<tr><th>term</th><td>Referensarkitektur</td></tr>
+<tr><th>terms</th><td><ul>
+<li><table>
+<tr><th>term</th><td>Referensarkitektur</td></tr>
+<tr><th>language</th><td>sv</td></tr>
+<tr><th>source</th><td>catalogue</td></tr>
+</table></li>
+</ul></td></tr>
+<tr><th>definition</th><td>arkitekturbeskrivning som uttrycker arkitekturprinciper, ensamma eller tillämpade i ett återanvändbart mönster</td></tr>
+<tr><th>associative</th><td><ul>
+<li><table>
+<tr><th>concept</th><td><a href="../arkitekturprincip-c-040/index.html">Arkitekturprincip <small>C-040</small></a></td></tr>
+<tr><th>label</th><td>uttrycker</td></tr>
+</table></li>
+</ul></td></tr>
+</table>
+</details>
+</div>
+<div class="concept-side side-column">
+<h2>Närhet</h2>
+<figure class="picture">
+<a class="full-size" href="../picture/neighbourhood/C-041.svg" target="_blank" rel="noopener" title="Öppna bilden i full storlek" aria-label="Öppna bilden i full storlek"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 188" width="320" height="188" font-family="sans-serif" class="neighbourhood">
+  <title>Referensarkitektur C-041</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="188" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <a href="../arkitektur-c-031/index.html">
+      <g class="box" data-store-id="C-031">
+        <rect x="1" y="1" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+        <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Arkitektur</text>
+      </g>
+    </a>
+    <g class="box" data-store-id="C-041">
+      <rect x="1" y="53" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="71" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Referensarkitektur</text>
+    </g>
+    <a href="../arkitekturbeskrivning-c-035/index.html">
+      <g class="box" data-store-id="C-035">
+        <rect x="1" y="105" width="193.09" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+        <text class="name" x="13" y="123" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Arkitekturbeskrivning</text>
+      </g>
+    </a>
+    <a href="../arkitekturprincip-c-040/index.html">
+      <g class="box" data-store-id="C-040">
+        <rect x="1" y="151" width="193.09" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+        <text class="name" x="13" y="169" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Arkitekturprincip</text>
+      </g>
+    </a>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-031" data-to="C-041">
+      <polyline points="151,19 305,19 305,53" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="163.52" y="10.5" width="128.96" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">kan utformas enligt</text>
+    </g>
+    <g class="arrow" data-from="C-041" data-to="C-035">
+      <polyline points="305,89 305,123 194.09,123" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="209.43" y="114.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="249.55" y="123" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-041" data-to="C-040">
+      <polyline points="305,89 305,169 194.09,169" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="217.47" y="160.5" width="64.16" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="249.55" y="169" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">uttrycker</text>
+    </g>
+  </g>
+</svg></a>
+<figcaption><span class="here-mark" aria-hidden="true"></span>Här är du.</figcaption>
+</figure>
+<h2>Samma relationer i ord</h2>
+<ul class="relation-lines">
+<li>Referensarkitektur <em>är ett slags</em> <a href="../arkitekturbeskrivning-c-035/index.html">arkitekturbeskrivning</a></li>
+<li>Referensarkitektur <em>uttrycker</em> <a href="../arkitekturprincip-c-040/index.html">arkitekturprincip</a></li>
+<li><a href="../arkitektur-c-031/index.html">Arkitektur</a> <em>kan utformas enligt</em> referensarkitektur</li>
+</ul>
+<h2>Visas i diagram</h2>
+<ul>
+<li><a href="../drawings/index.html#layout-Arkitektur-Arkitektur-kedjan">Arkitektur kedjan</a></li>
+<li><a href="../drawings/index.html#layout-Principer-Begreppsmodell-arkitekturprinciper">Begreppsmodell arkitekturprinciper</a></li>
+</ul>
+</div>
+</div>
+<section class="about-catalogue">
+<h2>Om katalogen</h2>
+<p>Du läser ett begrepp i GestaltaDets katalog. Katalogen samlar begrepp för arkitektur och styrning av verksamheter. <a href="https://gestaltadet.se/katalog/files/">Se alla begrepp</a></p>
+</section>
+<nav class="concept-neighbours" aria-label="Föregående och nästa begrepp">
+<a class="prev" rel="prev" href="../transitionsarkitektur-c-056/index.html"><span>Föregående</span> Transitionsarkitektur <small>C-056</small></a>
+<a class="next" rel="next" href="../arkitekturvy-c-052/index.html"><span>Nästa</span> Arkitekturvy <small>C-052</small></a>
+</nav>
+<div class="source-line">
+<p>Referensarkitektur (C-041). GestaltaDet, Nicklas Grandin. CC BY 4.0. https://gestaltadet.se/katalog/C-041/</p>
+<button type="button" class="copy-source" data-copied="Kopierad" hidden>Kopiera</button>
+</div>
+<div class="concept-end">
+<p class="ask"><a href="mailto:fragor@gestaltadet.se?subject=Referensarkitektur%20%28C-041%29">Fråga eller invänd</a></p>
+<p class="last-changed">Senast ändrad 4 december 2026</p>
+<p class="authorship authorship-line authorship-ai-unreviewed"><a href="../authorship/index.html">Alla avsnitt på sidan: skrivna av AI · inte granskade</a></p>
+</div>
+</main>
+<footer>
+<p><span class="part"><a href="mailto:fragor@gestaltadet.se">fragor@gestaltadet.se</a></span> <span class="part">Katalogen och introduktionen är fria under <a href="https://creativecommons.org/licenses/by/4.0/deed.sv">CC BY 4.0</a></span> <span class="part"><a href="https://gestaltadet.se/licens/">Licens och namn</a></span> <span class="part"><a href="../document/docs/anvand-med-ai.md/index.html">Hämta filerna</a></span></p>
+<p>UML® är ett registrerat varumärke och BMM™, BPMN™, CMMN™, DMN™, SBVR™, SMM™ och VDML™ är varumärken. De tillhör Object Management Group, Inc.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 157" width="320" height="157" font-family="sans-serif" class="neighbourhood">
+  <title>Effekt C-024</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="157" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-172">
+      <rect x="1" y="1" width="292" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Verksamhetsförändring</text>
+    </g>
+    <g class="box" data-store-id="C-023">
+      <rect x="1" y="68" width="150" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="86" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Konsekvens</text>
+    </g>
+    <g class="box" data-store-id="C-024">
+      <rect x="1" y="120" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="138" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Effekt</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-172" data-to="C-024">
+      <polyline points="17,37 17,47.5 305,47.5 305,120" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="120.88" y="39" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="161" y="47.5" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-023" data-to="C-024">
+      <polyline points="151,86 305,86 305,120" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="183.2" y="77.5" width="89.6" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="228" y="86" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">uttrycks som</text>
+    </g>
+  </g>
+</svg>

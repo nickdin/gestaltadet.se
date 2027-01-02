@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 182" width="320" height="182" font-family="sans-serif" class="neighbourhood">
+  <title>Händelse C-078</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="182" class="background" fill="#ffffff" />
+  <g class="frames" />
+  <g class="boxes">
+    <g class="box" data-store-id="C-135">
+      <rect x="1" y="1" width="196.48" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Verksamhetshändelse</text>
+    </g>
+    <g class="box" data-store-id="C-136">
+      <rect x="1" y="47" width="196.48" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="65" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Applikationshändelse</text>
+    </g>
+    <g class="box" data-store-id="C-137">
+      <rect x="1" y="93" width="196.48" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="111" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Teknikhändelse</text>
+    </g>
+    <g class="box" data-store-id="C-078">
+      <rect x="1" y="145" width="318" height="36" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="13" y="163" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Händelse</text>
+    </g>
+  </g>
+  <g class="gaps" />
+  <g class="arrows">
+    <g class="arrow" data-from="C-135" data-to="C-078">
+      <polyline points="197.48,19 305,19 305,145" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="211.12" y="10.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="251.24" y="19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-136" data-to="C-078">
+      <polyline points="197.48,65 305,65 305,145" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="211.12" y="56.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="251.24" y="65" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+    <g class="arrow" data-from="C-137" data-to="C-078">
+      <polyline points="197.48,111 305,111 305,145" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="211.12" y="102.5" width="80.24" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="251.24" y="111" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">är ett slags</text>
+    </g>
+  </g>
+</svg>

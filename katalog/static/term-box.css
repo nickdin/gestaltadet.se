@@ -1,0 +1,30 @@
+/* A word that is a term of a concept (#921) and the box with the concept's definition (#2151). `publish` writes this file as
+   `static/term-box.css`; `page.css` takes it in, and another site links it with `static/term-box.js`. The markup it expects and what is
+   promised are in the README's *Another site's search box and definition box*.
+
+   The colours and the sizes are the page's named values (`page.css`), each with the value the page has without a theme, so the box works
+   in a page that loads no `page.css`, and a store's `theme.css` loaded after this file reaches it. Nothing here is set on `:root`. */
+
+/* The word is marked with a faint dotted underline in the text's own colour; it is not a link. The box beside it (the concept's name, a link
+   to its page, and its definition) is in the page's markup, hidden, and shown when the mark is pointed at or focused; `term-box.js` also
+   shows it on a tap. Without scripts the box still shows on pointing and focus. */
+.term-mark { position: relative; text-decoration: underline dotted; text-decoration-color: var(--color-rule-strong, #8886); text-underline-offset: .2em; cursor: help; }
+.term-box { display: none; position: absolute; left: 0; top: 100%; z-index: 10; width: max-content; max-width: min(24rem, 80vw); max-height: 40vh; overflow-y: auto; padding: var(--space-small, .6rem); border: 1px solid var(--color-rule-strong, #8886); background: var(--color-background, Canvas); color: var(--color-text, CanvasText); font-size: .9em; font-weight: normal; line-height: var(--line-height, 1.55); text-decoration: none; text-align: left; cursor: auto; }
+.term-mark:hover > .term-box, .term-mark:focus-within > .term-box, .term-mark.open > .term-box { display: block; }
+.term-box a { font-weight: 600; }
+/* The box's link takes the page's link colours, which a theme sets; `:where()` leaves every link rule of the page's own to win. */
+:where(.term-box a:link) { color: var(--color-link, LinkText); }
+:where(.term-box a:visited) { color: var(--color-link-visited, VisitedText); }
+:where(.term-box a:active) { color: var(--color-link-active, ActiveText); }
+.term-box .term-definition { display: block; }
+/* A scrolling box cuts off whatever hangs outside it, so the box of a term marked in a text's table (#1563) is shown at the foot of the window instead. */
+.text-table .term-box { position: fixed; top: auto; bottom: var(--space-small, .6rem); left: var(--space-small, .6rem); right: var(--space-small, .6rem); width: auto; max-width: 24rem; max-height: 50vh; overflow-y: auto; margin: 0 auto; white-space: normal; }
+/* On a narrow window a box hanging from its word runs past the edge (#2150), so every box stands at the foot of the window, as a table's does above,
+   in upright text of one size whatever text its word is in (a table's box keeps the look of the rule above). On a wider window `term-box.js` moves a box that would pass the right edge. */
+@media (max-width: 47.5rem) {
+  .term-box { position: fixed; top: auto; bottom: 8px; left: 8px; right: 8px; width: auto; max-width: none; max-height: 50vh; overflow-y: auto; white-space: normal; border-color: var(--color-text, CanvasText); font-size: .9rem; font-style: normal; }
+}
+/* Escape closes a box that pointing or focus would still show: `term-box.js` sets the class and takes it off when the pointer or the focus leaves. */
+.term-mark.dismissed > .term-box { display: none; }
+/* While the reader uses touch (`term-box.js`), a box is shown by a tap alone. */
+.by-touch .term-mark:not(.open) > .term-box { display: none; }

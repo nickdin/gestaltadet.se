@@ -1,0 +1,165 @@
+/* The home page's own layout. The colours and the type come from the graphic profile, docs/grafisk-profil.css, which is
+   loaded after this file and sets the variables used here. The header, the footer, the column and the measures are drawn
+   as on the catalogue's pages, with the names and values interlingua's page.css uses, so a reader who goes between the two
+   stays on the same site. */
+
+:root {
+  color-scheme: light dark;
+  --color-text: CanvasText;
+  --color-background: Canvas;
+  --color-link: LinkText;
+  --color-link-visited: VisitedText;
+  --color-link-active: ActiveText;
+  --color-focus: Highlight;
+  --color-rule: #8884;
+  --color-rule-strong: #8886;
+  --color-wash: #8881;
+  --color-menu-text: var(--color-text);
+  --color-menu-hover: #8882;
+  --color-menu-muted: color-mix(in srgb, var(--color-menu-text) 72%, var(--color-background));
+  --color-menu-mark: LinkText;
+  --space-menu-tap: 2.75rem; /* the least height and width of anything a finger taps in the header */
+  --font-body: system-ui, sans-serif;
+  --font-interface: var(--gd-grotesk, system-ui, sans-serif); /* what is read around the text, also when the text has another face */
+  --font-size: 1rem;
+  --font-size-field: max(16px, 1rem); /* under 16px, iOS Safari zooms the page in on the field */
+  --line-height: 1.55;
+  --space-page: 1rem;
+  --space-small: .6rem;
+  --max: 70rem; /* the widest the content is */
+  --max-text: 40rem; /* the widest a line of running text is */
+  --drawing-width: 32.125rem; /* a computer's drawing, drawn 512 wide, with the thin line around it */
+}
+/* On a dark page Highlight stays a dark blue. */
+@media (prefers-color-scheme: dark) { :root { --color-focus: var(--color-link); } }
+
+body { margin: 0; font: var(--font-size)/var(--line-height) var(--font-body); color: var(--color-text); background: var(--color-background); }
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+a:link { color: var(--color-link); }
+a:visited { color: var(--color-link-visited); }
+a:active { color: var(--color-link-active); }
+
+/* One row, as wide as the content, with a rule under it that runs the whole window: the name, the search field and the menu. */
+header { border-bottom: 1px solid var(--color-rule); }
+header .header-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.75rem; padding: var(--space-small) max(var(--space-page), (100% - var(--max)) / 2 + var(--space-page)); }
+header .site { display: flex; margin: 0; font-weight: 600; }
+header .site a { display: inline-flex; align-items: center; min-width: var(--space-menu-tap); min-height: var(--space-menu-tap); color: inherit; font-weight: inherit; text-decoration: none; }
+header .header-row > .search { flex: 1 1 14rem; min-width: 0; margin: 0; }
+/* The menu's choices are words without a frame. */
+header nav { display: flex; flex-wrap: wrap; gap: 0 1rem; margin-left: auto; }
+header nav a { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: var(--space-menu-tap); min-height: var(--space-menu-tap); padding: 0 .2rem; text-decoration: none; }
+header nav a:link, header nav a:visited { color: var(--color-menu-text); }
+header nav a:hover, header nav a:active { background: var(--color-menu-hover); }
+/* The page the reader is on has the profile's accent as a bar under it. It is a box of its own and not an inset shadow,
+   which Firefox draws with a thin line down one side as well on a high-density screen. */
+header nav a[aria-current] { position: relative; }
+header nav a[aria-current]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--color-menu-mark); }
+header :is(.site a, .search input, nav a):focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; }
+/* On a narrow window the menu takes a row of its own. */
+@media (max-width: 47.5rem) {
+  header .header-row { column-gap: .875rem; }
+  header .header-row > .search { flex-basis: 9rem; }
+  header nav { flex-basis: 100%; margin-left: 0; }
+}
+
+main { max-width: var(--max); margin: 0 auto; padding: var(--space-page); box-sizing: border-box; }
+main :is(h1, h2, h3, h4, h5, h6, p, ul, ol, dl, blockquote) { max-width: var(--max-text); box-sizing: border-box; }
+main li, main p { overflow-wrap: anywhere; }
+h1 { line-height: 1.2; margin: .3em 0 .7em; }
+h2 { line-height: 1.25; }
+/* The foot: one row of parts, under a rule that runs the whole window, as wide as the content, quiet and in a smaller type. */
+footer { padding: 1.25rem max(var(--space-page), (100% - var(--max)) / 2 + var(--space-page)); border-top: 1px solid var(--color-rule); font-size: .875em; color: var(--color-menu-muted); }
+footer a:link, footer a:visited, footer a:active { color: inherit; }
+footer p { display: flex; flex-wrap: wrap; column-gap: 1.8em; margin: 0; overflow-wrap: anywhere; }
+
+/* The first paragraph of an article, of Om mig and of Licens och namn, with a line under it. It is a flow-root, so that
+   beside an article's column the line stops where the column's margin begins. */
+.lede { display: flow-root; margin-bottom: 1.4em; padding-bottom: 1.125rem; border-bottom: 1px solid var(--color-text); font-size: 1.45rem; line-height: 1.4; }
+
+/* An article. The column floats beside the start of the text; a drawing or a table further down clears it and may use
+   the whole width of the content. The last line stands clear of the column also in a short article. */
+.article { display: flow-root; }
+.article :is(figure, table, pre) { clear: right; }
+.way { margin: 1.5rem 0 0; font-size: .875rem; color: color-mix(in srgb, var(--color-text) 75%, var(--color-background)); }
+.way a { color: inherit; }
+.way + h1 { margin-top: .25rem; }
+.beside { float: right; width: 20rem; margin: 0 0 2rem 3rem; font: .9rem/1.5 var(--font-interface); }
+.beside h2 { margin: 0 0 .25rem; font: 600 .875rem/1.5 var(--font-interface); color: var(--color-menu-muted); }
+:is(.beside, .contents) :is(ol, ul) { list-style: none; margin: 0 0 1.6rem; padding: 0; }
+:is(.beside, .contents) li { padding: .375rem 0; border-top: 1px solid var(--color-rule); }
+.beside small { font-size: .85em; }
+/* A folded list: its summary is a whole row that a finger can tap, with a triangle that says whether it is open. */
+.fold summary { display: flex; align-items: center; gap: .6em; min-height: var(--space-menu-tap); border-block: 1px solid var(--color-rule); font: 1rem var(--font-interface); cursor: pointer; list-style: none; }
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::before { content: "\25B8"; }
+.fold[open] summary::before { content: "\25BE"; }
+.contents { display: none; margin-bottom: 1.6rem; max-width: var(--max-text); font-family: var(--font-interface); }
+:is(.way a, .beside a, .contents a, .fold summary, .article-foot a):focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+/* Under 1000 points there is no room beside the text: the folded contents list above the lede takes the column's place. */
+@media (max-width: 62.49rem) {
+  .beside { display: none; }
+  .contents { display: block; }
+}
+.article-foot { margin-top: 3rem; padding-top: .875rem; border-top: 1px solid var(--color-rule); font: .875rem/1.5 var(--font-interface); color: var(--color-menu-muted); }
+.article-foot a { color: inherit; }
+
+/* A term's box (term-box.css, the catalogue's own). A linked term has the link's underline, not the dotted one too, and
+   the box of a term in the lede has the size the running text's boxes have, not the lede's. On a narrow window
+   term-box.css gives every box one size. */
+.term-mark:has(> a) { text-decoration: none; }
+@media (min-width: 47.51rem) { .lede .term-box { font-size: calc(.9 * var(--font-size)); } }
+
+/* The page Artiklar: a row for each article, its first paragraph under its title. */
+.rows { list-style: none; padding: 0; }
+.rows > li { padding: .75rem 0; border-top: 1px solid var(--color-rule); }
+.rows > li:last-child { border-bottom: 1px solid var(--color-rule); }
+.rows .summary { display: block; font-size: .85em; color: var(--color-menu-muted); }
+
+/* The first page. What GestaltaDet is stands beside the drawing, and under them the rest in two columns. */
+.opening, .pair { display: grid; gap: 3.5rem; margin-bottom: 2.75rem; }
+.opening { grid-template-columns: minmax(0, 1fr) var(--drawing-width); align-items: center; margin-bottom: 3.5rem; }
+.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Any narrower and the text beside the drawing gets too narrow to read, so it comes first and the drawing under it. */
+@media (max-width: 62.49rem) { .opening { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; } }
+@media (max-width: 47.5rem) { .pair { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; } }
+/* The title is a whole sentence, so no word of it is divided. */
+:where(.opening) h1 { font-size: 2.4rem; text-wrap: balance; hyphens: manual; } /* weighs no more than h1, so the profile's size on a phone wins */
+.way-in { display: inline-block; border: 2px solid var(--color-text); border-radius: 6px; padding: .5625rem 1.125rem; font: 600 1rem var(--font-interface); text-decoration: none; }
+.way-in:link, .way-in:visited { color: var(--color-text); }
+.opening figure { margin: 0; }
+.opening figcaption { font: .875rem/1.5 var(--font-interface); color: var(--color-menu-muted); }
+/* One drawing laid out twice: for a computer, drawn 512 wide, and for a phone, drawn 358 wide. Each is shown as wide as it
+   is drawn, so its words keep their size; only a phone narrower than 390 makes the phone's drawing smaller. */
+.drawing { border: 1px solid var(--color-rule); border-radius: 6px; }
+.drawing.wide { max-width: var(--drawing-width); box-sizing: border-box; }
+.drawing.narrow { display: none; }
+@media (max-width: 47.5rem) {
+  .drawing.wide { display: none; }
+  .drawing.narrow { display: block; max-width: 358px; margin: 0 auto; border: 0; }
+}
+.drawing svg { display: block; width: 100%; height: auto; --font-side: var(--font-interface); }
+/* The type words are grey, as the line under the drawing says, and larger than on a concept's page. A word on an arrow
+   stands on the line, which gives way to it. */
+.drawing svg.neighbourhood .type-word { font-size: 13px; fill: var(--gd-text-sekundar, var(--color-menu-muted)); }
+.drawing svg.neighbourhood .label { paint-order: stroke; stroke: var(--color-background); stroke-width: 7px; }
+.way-in:focus-visible, .pair a:focus-visible, .authorship a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+pre { padding: .6rem; overflow-x: auto; background: var(--color-wash); border-radius: .3rem; line-height: 1.4; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .25rem .6rem; border-bottom: 1px solid var(--color-rule); }
+/* On a phone, smaller text and less room between the columns, so that three columns of long words fit without breaking a word. */
+@media (max-width: 36rem) {
+  table { font-size: .875rem; }
+  th, td { padding: .25rem .25rem; }
+}
+
+/* A drawing may use the whole width of the content, and is never scaled up. */
+figure.picture { display: flex; justify-content: center; margin: 1rem 0; }
+figure.picture img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 3rem); }
+
+/* The example of a line to copy, on Licens och namn. */
+.source-line { font: .875rem/1.5 var(--font-interface); color: var(--color-menu-muted); }
+
+/* Who wrote the text, in a muted colour after it. The profile gives a text that is not reviewed a colour of its own. */
+.authorship { margin-top: 2rem; font: .875rem/1.5 var(--font-interface); color: var(--color-menu-muted); }
+.authorship a { color: inherit; }

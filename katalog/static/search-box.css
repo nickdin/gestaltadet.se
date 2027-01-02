@@ -1,0 +1,31 @@
+/* The search box of a published page (#928, #2151): the field, and the list of hits that opens under it. `publish` writes this file as
+   `static/search-box.css`; `page.css` takes it in, and another site links it with `static/search.js`. The markup it expects and what is
+   promised are in the README's *Another site's search box and definition box*.
+
+   The colours and the sizes are the page's named values (`page.css`), each with the value the page has without a theme, so the box works
+   in a page that loads no `page.css`, and a store's `theme.css` loaded after this file reaches it. A rule in `:where()` gives way to any
+   rule of the page's own. Nothing here is set on `:root`. The box stands in a `<header>`; where it stands there is the page's to say. */
+header .search input { box-sizing: border-box; min-width: 0; min-height: var(--space-menu-tap, 2.75rem); padding: .35rem .75rem; border: 1px solid var(--color-rule-strong, #8886); border-radius: .4rem; font-family: inherit; color: var(--color-text, CanvasText); background: var(--color-background, Canvas); }
+header .search input::placeholder { color: var(--color-menu-muted, color-mix(in srgb, var(--color-menu-text, var(--color-text, CanvasText)) 72%, var(--color-background, Canvas))); opacity: 1; }
+/* A field whose letters are under 16px makes iOS Safari zoom the page in (#1334). */
+:where(header .published-search input) { font-size: var(--font-size-field, max(16px, 1rem)); }
+:where(header .search input):focus-visible { outline: 3px solid var(--color-focus, var(--part-focus, Highlight)); outline-offset: 1px; }
+/* On a dark page Highlight stays a dark blue (#2134), so a focus that no `--color-focus` colours takes the link colour there, as the page's own does. */
+@media (prefers-color-scheme: dark) { :where(header .search input) { --part-focus: LinkText; } }
+header .published-search input { width: 100%; }
+/* Hidden until `search.js` shows it. The hits open under the box. */
+header .published-search { position: relative; }
+header .published-search[hidden] { display: none; }
+header .search-hits { position: absolute; left: 0; top: 100%; z-index: 10; width: max-content; min-width: 100%; max-width: min(24rem, calc(100vw - 2 * var(--space-page, 1rem))); margin: 0; padding: 0; list-style: none; border: 1px solid var(--color-rule-strong, #8886); background: var(--color-background, Canvas); color: var(--color-text, CanvasText); max-height: 70vh; overflow-y: auto; }
+header .search-hits:empty { display: none; }
+/* A hit's link takes the page's link colours, which a theme sets; `:where()` leaves every link rule of the page's own to win. */
+:where(.search-hits a:link) { color: var(--color-link, LinkText); }
+:where(.search-hits a:visited) { color: var(--color-link-visited, VisitedText); }
+:where(.search-hits a:active) { color: var(--color-link-active, ActiveText); }
+header .search-hits li { padding: .25rem var(--space-small, .6rem); }
+header .search-hits small { opacity: .75; }
+header .search-hits .hit-snippet { display: block; font-size: .85em; overflow-wrap: anywhere; }
+/* On a narrow window the list opens from the box's right edge, so it stays inside the window where the box ends there. */
+@media (max-width: 47.5rem) {
+  header .search-hits { left: auto; right: 0; }
+}

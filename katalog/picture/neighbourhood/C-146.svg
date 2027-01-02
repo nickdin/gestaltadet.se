@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 312" width="320" height="312" font-family="sans-serif" class="neighbourhood">
+  <title>Behov C-146</title>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="312" class="background" fill="#ffffff" />
+  <g class="frames">
+    <g class="frame" data-store-id="C-147">
+      <rect x="1" y="145" width="318" height="166" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="163" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Resa</text>
+    </g>
+    <g class="frame" data-store-id="C-146">
+      <rect x="11" y="179" width="298" height="124" rx="6" fill="#ffffff" stroke="#1a5fb4" stroke-width="2" class="here" />
+      <text class="name" x="23" y="197" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Behov</text>
+    </g>
+  </g>
+  <g class="boxes">
+    <g class="box" data-store-id="C-145">
+      <rect x="1" y="1" width="154.59" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="19" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Målgrupp</text>
+    </g>
+    <g class="box" data-store-id="C-148">
+      <rect x="1" y="47" width="154.59" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="65" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Värdeerbjudande</text>
+    </g>
+    <g class="box" data-store-id="C-194">
+      <rect x="1" y="93" width="154.59" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="13" y="111" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Hjälp</text>
+    </g>
+    <g class="box" data-store-id="C-192">
+      <rect x="21" y="213" width="278" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="33" y="231" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Hinder</text>
+    </g>
+    <g class="box" data-store-id="C-193">
+      <rect x="21" y="257" width="278" height="36" rx="6" fill="#ffffff" stroke="#333333" stroke-width="1" />
+      <text class="name" x="33" y="275" font-size="14" text-anchor="start" dominant-baseline="central" fill="#333333" font-weight="600">Vinst</text>
+    </g>
+  </g>
+  <g class="gaps">
+    <line class="gap" x1="288" y1="145" x2="302" y2="145" stroke="#ffffff" stroke-width="4" />
+  </g>
+  <g class="arrows">
+    <g class="arrow" data-from="C-145" data-to="C-146">
+      <polyline points="155.59,19 295,19 295,179" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="211.58" y="10.5" width="27.44" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="225.3" y="19" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">har</text>
+    </g>
+    <g class="arrow" data-from="C-148" data-to="C-146">
+      <polyline points="155.59,65 295,65 295,179" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="203.54" y="56.5" width="43.52" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="225.3" y="65" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">möter</text>
+    </g>
+    <g class="arrow" data-from="C-194" data-to="C-146">
+      <polyline points="155.59,111 295,111 295,179" marker-end="url(#arrowhead)" stroke="#333333" stroke-width="1" fill="none" />
+      <rect x="192.98" y="102.5" width="64.64" height="17" class="label-background" fill="#ffffff" />
+      <text class="label" x="225.3" y="111" font-size="12" text-anchor="middle" dominant-baseline="central" fill="#333333">gäller ett</text>
+    </g>
+  </g>
+</svg>

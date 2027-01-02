@@ -1,0 +1,5 @@
+/* The box *Next step* at the foot of a concept's page (#2157, `page/next_step.py`), which links this sheet itself. A store's theme is
+   linked after it, and its colours are the theme's variables. */
+.next-step { max-width: var(--max-text); box-sizing: border-box; margin-top: 2rem; padding: 1rem 1.25rem; border: 1px solid var(--color-rule-strong); background: var(--color-wash); }
+.next-step h2 { margin: 0 0 .35rem; font-size: 1rem; }
+.next-step p { margin: 0; }
